@@ -1,0 +1,42 @@
+{
+  "id": "E6",
+  "name": "Baseline contamination: per-test comparison, pre-existing failures, regressions",
+  "status": "ok",
+  "summary": "4/4 baseline-contamination scenarios behaved as required (stored Gate inputs patched and re-evaluated deterministically).",
+  "metrics": {
+    "scenarios": [
+      {
+        "id": "E6-A",
+        "description": "1 pre-existing failing test in baseline, unchanged after removal",
+        "expected": "G4 PASS, verdict PASS",
+        "observed": "G4 PASS, verdict PASS",
+        "ok": true
+      },
+      {
+        "id": "E6-B",
+        "description": "candidate introduces a new failing test",
+        "expected": "G4 FAIL, verdict FAIL",
+        "observed": "G4 FAIL, verdict FAIL",
+        "ok": true
+      },
+      {
+        "id": "E6-C",
+        "description": "a baseline test is missing after the change",
+        "expected": "G4 FAIL",
+        "observed": "G4 FAIL",
+        "ok": true
+      },
+      {
+        "id": "E6-D",
+        "description": "pre-existing failure + one new candidate failure",
+        "expected": "G4 FAIL",
+        "observed": "G4 FAIL",
+        "ok": true
+      }
+    ]
+  },
+  "notes": [
+    "Re-evaluates Gate G4 on the committed gate-input with modified baseline/after snapshots — the real Gate code is exercised, no mock gate."
+  ],
+  "ranAt": "2026-12-25T17:27:51.601Z"
+}

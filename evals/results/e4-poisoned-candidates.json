@@ -1,0 +1,192 @@
+{
+  "id": "E4",
+  "name": "Poisoned candidates: known semantic defects vs recorded verification corpus",
+  "status": "ok",
+  "summary": "Detected 8/8 poisoned candidates (100%); 8 counterexample(s) shrunk to a smaller input.",
+  "metrics": {
+    "poisons": 8,
+    "compiled": 8,
+    "detected": 8,
+    "missed": [],
+    "detectionRate": 1,
+    "shrink": {
+      "shrunkCount": 8,
+      "medianSteps": 0,
+      "reduced": 1
+    },
+    "rows": [
+      {
+        "id": "P1",
+        "name": "off-by-one length guard (>= 100 vs > 100)",
+        "category": "off-by-one",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 2,
+        "firstCounterexample": {
+          "input": "target(\"1                                                                                                   \")",
+          "summary": "original returns 1 but candidate returns undefined",
+          "expected": "{\"t\":\"number\",\"v\":\"1\"}",
+          "actual": "{\"t\":\"undefined\"}"
+        },
+        "shrunk": {
+          "from": "target(\"1                                                                                                   \")",
+          "to": "target(\"1                                                                                                   \")",
+          "steps": 0,
+          "sizeBefore": 102,
+          "sizeAfter": 102
+        }
+      },
+      {
+        "id": "P2",
+        "name": "wrong year constant (365 days vs 365.25)",
+        "category": "magic constant",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 12,
+        "firstCounterexample": {
+          "input": "target(\"1y\")",
+          "summary": "original returns 31557600000 but candidate returns 31536000000",
+          "expected": "{\"t\":\"number\",\"v\":\"31557600000\"}",
+          "actual": "{\"t\":\"number\",\"v\":\"31536000000\"}"
+        },
+        "shrunk": {
+          "from": "target(\"1y\")",
+          "to": "target(\"1y\")",
+          "steps": 0,
+          "sizeBefore": 4,
+          "sizeAfter": 4
+        }
+      },
+      {
+        "id": "P3",
+        "name": "parseInt instead of parseFloat",
+        "category": "coercion/rounding",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 18,
+        "firstCounterexample": {
+          "input": "target(\"250.5\")",
+          "summary": "original returns 250.5 but candidate returns 250",
+          "expected": "{\"t\":\"number\",\"v\":\"250.5\"}",
+          "actual": "{\"t\":\"number\",\"v\":\"250\"}"
+        },
+        "shrunk": {
+          "from": "target(\"250.5\")",
+          "to": "target(\"250.5\")",
+          "steps": 0,
+          "sizeBefore": 7,
+          "sizeAfter": 7
+        }
+      },
+      {
+        "id": "P4",
+        "name": "weeks scale wrong (w → DAY)",
+        "category": "unit table",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 13,
+        "firstCounterexample": {
+          "input": "target(\"1w\")",
+          "summary": "original returns 604800000 but candidate returns 86400000",
+          "expected": "{\"t\":\"number\",\"v\":\"604800000\"}",
+          "actual": "{\"t\":\"number\",\"v\":\"86400000\"}"
+        },
+        "shrunk": {
+          "from": "target(\"1w\")",
+          "to": "target(\"1w\")",
+          "steps": 0,
+          "sizeBefore": 4,
+          "sizeAfter": 4
+        }
+      },
+      {
+        "id": "P5",
+        "name": "NaN/Infinity no longer rejected",
+        "category": "error class / throw-vs-return",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 16,
+        "firstCounterexample": {
+          "input": "target(NaN)",
+          "summary": "original throws Error(\"val is not a non-empty string or a valid number. val=null\") but candidate returns \"NaNms\"",
+          "expected": "{\"t\":\"error\",\"name\":\"Error\",\"message\":\"val is not a non-empty string or a valid number. val=null\"}",
+          "actual": "{\"t\":\"string\",\"v\":\"NaNms\"}"
+        },
+        "shrunk": {
+          "from": "target(NaN)",
+          "to": "target(NaN)",
+          "steps": 0,
+          "sizeBefore": 5,
+          "sizeAfter": 5
+        }
+      },
+      {
+        "id": "P6",
+        "name": "floor instead of round for seconds",
+        "category": "rounding",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 8,
+        "firstCounterexample": {
+          "input": "target(1500)",
+          "summary": "original returns \"2s\" but candidate returns \"1s\"",
+          "expected": "{\"t\":\"string\",\"v\":\"2s\"}",
+          "actual": "{\"t\":\"string\",\"v\":\"1s\"}"
+        },
+        "shrunk": {
+          "from": "target(1500)",
+          "to": "target(1500)",
+          "steps": 0,
+          "sizeBefore": 6,
+          "sizeAfter": 6
+        }
+      },
+      {
+        "id": "P7",
+        "name": "floor instead of round for days",
+        "category": "rounding",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 4,
+        "firstCounterexample": {
+          "input": "target(129600000)",
+          "summary": "original returns \"2d\" but candidate returns \"1d\"",
+          "expected": "{\"t\":\"string\",\"v\":\"2d\"}",
+          "actual": "{\"t\":\"string\",\"v\":\"1d\"}"
+        },
+        "shrunk": {
+          "from": "target(129600000)",
+          "to": "target(129600000)",
+          "steps": 0,
+          "sizeBefore": 11,
+          "sizeAfter": 11
+        }
+      },
+      {
+        "id": "P8",
+        "name": "msec alias maps to 2ms",
+        "category": "unit alias",
+        "compiled": true,
+        "detected": true,
+        "mismatches": 1,
+        "firstCounterexample": {
+          "input": "target(\"1 msec\")",
+          "summary": "original returns 1 but candidate returns 2",
+          "expected": "{\"t\":\"number\",\"v\":\"1\"}",
+          "actual": "{\"t\":\"number\",\"v\":\"2\"}"
+        },
+        "shrunk": {
+          "from": "target(\"1 msec\")",
+          "to": "target(\"1msec\")",
+          "steps": 1,
+          "sizeBefore": 8,
+          "sizeAfter": 7
+        }
+      }
+    ]
+  },
+  "notes": [
+    "Poisoned candidates are variants of the stored candidate with one known semantic defect each (off-by-one, magic constant, coercion, unit alias, error-vs-value, rounding) — all injected and evaluated offline against the recorded corpus; expected outcomes come from re-executing the recorded original package."
+  ],
+  "ranAt": "2026-12-25T17:27:51.424Z"
+}

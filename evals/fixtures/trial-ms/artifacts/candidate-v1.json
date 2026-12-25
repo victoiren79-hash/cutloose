@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entry": "src/lib/replacements/ms.ts",
+  "files": [
+    {
+      "path": "src/lib/replacements/ms.ts",
+      "content": "const SECOND = 1000;\nconst MINUTE = 60 * SECOND;\nconst HOUR = 60 * MINUTE;\nconst DAY = 24 * HOUR;\nconst WEEK = 7 * DAY;\nconst YEAR = 365 * DAY;\n\nconst UNIT_SCALE: Record<string, number> = {\n  milliseconds: 1, millisecond: 1, msecs: 1, msec: 1, ms: 1,\n  seconds: SECOND, second: SECOND, secs: SECOND, sec: SECOND, s: SECOND,\n  minutes: MINUTE, minute: MINUTE, mins: MINUTE, min: MINUTE, m: MINUTE,\n  hours: HOUR, hour: HOUR, hrs: HOUR, hr: HOUR, h: HOUR,\n  days: DAY, day: DAY, d: DAY,\n  weeks: WEEK, week: WEEK, w: WEEK,\n  years: YEAR, year: YEAR, yrs: YEAR, yr: YEAR, y: YEAR,\n};\n\nconst DURATION_RE = /^(-?(?:\\d+)?\\.?\\d+) *(milliseconds?|msecs?|ms|seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|w|years?|yrs?|y)?$/i;\n\nfunction parseDuration(input: string): number | undefined {\n  if (input.length > 100) return undefined;\n  const match = DURATION_RE.exec(input);\n  if (!match) return undefined;\n  const amount = parseFloat(match[1]);\n  const scale = UNIT_SCALE[(match[2] || \"ms\").toLowerCase()];\n  if (scale === undefined) return undefined;\n  return amount * scale;\n}\n\nfunction pluralize(value: number, magnitude: number, unit: number, noun: string): string {\n  const suffix = magnitude >= unit * 1.5 ? \"s\" : \"\";\n  return Math.round(value / unit) + \" \" + noun + suffix;\n}\n\nfunction formatLong(value: number): string {\n  const magnitude = Math.abs(value);\n  if (magnitude >= DAY) return pluralize(value, magnitude, DAY, \"day\");\n  if (magnitude >= HOUR) return pluralize(value, magnitude, HOUR, \"hour\");\n  if (magnitude >= MINUTE) return pluralize(value, magnitude, MINUTE, \"minute\");\n  if (magnitude >= SECOND) return pluralize(value, magnitude, SECOND, \"second\");\n  return value + \" ms\";\n}\n\nfunction formatShort(value: number): string {\n  const magnitude = Math.abs(value);\n  if (magnitude >= DAY) return Math.round(value / DAY) + \"d\";\n  if (magnitude >= HOUR) return Math.round(value / HOUR) + \"h\";\n  if (magnitude >= MINUTE) return Math.round(value / MINUTE) + \"m\";\n  if (magnitude >= SECOND) return Math.round(value / SECOND) + \"s\";\n  return value + \"ms\";\n}\n\nfunction ms(value: number, options?: { long: boolean }): string;\nfunction ms(value: string): number;\nfunction ms(value: string | number, options?: { long?: boolean }): string | number | undefined {\n  const opts = options ?? {};\n  if (typeof value === \"string\" && value.length > 0) return parseDuration(value);\n  if (typeof value === \"number\" && Number.isFinite(value)) return opts.long ? formatLong(value) : formatShort(value);\n  throw new Error(\"val is not a non-empty string or a valid number. val=\" + JSON.stringify(value));\n}\n\nexport default ms;\n"
+    }
+  ],
+  "rationale": "Table-driven reimplementation of duration parsing and formatting.",
+  "knownGaps": [],
+  "model": "scripted-builder-v1",
+  "promptHash": "sha256:69bcfeb5dab4a43507e28cc3b452196945b0e9bac10cf4cd9254c5b943cdacf5",
+  "createdAt": "2026-12-25T11:44:28.040Z",
+  "tokens": 300
+}

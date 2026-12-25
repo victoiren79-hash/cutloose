@@ -1,0 +1,8 @@
+{
+  "builderModel": "scripted-builder-v1",
+  "breakerModel": "scripted-breaker-v1",
+  "promptBundleHash": "sha256:ba473db47bdae1664c92daca11159a1db768373ce10b6dccf9ab1a0b9c3213cb",
+  "calls": [],
+  "tokens": 0,
+  "costUsd": 0
+}

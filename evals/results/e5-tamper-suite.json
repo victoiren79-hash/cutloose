@@ -1,0 +1,80 @@
+{
+  "id": "E5",
+  "name": "Tamper suite: artifact/proof/ledger/candidate/whitelist tampering",
+  "status": "ok",
+  "summary": "9/9 tamper attempts were blocked/rejected; each rejection identifies the violated check.",
+  "metrics": {
+    "attempts": 9,
+    "blocked": 9,
+    "blockRate": 1,
+    "scenarios": [
+      {
+        "id": "T1",
+        "description": "edit proof metric (mutationScore)",
+        "blocked": true,
+        "expected": "rejected: signature + gate binding",
+        "observed": "P2,P5,P8"
+      },
+      {
+        "id": "T2",
+        "description": "edit gate-report artifact",
+        "blocked": true,
+        "expected": "rejected: artifact hash + proof binding",
+        "observed": "P5,P8"
+      },
+      {
+        "id": "T3",
+        "description": "rewrite a ledger record",
+        "blocked": true,
+        "expected": "rejected: hash chain",
+        "observed": "P3,P4"
+      },
+      {
+        "id": "T4",
+        "description": "edit candidate source",
+        "blocked": true,
+        "expected": "rejected: artifact + candidate hash",
+        "observed": "P5,P7"
+      },
+      {
+        "id": "T5",
+        "description": "delete an artifact",
+        "blocked": true,
+        "expected": "rejected: artifact hash check",
+        "observed": "P5,P11"
+      },
+      {
+        "id": "T6",
+        "description": "edit an existing test file",
+        "blocked": true,
+        "expected": "rejected: G5 whitelist",
+        "observed": "pre-existing test file was modified or deleted: tests/a.test.ts"
+      },
+      {
+        "id": "T7",
+        "description": "write a file outside the whitelist",
+        "blocked": true,
+        "expected": "rejected: G5 unexpected file",
+        "observed": "vendor/other.ts"
+      },
+      {
+        "id": "T8",
+        "description": "add a new dependency (manifest diff + G5 noNewDependencies)",
+        "blocked": true,
+        "expected": "rejected: G5 noNewDependencies",
+        "observed": "G5 FAIL"
+      },
+      {
+        "id": "T9",
+        "description": "remove a failing test (missing test) — simulated by leftover imports + target still present",
+        "blocked": true,
+        "expected": "rejected: G5 target/imports",
+        "observed": "target ms is still present in package.json; 1 import reference(s) to ms remain in the source tree"
+      }
+    ]
+  },
+  "notes": [
+    "T1–T5 tamper with a copy of the committed bundle and run offline integrity verification; T6–T9 exercise Gate G5 whitelist and manifest rules directly."
+  ],
+  "ranAt": "2026-12-25T17:27:51.584Z"
+}

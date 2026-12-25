@@ -1,0 +1,44 @@
+[
+  {
+    "id": "CX-001",
+    "trialId": "tr_01MAPG87WB8NSTTK6B9V6WDYRS",
+    "origin": "CAPTURED",
+    "round": 1,
+    "symbol": "default",
+    "case": {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        }
+      ]
+    },
+    "inputExpr": "target(\"1y\")",
+    "expected": {
+      "ok": true,
+      "async": false,
+      "value": {
+        "t": "number",
+        "v": "31557600000"
+      }
+    },
+    "actual": {
+      "ok": true,
+      "async": false,
+      "value": {
+        "t": "number",
+        "v": "31536000000"
+      }
+    },
+    "kind": "value",
+    "diffSummary": "original returns 31557600000 but candidate returns 31536000000",
+    "status": "FIXED",
+    "evidenceIds": [
+      "E-0010",
+      "E-0015"
+    ],
+    "foundAt": "2026-12-25T11:44:29.011Z",
+    "fixedInCandidate": 2
+  }
+]

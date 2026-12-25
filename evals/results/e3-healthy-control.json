@@ -1,0 +1,139 @@
+{
+  "id": "E3",
+  "name": "Healthy control: ineligible packages yield zero proposals; no-tests repo yields zero proposals",
+  "status": "ok",
+  "summary": "Demo repository scan: 2 eligible (ms, classnames), 4 refused with explicit reason codes; 0 proposals emitted for refused packages. With baselineTestCount=0 the scan proposes 0 candidates. Refusal fixture (vitest@4.1.12) outcome: REFUSED (R_SIDE_EFFECT).",
+  "metrics": {
+    "scan": {
+      "totalPackages": 77,
+      "directPackages": 6,
+      "eligible": [
+        "ms@2.1.3",
+        "classnames@2.5.1"
+      ],
+      "refusedCount": 4
+    },
+    "refusalReasons": [
+      {
+        "package": "vitest@4.1.12",
+        "codes": [
+          "R_SIDE_EFFECT",
+          "R_NONDETERMINISTIC",
+          "R_LIKELY_TOO_LARGE"
+        ],
+        "messages": [
+          "Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval.",
+          "Package depends on ambient time/randomness/locale: Date.now, Math.random, imports crypto, imports util.",
+          "Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap."
+        ]
+      },
+      {
+        "package": "@types/node@22.20.8",
+        "codes": [
+          "R_NOT_USED",
+          "R_NO_BASELINE_TESTS"
+        ],
+        "messages": [
+          "No static import or usage of this package was found in repository sources.",
+          "Baseline tests exist but the usage recorder did not observe any call to this package."
+        ]
+      },
+      {
+        "package": "typescript@5.9.3",
+        "codes": [
+          "R_NOT_USED",
+          "R_SIDE_EFFECT",
+          "R_NONDETERMINISTIC",
+          "R_NO_BASELINE_TESTS"
+        ],
+        "messages": [
+          "No static import or usage of this package was found in repository sources.",
+          "Package shows side-effect signals: calls process.exit, imports child_process, imports fs, imports module.",
+          "Package depends on ambient time/randomness/locale: Date.now.",
+          "Baseline tests exist but the usage recorder did not observe any call to this package."
+        ]
+      },
+      {
+        "package": "@types/ms@2.1.0",
+        "codes": [
+          "R_NOT_USED",
+          "R_NO_BASELINE_TESTS"
+        ],
+        "messages": [
+          "No static import or usage of this package was found in repository sources.",
+          "Baseline tests exist but the usage recorder did not observe any call to this package."
+        ]
+      }
+    ],
+    "proposalsForRefused": 0,
+    "healthyControlNoTests": {
+      "eligibleCount": 0,
+      "eligibility": [
+        {
+          "package": "vitest",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_SIDE_EFFECT",
+            "R_NONDETERMINISTIC",
+            "R_NO_BASELINE_TESTS",
+            "R_LIKELY_TOO_LARGE"
+          ]
+        },
+        {
+          "package": "@types/node",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_NOT_USED",
+            "R_NO_BASELINE_TESTS"
+          ]
+        },
+        {
+          "package": "typescript",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_NOT_USED",
+            "R_SIDE_EFFECT",
+            "R_NONDETERMINISTIC",
+            "R_NO_BASELINE_TESTS"
+          ]
+        },
+        {
+          "package": "@types/ms",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_NOT_USED",
+            "R_NO_BASELINE_TESTS"
+          ]
+        },
+        {
+          "package": "ms",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_NO_BASELINE_TESTS"
+          ]
+        },
+        {
+          "package": "classnames",
+          "eligibility": "REFUSED",
+          "codes": [
+            "R_NO_BASELINE_TESTS"
+          ]
+        }
+      ]
+    },
+    "refusalFixture": {
+      "trialId": "tr_01MAPG9GVRTGQ5S6NWM1NNZS08",
+      "state": "REFUSED",
+      "outcomeCode": "R_SIDE_EFFECT",
+      "outcomeReason": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+      "proofOutcome": "REFUSED",
+      "proofGateFailureCode": "R_SIDE_EFFECT",
+      "candidateArtifactPresent": false,
+      "changesArtifactPresent": false
+    }
+  },
+  "notes": [
+    "The refusal fixture is a real eligibility refusal produced by the engine for vitest@4.1.12 (side-effect + size signals); no candidate was built and no PR artifacts exist."
+  ],
+  "ranAt": "2026-12-25T17:27:37.748Z"
+}

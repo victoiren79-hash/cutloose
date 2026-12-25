@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0",
+  "proofId": "pf_01MAPG9RNQJSMYXH547EEHZ6TV",
+  "trialId": "tr_01MAPG9GVRTGQ5S6NWM1NNZS08",
+  "outcome": "REFUSED",
+  "repo": {
+    "fullName": "pulse-deploy",
+    "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0"
+  },
+  "target": {
+    "name": "vitest",
+    "version": "4.1.12",
+    "license": "MIT"
+  },
+  "runtime": {
+    "node": "v25.7.0",
+    "packageManager": "npm",
+    "platform": "win32",
+    "toolVersions": {
+      "cutloose": "0.1.0",
+      "contract": "1.0",
+      "oracle": "1.0.0",
+      "node": "v25.7.0"
+    }
+  },
+  "contractHash": "sha256:5351024e92e84f116106075815a0cb0ecf4e51a1aab0220687eb9e309ccaf92c",
+  "corpora": {
+    "publicHash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "heldoutHash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "capturedCases": 0,
+    "breakerInputsEvaluated": 0,
+    "heldoutCases": 0
+  },
+  "candidate": {
+    "entry": "",
+    "files": [],
+    "model": "",
+    "rationale": ""
+  },
+  "agents": {
+    "builderModel": "scripted-builder-v1",
+    "breakerModel": "scripted-breaker-v1",
+    "promptBundleHash": "sha256:ba473db47bdae1664c92daca11159a1db768373ce10b6dccf9ab1a0b9c3213cb",
+    "tokens": 0,
+    "costUsd": 0
+  },
+  "loop": {
+    "repairRounds": 0,
+    "breakerRounds": 0,
+    "counterexamplesFound": 0,
+    "counterexamplesFixed": 0,
+    "breakerInputsEvaluated": 0,
+    "generatorCasesEvaluated": 0,
+    "regressionCases": 0,
+    "heldoutCasesEvaluated": 0,
+    "wallClockMs": 7988,
+    "tokens": 0,
+    "costUsd": 0
+  },
+  "gate": {
+    "verdict": "FAIL",
+    "checks": [
+      {
+        "id": "G0",
+        "name": "Gate not run",
+        "status": "SKIPPED",
+        "evidenceIds": [],
+        "message": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap."
+      }
+    ],
+    "metrics": {
+      "capturedCases": 0,
+      "breakerCases": 0,
+      "heldoutCases": 0,
+      "regressionCases": 0,
+      "deterministicCases": 0,
+      "differentialCases": 0,
+      "mismatches": 0,
+      "baselineTestsBefore": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0
+      },
+      "baselineTestsAfter": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0
+      },
+      "newTestsAdded": 0,
+      "mutationScore": 0,
+      "similarityScore": 0,
+      "packagesRemoved": 0,
+      "transitiveRemoved": 0,
+      "installScriptsRemoved": 0,
+      "installBytesDelta": 0,
+      "candidateFiles": 0,
+      "candidateLoc": 0
+    },
+    "failureCode": "R_SIDE_EFFECT",
+    "generatedAt": "2026-12-25T11:45:08.278Z"
+  },
+  "knownGaps": [],
+  "counterexamples": [],
+  "evidence": {
+    "headHash": "sha256:815ba9ee1e61546d63ff444d902aa4e50f84018a1317fbd3c24727910b5a506b",
+    "count": 4
+  },
+  "replayCommand": "npx cutloose replay tr_01MAPG9GVRTGQ5S6NWM1NNZS08 --offline",
+  "createdAt": "2026-12-25T11:45:08.280Z",
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZY39EkRJCtktQBV//M1fCEvL4fU2CAftKa/TldlQiWE=\n-----END PUBLIC KEY-----\n",
+    "signature": "5UN2C+J7kqI+I3ni1nA1dY/SUq/QvCJc5UkHdptmUHITrc87ngBcTPT+J9vnMFvjHEgfHH91lUyKF1DpqoN0CA=="
+  }
+}

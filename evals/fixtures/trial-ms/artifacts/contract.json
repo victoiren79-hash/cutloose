@@ -1,0 +1,1623 @@
+{
+  "version": "1.0",
+  "trialId": "tr_01MAPG87WB8NSTTK6B9V6WDYRS",
+  "repoCommit": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0",
+  "target": {
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT"
+  },
+  "runtime": {
+    "node": "v25.7.0",
+    "packageManager": "npm",
+    "imageDigest": "process-sandbox-v1"
+  },
+  "runner": "vitest",
+  "moduleSystem": "cjs",
+  "usedSymbols": [
+    {
+      "name": "default",
+      "kind": "function",
+      "callsiteCount": 216,
+      "publicExampleCount": 36,
+      "importStyles": [
+        "default"
+      ],
+      "observed": true
+    }
+  ],
+  "signatures": [
+    {
+      "symbol": "default",
+      "minArgs": 1,
+      "maxArgs": 2,
+      "argTypes": [
+        [
+          "string",
+          "number"
+        ],
+        [
+          "object"
+        ]
+      ],
+      "returnKinds": [
+        "number",
+        "string",
+        "undefined"
+      ],
+      "throws": true,
+      "async": false
+    }
+  ],
+  "importStyles": [
+    "default"
+  ],
+  "publicCases": [
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "gibberish"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3660000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "172800000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "45m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-5m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "172800000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3600000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "120000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2700000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500ms"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 week"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "60m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "10m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3300000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hour"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2700000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "3 Minutes"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "100"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3000000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "90s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "invalid"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "60000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1800000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "not-a-duration"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "7200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "nope"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 hours"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3540000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 day"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30 minutes"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "soon"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "300000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 days"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "4m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "２ days"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "5m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "25m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1800000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "250.5"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 month"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "15m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3600000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "169200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0m"
+        }
+      ]
+    }
+  ],
+  "publicExamples": [
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "120000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2h"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "7200000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "1000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "45m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "2700000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-5m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "-300000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        }
+      ],
+      "outcome": {
+        "ok": false,
+        "async": false,
+        "error": {
+          "t": "error",
+          "name": "Error",
+          "message": "val is not a non-empty string or a valid number. val=\"\""
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30s"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "30000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500ms"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "500"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 week"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "604800000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "60m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "3600000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "10m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "600000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hour"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "3600000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2700000"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "string",
+          "v": "45m"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "undefined"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "3 Minutes"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "180000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "1800000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "100"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "100"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "3600000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "86400000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "60000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "90s"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "90000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "invalid"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "undefined"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "31557600000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "soon"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "undefined"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 days"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "172800000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "4m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "240000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "２ days"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "undefined"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "5m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "300000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1800000"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "string",
+          "v": "30m"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "250.5"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "250.5"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 month"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "undefined"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5h"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "5400000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "15m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "900000"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3600000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "string",
+          "v": "1 hour"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "0"
+        }
+      }
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0m"
+        }
+      ],
+      "outcome": {
+        "ok": true,
+        "async": false,
+        "value": {
+          "t": "number",
+          "v": "0"
+        }
+      }
+    }
+  ],
+  "publicCorpusHash": "sha256:cd2c04bd051fd6d4a4f0d709b745545ca8b0eea8c8184e5df1666a87dfae4313",
+  "heldoutCorpusHash": "sha256:19f8a392c8543c4cf24a731eb4ac95bbab2fc36bab84f5c8e31695ab290bfe8b",
+  "heldoutCaseCount": 407,
+  "seedsPolicyHash": "sha256:9a34c48497d6c7531619e7933fb866c59deb42567ed7dfa9b99cf09f230f7765",
+  "purity": "pure",
+  "knownConstraints": [
+    "Target main entry: node_modules/ms/index.js (cjs)",
+    "The package's default export is callable as a function.",
+    "Observed calls: 216 across 1 symbol(s); 72 distinct replayable input(s).",
+    "The replacement must be import-compatible with the repository's module system and exports."
+  ],
+  "knownGapsHints": [
+    "Error message text differences are reported as known gaps (strictErrorMessages=false); error name/class, code and structure must match.",
+    "Behavior not exercised by the captured, generated or held-out corpora is not verified."
+  ],
+  "dynamicAccess": [],
+  "sideEffectSignals": [],
+  "nondeterminismSignals": [],
+  "excludedCapturedCount": 0,
+  "contractHash": "sha256:39966b5d7a0843a5d5c81debe5c2ffa40fa0893c19e35f808abc20fb44f54631"
+}

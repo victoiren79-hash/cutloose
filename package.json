@@ -1,0 +1,40 @@
+{
+  "name": "cutloose",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous dependency removal, verified by an adversarial Builder/Breaker loop.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @cutloose/web",
+    "build:web": "npm run build --workspace @cutloose/web",
+    "build:hosted": "tsx scripts/build-hosted.ts",
+    "start:web": "npm run start --workspace @cutloose/web",
+    "cli": "tsx apps/cli/src/main.ts",
+    "bundle:runtimes": "tsx scripts/bundle-runtimes.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "judge-check": "tsx scripts/judge-check.ts",
+    "claims-check": "tsx scripts/claims-check.ts",
+    "eval": "tsx evals/run.ts",
+    "prepare:demo": "npm install --prefix examples/demo-repo --no-audit --no-fund",
+    "fixtures": "tsx scripts/build-fixtures.ts",
+    "build:fixtures": "tsx scripts/build-fixtures.ts",
+    "clean-copy-check": "tsx scripts/clean-copy-check.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vitest": "^4.1.12"
+  }
+}

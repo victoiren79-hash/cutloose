@@ -1,0 +1,10 @@
+{
+  "repairRounds": 0,
+  "breakerRounds": 0,
+  "counterexamplesFound": 0,
+  "counterexamplesFixed": 0,
+  "breakerInputsEvaluated": 0,
+  "generatorCasesEvaluated": 0,
+  "regressionCases": 0,
+  "heldoutCasesEvaluated": 0
+}

@@ -1,0 +1,146 @@
+{
+  "id": "E7",
+  "name": "Missing evidence & refusals: every refusal carries an explicit reason code; zero false ships",
+  "status": "ok",
+  "summary": "12/12 refusal rules returned the expected code; clean input stays ELIGIBLE; recorded refusal fixture verified (REFUSED, no candidate/PR artifacts).",
+  "metrics": {
+    "rules": [
+      {
+        "id": "R1",
+        "description": "dynamic module access",
+        "expectedCode": "R_DYNAMIC_ACCESS",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_DYNAMIC_ACCESS"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R2",
+        "description": "side-effect package (network/fs/timers)",
+        "expectedCode": "R_SIDE_EFFECT",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_SIDE_EFFECT"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R3",
+        "description": "no baseline tests",
+        "expectedCode": "R_NO_BASELINE_TESTS",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_NO_BASELINE_TESTS"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R4",
+        "description": "nondeterministic behavior",
+        "expectedCode": "R_NONDETERMINISTIC",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_NONDETERMINISTIC"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R5",
+        "description": "surface larger than cap",
+        "expectedCode": "R_SURFACE_TOO_LARGE",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_SURFACE_TOO_LARGE"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R6",
+        "description": "unsupported ecosystem",
+        "expectedCode": "R_UNSUPPORTED_ECOSYSTEM",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_UNSUPPORTED_ECOSYSTEM"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R7",
+        "description": "denied by policy",
+        "expectedCode": "R_POLICY_DENIED",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_POLICY_DENIED"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R8",
+        "description": "peer dependency",
+        "expectedCode": "R_UNSUPPORTED_PACKAGE",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_UNSUPPORTED_PACKAGE"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R9",
+        "description": "native addon",
+        "expectedCode": "R_UNSUPPORTED_PACKAGE",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_UNSUPPORTED_PACKAGE"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R10",
+        "description": "no measurable value",
+        "expectedCode": "R_NO_VALUE",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_NO_VALUE"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R11",
+        "description": "package not used",
+        "expectedCode": "R_NOT_USED",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_NOT_USED",
+          "R_NO_BASELINE_TESTS"
+        ],
+        "ok": true
+      },
+      {
+        "id": "R12",
+        "description": "unusually large package source",
+        "expectedCode": "R_LIKELY_TOO_LARGE",
+        "eligibility": "REFUSED",
+        "codes": [
+          "R_LIKELY_TOO_LARGE"
+        ],
+        "ok": true
+      }
+    ],
+    "cleanInput": {
+      "eligibility": "ELIGIBLE",
+      "codes": []
+    },
+    "refusalFixture": {
+      "state": "REFUSED",
+      "outcomeCode": "R_SIDE_EFFECT",
+      "outcomeCodesMentioned": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+      "candidateArtifact": false,
+      "changesArtifact": false
+    }
+  },
+  "notes": [
+    "No PR can exist for REFUSED/UNPROVEN outcomes: the Gate (and therefore changes.json/pr-plan.json) is never reached, and the proof outcome is bound to the trial state (verified by replay checks P8/P10)."
+  ],
+  "ranAt": "2026-12-25T17:27:51.619Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "E11",
+  "name": "Value & claims: measurable removal deltas; every published number matches an artifact",
+  "status": "ok",
+  "summary": "Value: removes 1 package (0 transitive, 0 install scripts), install bytes delta -6721, replacement 54 LOC in 1 file(s); claims-check verified 21/21 claims across 10 doc file(s).",
+  "metrics": {
+    "value": {
+      "packagesRemoved": 1,
+      "transitiveRemoved": 0,
+      "installScriptsRemoved": 0,
+      "installBytesDelta": -6721,
+      "candidateFiles": 1,
+      "candidateLoc": 54,
+      "dependencyCountBefore": 2,
+      "dependencyCountAfter": 1
+    },
+    "claims": {
+      "ok": true,
+      "checked": 21,
+      "passed": 21,
+      "failed": 0,
+      "docFilesRead": [
+        "README.md",
+        "SUBMISSION.md",
+        "docs/architecture.md",
+        "docs/demo-script.md",
+        "docs/glossary.md",
+        "docs/judge-qa.md",
+        "docs/limits.md",
+        "docs/replay.md",
+        "docs/security.md",
+        "evals/README.md"
+      ],
+      "failures": []
+    }
+  },
+  "notes": [
+    "Value metrics come from the Gate report of the committed fixture (lockfile diff + manifest diff of the demo repository)."
+  ],
+  "ranAt": "2026-12-25T17:28:13.726Z"
+}

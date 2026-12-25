@@ -1,0 +1,555 @@
+{
+  "createdAt": "2026-12-25T11:45:07.521Z",
+  "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0",
+  "packageManager": "npm",
+  "nodeVersion": "v25.7.0",
+  "testCommand": "vitest run",
+  "typecheckCommand": "tsc --noEmit",
+  "buildCommand": "tsc --noEmit",
+  "tests": {
+    "runner": "vitest",
+    "command": "vitest run",
+    "total": 70,
+    "passed": 70,
+    "failed": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "tests/durations.test.ts › duration constants › exposes the expected millisecond constants",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 6.7690000000000055
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › parses short unit forms",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 1.5295000000000982
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › parses long unit forms case-insensitively",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.8744000000001506
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › treats a bare numeric string as milliseconds",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 1.0688000000000102
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › passes finite numbers through",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.5290999999999713
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › keeps negative durations negative when written as strings",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.3632999999999811
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › trims surrounding whitespace before parsing",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.3868999999999687
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › rejects empty, unparseable and non-finite inputs",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 3.616600000000062
+      },
+      {
+        "name": "tests/durations.test.ts › parseDuration › records the offending input on the error",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 1.638300000000072
+      },
+      {
+        "name": "tests/durations.test.ts › parseAmount › combines an amount and an explicit unit",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 1.2435999999997875
+      },
+      {
+        "name": "tests/durations.test.ts › parseAmount › normalises unit case and surrounding spaces",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.5600999999999203
+      },
+      {
+        "name": "tests/durations.test.ts › parseAmount › rejects unknown units",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.36560000000008586
+      },
+      {
+        "name": "tests/durations.test.ts › formatCompact › formats sub-minute values in seconds",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.4816000000000713
+      },
+      {
+        "name": "tests/durations.test.ts › formatCompact › formats sub-hour values in minutes",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.36009999999987485
+      },
+      {
+        "name": "tests/durations.test.ts › formatCompact › delegates hour-plus values to short formatting",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.6060999999999694
+      },
+      {
+        "name": "tests/durations.test.ts › formatCompact › rejects non-finite values",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.23649999999997817
+      },
+      {
+        "name": "tests/durations.test.ts › formatLong › formats with pluralisation",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.8963000000001102
+      },
+      {
+        "name": "tests/durations.test.ts › formatLong › formats zero and negatives through the underlying formatter",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.35179999999991196
+      },
+      {
+        "name": "tests/durations.test.ts › formatLong › rejects non-finite values",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.4092000000000553
+      },
+      {
+        "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › sums mixed duration inputs",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.7308000000000447
+      },
+      {
+        "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › clamps to bounds",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.505100000000084
+      },
+      {
+        "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › describes durations for humans",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 0.6449999999999818
+      },
+      {
+        "name": "tests/durations.test.ts › parseRange › parses inclusive ranges",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 2.3696000000002186
+      },
+      {
+        "name": "tests/durations.test.ts › parseRange › rejects malformed and inverted ranges",
+        "status": "passed",
+        "file": "tests/durations.test.ts",
+        "durationMs": 1.8444999999999254
+      },
+      {
+        "name": "tests/labels.test.ts › statusBadgeClass › builds base status classes",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 7.143400000000042
+      },
+      {
+        "name": "tests/labels.test.ts › statusBadgeClass › marks terminal statuses",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 1.6715999999998985
+      },
+      {
+        "name": "tests/labels.test.ts › statusBadgeClass › only pulses running deployments",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 0.44640000000003965
+      },
+      {
+        "name": "tests/labels.test.ts › timelineRowClass › combines index parity, selection and severity",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 1.1059000000000196
+      },
+      {
+        "name": "tests/labels.test.ts › windowChipClasses › accepts label arrays and extra flags",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 0.6768999999999323
+      },
+      {
+        "name": "tests/labels.test.ts › windowChipClasses › handles empty and missing label lists",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 0.5354999999999563
+      },
+      {
+        "name": "tests/labels.test.ts › deployButtonClass › handles variants, busy state and extra classes",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 0.831000000000131
+      },
+      {
+        "name": "tests/labels.test.ts › planPanelClass › reflects open, frozen and soon states",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 0.9194999999999709
+      },
+      {
+        "name": "tests/labels.test.ts › severityDotClass and labels › builds dot classes",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 1.1588000000001557
+      },
+      {
+        "name": "tests/labels.test.ts › severityDotClass and labels › humanizes statuses",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 1.1825000000001182
+      },
+      {
+        "name": "tests/labels.test.ts › severityDotClass and labels › composes full event rows",
+        "status": "passed",
+        "file": "tests/labels.test.ts",
+        "durationMs": 1.103800000000092
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › describes an open, healthy deployment",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 12.68100000000004
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › flags a window that opens within the hour",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 1.0471999999999753
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › flags the post-close freeze guard",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.7592000000001917
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › reports a fully closed window",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.9538000000000011
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › records SLA breaches",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 2.233800000000201
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › falls back to the default SLA when the configured one is invalid",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.47890000000006694
+      },
+      {
+        "name": "tests/plan.test.ts › planDeployment › handles long windows and multi-day labels",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.5889999999999418
+      },
+      {
+        "name": "tests/plan.test.ts › estimateSlots › computes how many deploys fit into a window",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.9092000000000553
+      },
+      {
+        "name": "tests/plan.test.ts › estimateSlots › returns zero for non-positive deploy durations",
+        "status": "passed",
+        "file": "tests/plan.test.ts",
+        "durationMs": 0.3930000000000291
+      },
+      {
+        "name": "tests/timeline.test.ts › timeline constants › exposes SLA and cadence defaults",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 5.210399999999936
+      },
+      {
+        "name": "tests/timeline.test.ts › parseOffset and cadence › parses offsets",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 1.0746999999998934
+      },
+      {
+        "name": "tests/timeline.test.ts › parseOffset and cadence › rejects unparseable offsets",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 3.718499999999949
+      },
+      {
+        "name": "tests/timeline.test.ts › parseOffset and cadence › selects cadence by severity",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 2.2935999999999694
+      },
+      {
+        "name": "tests/timeline.test.ts › normalizeEvents and buildTimeline › sorts events by offset and defaults severity",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 2.3677999999999884
+      },
+      {
+        "name": "tests/timeline.test.ts › normalizeEvents and buildTimeline › attaches absolute timestamps",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 2.934099999999944
+      },
+      {
+        "name": "tests/timeline.test.ts › formatElapsed › formats negative, sub-second and second ranges",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 1.0299999999999727
+      },
+      {
+        "name": "tests/timeline.test.ts › formatElapsed › formats minute and hour ranges in long form",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 0.6637000000000626
+      },
+      {
+        "name": "tests/timeline.test.ts › SLA helpers › resolves SLA strings safely",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 0.9848999999999251
+      },
+      {
+        "name": "tests/timeline.test.ts › SLA helpers › detects SLA breaches",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 1.005100000000084
+      },
+      {
+        "name": "tests/timeline.test.ts › SLA helpers › computes remaining SLA time",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 0.9554000000000542
+      },
+      {
+        "name": "tests/timeline.test.ts › totalElapsed › uses resolution time when available",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 0.8368000000000393
+      },
+      {
+        "name": "tests/timeline.test.ts › totalElapsed › falls back to the latest event offset",
+        "status": "passed",
+        "file": "tests/timeline.test.ts",
+        "durationMs": 0.3692000000000917
+      },
+      {
+        "name": "tests/windows.test.ts › window constants › exposes guard and lead defaults",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 5.7029999999999745
+      },
+      {
+        "name": "tests/windows.test.ts › resolveWindow › resolves a fully specified window",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 1.7110000000000127
+      },
+      {
+        "name": "tests/windows.test.ts › resolveWindow › applies defaults when optional fields are omitted",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.72199999999998
+      },
+      {
+        "name": "tests/windows.test.ts › resolveWindow › accepts long-form offsets",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 1.652900000000045
+      },
+      {
+        "name": "tests/windows.test.ts › formatSpan › formats sub-minute, minute and hour-plus spans",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 1.0867000000000644
+      },
+      {
+        "name": "tests/windows.test.ts › window state helpers › reports open state at the boundaries",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.795699999999897
+      },
+      {
+        "name": "tests/windows.test.ts › window state helpers › reports whether a window opens within the next hour",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 2.9714000000001306
+      },
+      {
+        "name": "tests/windows.test.ts › window state helpers › tracks the freeze window",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.45820000000003347
+      },
+      {
+        "name": "tests/windows.test.ts › window state helpers › humanizes remaining time",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.7240000000001601
+      },
+      {
+        "name": "tests/windows.test.ts › planning helpers › picks the next open window",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 1.379399999999805
+      },
+      {
+        "name": "tests/windows.test.ts › planning helpers › detects overlaps",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.6532999999999447
+      },
+      {
+        "name": "tests/windows.test.ts › planning helpers › computes free capacity in a day",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.4736000000000331
+      },
+      {
+        "name": "tests/windows.test.ts › planning helpers › summarizes a plan",
+        "status": "passed",
+        "file": "tests/windows.test.ts",
+        "durationMs": 0.5467999999998483
+      }
+    ],
+    "exitCode": 0,
+    "durationMs": 2955,
+    "capturedAt": "2026-12-25T11:45:05.917Z"
+  },
+  "directPackages": 6,
+  "totalPackages": 77,
+  "installScriptPackages": [
+    "fsevents"
+  ],
+  "manifest": {
+    "name": "pulse-deploy",
+    "version": "1.4.0",
+    "private": true,
+    "description": "Pulse — a deployment-window planner and incident timeline toolkit.",
+    "type": "module",
+    "license": "MIT",
+    "scripts": {
+      "test": "vitest run",
+      "test:watch": "vitest",
+      "typecheck": "tsc --noEmit",
+      "build": "tsc --noEmit"
+    },
+    "dependencies": {
+      "classnames": "2.5.1",
+      "ms": "2.1.3"
+    },
+    "devDependencies": {
+      "@types/ms": "^2.1.0",
+      "@types/node": "^22.0.0",
+      "typescript": "^5.9.0",
+      "vitest": "^4.1.0"
+    }
+  },
+  "lockfileBytes": 42305,
+  "files": [
+    {
+      "path": ".cutloose.yml",
+      "sha256": "a72035f6b4d66266b37a3afb2c828e46a90a14d503dda580a584d7fd1df23955",
+      "bytes": 545
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "92f1498dece25c93d02cbd620f9678c07e6b487501920d0a5d564ea1ccf600a7",
+      "bytes": 42305
+    },
+    {
+      "path": "package.json",
+      "sha256": "b86a56cb14c8efa75ebb2bb6b7478b41b08271d3c9535f3bb7634dff23f41d92",
+      "bytes": 540
+    },
+    {
+      "path": "src/durations.ts",
+      "sha256": "ef1bbbe21863f333aebcf8d50f9d1a37caaee8ca0d4d3d7f46edd01143f83e5c",
+      "bytes": 4037
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "96f24d3324475d0417ae1102837771bbccd3e497c3e081f1936d40ebcbe33db5",
+      "bytes": 149
+    },
+    {
+      "path": "src/labels.ts",
+      "sha256": "888717f426f6fe8cc880d912ddc720a16c6296781ee6241fef3401ca63d9e09a",
+      "bytes": 2694
+    },
+    {
+      "path": "src/plan.ts",
+      "sha256": "88f5a51cf1c2195222e66dc828e9c8e460c8f9643153f0239f6bbe485f33b1ba",
+      "bytes": 2764
+    },
+    {
+      "path": "src/timeline.ts",
+      "sha256": "aa04168bb304e28dccfe9f51092c5c94e5a9fe0749b31dda4b3323d0750ecce2",
+      "bytes": 3693
+    },
+    {
+      "path": "src/windows.ts",
+      "sha256": "82708deb191f345754203aff4c3c3a3ee9860f845e355ee263819102bfbfb128",
+      "bytes": 4140
+    },
+    {
+      "path": "tests/durations.test.ts",
+      "sha256": "f77e0719a4dbbe9f6e76c852b40f93af46fbf0078dcc777d665c81e7598f21ca",
+      "bytes": 6117
+    },
+    {
+      "path": "tests/labels.test.ts",
+      "sha256": "02347a19d72346cae96a9ae9b9d0e59b3fd7b46bb0a8bd2d7cf17164e43f2194",
+      "bytes": 3885
+    },
+    {
+      "path": "tests/plan.test.ts",
+      "sha256": "b8062dcb49faeff025419080c4bf5c93b2b6cca28614387ecbeeb7543fe73aa1",
+      "bytes": 4403
+    },
+    {
+      "path": "tests/timeline.test.ts",
+      "sha256": "5ac80e9987136990806488005444ebff9a9f18f25b02175b07ba261e392890d4",
+      "bytes": 4414
+    },
+    {
+      "path": "tests/windows.test.ts",
+      "sha256": "bab1a7aa0a7c2fa518a454b9b06bbc12397c3fea95d6ed97a1a63f0757c4eb41",
+      "bytes": 5136
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "27cd5341d4437b43a9579dbc1222fb3d7a94dd9572df69068c0383b707c75a84",
+      "bytes": 262
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "d25a815a983ade1a6726d166364ea5613d806b9d13473941ba36b29d78233e9d",
+      "bytes": 186
+    }
+  ],
+  "stabilityRuns": 2
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@cutloose/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@cutloose/agents": "0.1.0",
+    "@cutloose/analyzer": "0.1.0",
+    "@cutloose/core": "0.1.0",
+    "@cutloose/engine": "0.1.0",
+    "@cutloose/gate": "0.1.0",
+    "@cutloose/policy": "0.1.0",
+    "@cutloose/replay": "0.1.0",
+    "commander": "^12.1.0",
+    "tsx": "latest"
+  },
+  "bin": {
+    "cutloose": "./bin/cutloose.mjs"
+  }
+}

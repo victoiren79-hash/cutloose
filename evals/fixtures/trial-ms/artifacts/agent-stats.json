@@ -1,0 +1,53 @@
+{
+  "builderModel": "scripted-builder-v1",
+  "breakerModel": "scripted-breaker-v1",
+  "promptBundleHash": "sha256:ba473db47bdae1664c92daca11159a1db768373ce10b6dccf9ab1a0b9c3213cb",
+  "calls": [
+    {
+      "agent": "builder",
+      "model": "scripted-builder-v1",
+      "promptHash": "sha256:69bcfeb5dab4a43507e28cc3b452196945b0e9bac10cf4cd9254c5b943cdacf5",
+      "schemaVersion": "agent-output-v1",
+      "tokensIn": 100,
+      "tokensOut": 200,
+      "durationMs": 1,
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "agent": "breaker",
+      "model": "scripted-breaker-v1",
+      "promptHash": "sha256:c8147daf0b1c60a0009349fdf317a9a15a49defaaea48b0f37534aa7dd77cfa0",
+      "schemaVersion": "agent-output-v1",
+      "tokensIn": 50,
+      "tokensOut": 20,
+      "durationMs": 1,
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "agent": "builder",
+      "model": "scripted-builder-v1",
+      "promptHash": "sha256:605fa1d589ccd0761a5c029b972125c71b9925bc7b74627a7a4b32cb1296e76b",
+      "schemaVersion": "agent-output-v1",
+      "tokensIn": 100,
+      "tokensOut": 200,
+      "durationMs": 1,
+      "attempt": 1,
+      "ok": true
+    },
+    {
+      "agent": "breaker",
+      "model": "scripted-breaker-v1",
+      "promptHash": "sha256:d7db9aa5dd3a9ceaaa6b0e77fe076a0b89c84fe5157d518ad7ecd181ee7be59e",
+      "schemaVersion": "agent-output-v1",
+      "tokensIn": 50,
+      "tokensOut": 20,
+      "durationMs": 1,
+      "attempt": 1,
+      "ok": true
+    }
+  ],
+  "tokens": 740,
+  "costUsd": 0
+}

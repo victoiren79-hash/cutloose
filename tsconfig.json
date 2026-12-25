@@ -1,0 +1,30 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@cutloose/core": ["./packages/core/src/index.ts"],
+      "@cutloose/policy": ["./packages/policy/src/index.ts"],
+      "@cutloose/analyzer": ["./packages/analyzer/src/index.ts"],
+      "@cutloose/sandbox": ["./packages/sandbox/src/index.ts"],
+      "@cutloose/recorder": ["./packages/recorder/src/index.ts"],
+      "@cutloose/oracle": ["./packages/oracle/src/index.ts"],
+      "@cutloose/agents": ["./packages/agents/src/index.ts"],
+      "@cutloose/gate": ["./packages/gate/src/index.ts"],
+      "@cutloose/engine": ["./packages/engine/src/index.ts"],
+      "@cutloose/replay": ["./packages/replay/src/index.ts"]
+    }
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "apps/cli/src/**/*.ts",
+    "scripts/**/*.ts",
+    "evals/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "apps/web",
+    "examples",
+    "**/dist"
+  ]
+}

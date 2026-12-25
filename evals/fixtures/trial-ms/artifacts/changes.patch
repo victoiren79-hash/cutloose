@@ -1,0 +1,1307 @@
+diff --git a/package-lock.json b/package-lock.json
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -9,8 +9,7 @@
+       "version": "1.4.0",
+       "license": "MIT",
+       "dependencies": {
+-        "classnames": "2.5.1",
+-        "ms": "2.1.3"
++        "classnames": "2.5.1"
+       },
+       "devDependencies": {
+         "@types/ms": "^2.1.0",
+@@ -851,12 +850,6 @@
+         "@jridgewell/sourcemap-codec": "^1.5.5"
+       }
+     },
+-    "node_modules/ms": {
+-      "version": "2.1.3",
+-      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+-      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+-      "license": "MIT"
+-    },
+     "node_modules/nanoid": {
+       "version": "3.3.20",
+       "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+
+diff --git a/package.json b/package.json
+--- a/package.json
++++ b/package.json
+@@ -12,8 +12,7 @@
+     "build": "tsc --noEmit"
+   },
+   "dependencies": {
+-    "classnames": "2.5.1",
+-    "ms": "2.1.3"
++    "classnames": "2.5.1"
+   },
+   "devDependencies": {
+     "@types/ms": "^2.1.0",
+
+diff --git a/src/durations.ts b/src/durations.ts
+--- a/src/durations.ts
++++ b/src/durations.ts
+@@ -1,4 +1,4 @@
+-import ms from "ms";
++import ms from "./lib/replacements/ms";
+ 
+ /** Parsed duration in milliseconds. */
+ export type Millis = number;
+
+diff --git a/src/lib/replacements/ms.ts b/src/lib/replacements/ms.ts
+new file mode 100644
++++ b/src/lib/replacements/ms.ts
+@@ -0,0 +1,62 @@
++const SECOND = 1000;
++const MINUTE = 60 * SECOND;
++const HOUR = 60 * MINUTE;
++const DAY = 24 * HOUR;
++const WEEK = 7 * DAY;
++const YEAR = 365.25 * DAY;
++
++const UNIT_SCALE: Record<string, number> = {
++  milliseconds: 1, millisecond: 1, msecs: 1, msec: 1, ms: 1,
++  seconds: SECOND, second: SECOND, secs: SECOND, sec: SECOND, s: SECOND,
++  minutes: MINUTE, minute: MINUTE, mins: MINUTE, min: MINUTE, m: MINUTE,
++  hours: HOUR, hour: HOUR, hrs: HOUR, hr: HOUR, h: HOUR,
++  days: DAY, day: DAY, d: DAY,
++  weeks: WEEK, week: WEEK, w: WEEK,
++  years: YEAR, year: YEAR, yrs: YEAR, yr: YEAR, y: YEAR,
++};
++
++const DURATION_RE = /^(-?(?:\d+)?\.?\d+) *(milliseconds?|msecs?|ms|seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|weeks?|w|years?|yrs?|y)?$/i;
++
++function parseDuration(input: string): number | undefined {
++  if (input.length > 100) return undefined;
++  const match = DURATION_RE.exec(input);
++  if (!match) return undefined;
++  const amount = parseFloat(match[1]);
++  const scale = UNIT_SCALE[(match[2] || "ms").toLowerCase()];
++  if (scale === undefined) return undefined;
++  return amount * scale;
++}
++
++function pluralize(value: number, magnitude: number, unit: number, noun: string): string {
++  const suffix = magnitude >= unit * 1.5 ? "s" : "";
++  return Math.round(value / unit) + " " + noun + suffix;
++}
++
++function formatLong(value: number): string {
++  const magnitude = Math.abs(value);
++  if (magnitude >= DAY) return pluralize(value, magnitude, DAY, "day");
++  if (magnitude >= HOUR) return pluralize(value, magnitude, HOUR, "hour");
++  if (magnitude >= MINUTE) return pluralize(value, magnitude, MINUTE, "minute");
++  if (magnitude >= SECOND) return pluralize(value, magnitude, SECOND, "second");
++  return value + " ms";
++}
++
++function formatShort(value: number): string {
++  const magnitude = Math.abs(value);
++  if (magnitude >= DAY) return Math.round(value / DAY) + "d";
++  if (magnitude >= HOUR) return Math.round(value / HOUR) + "h";
++  if (magnitude >= MINUTE) return Math.round(value / MINUTE) + "m";
++  if (magnitude >= SECOND) return Math.round(value / SECOND) + "s";
++  return value + "ms";
++}
++
++function ms(value: number, options?: { long: boolean }): string;
++function ms(value: string): number;
++function ms(value: string | number, options?: { long?: boolean }): string | number | undefined {
++  const opts = options ?? {};
++  if (typeof value === "string" && value.length > 0) return parseDuration(value);
++  if (typeof value === "number" && Number.isFinite(value)) return opts.long ? formatLong(value) : formatShort(value);
++  throw new Error("val is not a non-empty string or a valid number. val=" + JSON.stringify(value));
++}
++
++export default ms;
+
+diff --git a/src/timeline.ts b/src/timeline.ts
+--- a/src/timeline.ts
++++ b/src/timeline.ts
+@@ -1,4 +1,4 @@
+-import ms from "ms";
++import ms from "./lib/replacements/ms";
+ import { ONE_MINUTE, ONE_SECOND, parseWithMs, type Millis } from "./durations.js";
+ 
+ export type Severity = "info" | "warning" | "critical";
+
+diff --git a/src/windows.ts b/src/windows.ts
+--- a/src/windows.ts
++++ b/src/windows.ts
+@@ -1,4 +1,4 @@
+-import ms from "ms";
++import ms from "./lib/replacements/ms";
+ import { ONE_DAY, ONE_HOUR, ONE_MINUTE, parseDuration, parseWithMs, type Millis } from "./durations.js";
+ 
+ export interface DeploymentWindowInput {
+
+diff --git a/tests/cutloose/_cutloose_helpers.mjs b/tests/cutloose/_cutloose_helpers.mjs
+new file mode 100644
++++ b/tests/cutloose/_cutloose_helpers.mjs
+@@ -0,0 +1,658 @@
++/* Generated by scripts/bundle-runtimes.ts — do not edit by hand. Source: packages/oracle/src/test-helper.ts */
++
++// packages/core/src/canonical.ts
++var MAX_DEPTH = 64;
++function numberToCanon(n) {
++  if (Number.isNaN(n)) return { t: "number", v: "NaN" };
++  if (n === 0 && Object.is(n, -0)) return { t: "number", v: "-0" };
++  if (n === Infinity) return { t: "number", v: "Infinity" };
++  if (n === -Infinity) return { t: "number", v: "-Infinity" };
++  return { t: "number", v: String(n) };
++}
++function tagOf(v) {
++  try {
++    return Object.prototype.toString.call(v);
++  } catch {
++    return "[object Unknown]";
++  }
++}
++function isErrorLike(v) {
++  if (v instanceof Error) return true;
++  const tag = tagOf(v);
++  return tag === "[object Error]" || tag === "[object DOMException]";
++}
++function symbolToString(s) {
++  const key = Symbol.keyFor(s);
++  if (key !== void 0) return `Symbol.for(${key})`;
++  return `Symbol(${s.description ?? ""})`;
++}
++function functionCanon(fn) {
++  let name = "anonymous";
++  let kind = "function";
++  try {
++    name = fn.name || "anonymous";
++    const src = Function.prototype.toString.call(fn);
++    if (/^class[\s{]/.test(src)) kind = "class";
++  } catch {
++  }
++  return { t: "function", name, kind };
++}
++function serializeError(err, depth, stack) {
++  let name = "Error";
++  let message = "";
++  let code;
++  const props = [];
++  try {
++    name = typeof err.name === "string" ? String(err.name) : "Error";
++    message = typeof err.message === "string" ? String(err.message) : "";
++    const c = err.code;
++    if (c !== void 0) code = serializeInner(c, depth + 1, stack);
++    for (const key of Object.keys(err)) {
++      if (key === "name" || key === "message" || key === "stack" || key === "code") continue;
++      const desc = Object.getOwnPropertyDescriptor(err, key);
++      if (!desc) continue;
++      if (desc.get) props.push([key, { t: "opaque", note: "accessor" }]);
++      else props.push([key, serializeInner(desc.value, depth + 1, stack)]);
++    }
++  } catch {
++  }
++  const out = { t: "error", name, message };
++  if (code !== void 0) out.code = code;
++  if (props.length) out.props = props;
++  return out;
++}
++function serializeObject(v, depth, stack) {
++  let proto;
++  try {
++    const p = Object.getPrototypeOf(v);
++    if (p === null) proto = "null";
++    else if (p === Object.prototype) proto = "plain";
++    else {
++      const ctorName = p.constructor?.name;
++      proto = `class:${ctorName || "anonymous"}`;
++    }
++  } catch {
++    proto = "unknown";
++  }
++  const entries = [];
++  try {
++    for (const key of Object.keys(v)) {
++      const desc = Object.getOwnPropertyDescriptor(v, key);
++      if (!desc) continue;
++      if (desc.get || desc.set) entries.push([key, { t: "opaque", note: "accessor" }]);
++      else entries.push([key, serializeInner(desc.value, depth + 1, stack)]);
++    }
++  } catch {
++    return { t: "opaque", note: "unreadable-object" };
++  }
++  const symbols = [];
++  try {
++    for (const sym of Object.getOwnPropertySymbols(v)) {
++      const desc = Object.getOwnPropertyDescriptor(v, sym);
++      if (!desc || !desc.enumerable) continue;
++      const key = symbolToString(sym);
++      if (desc.get || desc.set) symbols.push([key, { t: "opaque", note: "accessor" }]);
++      else symbols.push([key, serializeInner(desc.value, depth + 1, stack)]);
++    }
++  } catch {
++  }
++  let frozen = false;
++  try {
++    frozen = Object.isFrozen(v);
++  } catch {
++  }
++  const out = { t: "object", proto, entries };
++  if (symbols.length) out.symbols = symbols;
++  if (frozen) out.frozen = true;
++  return out;
++}
++function serializeArray(v, depth, stack) {
++  const items = [];
++  const len = v.length;
++  for (let i = 0; i < len; i++) {
++    if (!(i in v)) {
++      items.push({ t: "hole" });
++      continue;
++    }
++    const desc = Object.getOwnPropertyDescriptor(v, i);
++    if (desc && (desc.get || desc.set)) items.push({ t: "opaque", note: "accessor" });
++    else if (desc) items.push(serializeInner(desc.value, depth + 1, stack));
++    else items.push({ t: "undefined" });
++  }
++  const extra = [];
++  try {
++    for (const key of Object.keys(v)) {
++      if (/^(0|[1-9]\d*)$/.test(key) && Number(key) < len) continue;
++      const desc = Object.getOwnPropertyDescriptor(v, key);
++      if (!desc) continue;
++      extra.push([
++        key,
++        desc.get || desc.set ? { t: "opaque", note: "accessor" } : serializeInner(desc.value, depth + 1, stack)
++      ]);
++    }
++  } catch {
++  }
++  let frozen = false;
++  try {
++    frozen = Object.isFrozen(v);
++  } catch {
++  }
++  const out = { t: "array", items };
++  if (extra.length) out.extra = extra;
++  if (frozen) out.frozen = true;
++  return out;
++}
++function serializeInner(value, depth, stack) {
++  if (value === void 0) return { t: "undefined" };
++  if (value === null) return { t: "null" };
++  const ty = typeof value;
++  if (ty === "boolean") return { t: "boolean", v: value };
++  if (ty === "number") return numberToCanon(value);
++  if (ty === "string") return { t: "string", v: value };
++  if (ty === "bigint") return { t: "bigint", v: value.toString() };
++  if (ty === "symbol") return { t: "symbol", v: symbolToString(value) };
++  if (ty === "function") return functionCanon(value);
++  if (depth > MAX_DEPTH) return { t: "opaque", note: "max-depth" };
++  const obj = value;
++  if (stack.has(obj)) return { t: "opaque", note: "circular" };
++  stack.add(obj);
++  try {
++    if (Array.isArray(obj)) return serializeArray(obj, depth, stack);
++    const tag = tagOf(obj);
++    if (obj instanceof Date || tag === "[object Date]") {
++      const ms = Date.prototype.getTime.call(obj);
++      return { t: "date", v: Number.isNaN(ms) ? "Invalid" : new Date(ms).toISOString() };
++    }
++    if (obj instanceof RegExp || tag === "[object RegExp]") {
++      const re = obj;
++      return { t: "regexp", source: re.source, flags: re.flags };
++    }
++    if (isErrorLike(obj)) return serializeError(obj, depth, stack);
++    if (tag === "[object Promise]") return { t: "opaque", note: "promise" };
++    if (tag === "[object WeakMap]" || tag === "[object WeakSet]") return { t: "opaque", note: "weak-collection" };
++    if (tag === "[object ArrayBuffer]") return { t: "opaque", note: `arraybuffer:${obj.byteLength}` };
++    if (tag === "[object SharedArrayBuffer]") return { t: "opaque", note: "shared-arraybuffer" };
++    if (typeof Buffer !== "undefined" && Buffer.isBuffer(obj)) {
++      return { t: "buffer", base64: Buffer.prototype.toString.call(obj, "base64") };
++    }
++    if (ArrayBuffer.isView(obj)) {
++      if (tag === "[object DataView]") return { t: "opaque", note: "dataview" };
++      const ta = obj;
++      const kind = obj.constructor?.name ?? "TypedArray";
++      const values = [];
++      const length = typeof ta.length === "number" ? ta.length : 0;
++      for (let i = 0; i < length; i++) {
++        const el = obj[i];
++        values.push(typeof el === "bigint" ? `${el}n` : numberToCanon(el).v);
++      }
++      return { t: "typedarray", kind, values };
++    }
++    if (obj instanceof Map || tag === "[object Map]") {
++      const entries = [];
++      for (const [k, val] of obj) {
++        entries.push([serializeInner(k, depth + 1, stack), serializeInner(val, depth + 1, stack)]);
++      }
++      return { t: "map", entries };
++    }
++    if (obj instanceof Set || tag === "[object Set]") {
++      const values = [];
++      for (const val of obj) values.push(serializeInner(val, depth + 1, stack));
++      return { t: "set", values };
++    }
++    return serializeObject(obj, depth, stack);
++  } catch {
++    return { t: "opaque", note: "unserializable" };
++  } finally {
++    stack.delete(obj);
++  }
++}
++function serializeValue(value) {
++  return serializeInner(value, 0, /* @__PURE__ */ new Set());
++}
++function canonicalJson(value) {
++  if (value === null || typeof value !== "object") {
++    if (typeof value === "number") {
++      if (Number.isNaN(value)) return '"__NaN__"';
++      if (value === Infinity) return '"__Infinity__"';
++      if (value === -Infinity) return '"__-Infinity__"';
++      if (Object.is(value, -0)) return '"__-0__"';
++    }
++    if (typeof value === "bigint") return `"${value.toString()}n"`;
++    if (value === void 0) return "null";
++    return JSON.stringify(value);
++  }
++  if (Array.isArray(value)) return `[${value.map((v) => canonicalJson(v)).join(",")}]`;
++  const obj = value;
++  const keys = Object.keys(obj).filter((k) => obj[k] !== void 0).sort();
++  return `{${keys.map((k) => `${JSON.stringify(k)}:${canonicalJson(obj[k])}`).join(",")}}`;
++}
++function numberLiteral(v) {
++  if (v === "NaN" || v === "Infinity" || v === "-Infinity" || v === "-0") return v;
++  return v;
++}
++function renderCanon(c, opts = {}) {
++  const maxString = opts.maxString ?? 160;
++  const truncStr = (s) => {
++    if (s.length <= maxString) return JSON.stringify(s);
++    return `${JSON.stringify(s.slice(0, maxString))}\u2026(${s.length} chars)`;
++  };
++  switch (c.t) {
++    case "undefined":
++      return "undefined";
++    case "null":
++      return "null";
++    case "boolean":
++      return String(c.v);
++    case "number":
++      return numberLiteral(c.v);
++    case "string":
++      return truncStr(c.v);
++    case "bigint":
++      return `${c.v}n`;
++    case "symbol":
++      return c.v;
++    case "function":
++      return `[${c.kind === "class" ? "class" : "Function"} ${c.name}]`;
++    case "array": {
++      const items = c.items.map((it) => it.t === "hole" ? "<hole>" : renderCanon(it, opts));
++      for (const [k, val] of c.extra ?? []) items.push(`${JSON.stringify(k)}: ${renderCanon(val, opts)}`);
++      return `[${items.join(", ")}]`;
++    }
++    case "object": {
++      const parts = c.entries.map(([k, v]) => `${JSON.stringify(k)}: ${renderCanon(v, opts)}`);
++      for (const [k, v] of c.symbols ?? []) parts.push(`[${k}]: ${renderCanon(v, opts)}`);
++      const prefix = c.proto === "plain" ? "" : c.proto === "null" ? "[null-proto] " : `[${c.proto}] `;
++      return `${prefix}{${parts.join(", ")}}`;
++    }
++    case "date":
++      return c.v === "Invalid" ? "new Date(NaN)" : `new Date(${JSON.stringify(c.v)})`;
++    case "regexp":
++      return `/${c.source}/${c.flags}`;
++    case "map": {
++      const parts = c.entries.map(([k, v]) => `[${renderCanon(k, opts)}, ${renderCanon(v, opts)}]`);
++      return `new Map([${parts.join(", ")}])`;
++    }
++    case "set": {
++      const parts = c.values.map((v) => renderCanon(v, opts));
++      return `new Set([${parts.join(", ")}])`;
++    }
++    case "typedarray":
++      return `new ${c.kind}([${c.values.join(", ")}])`;
++    case "buffer":
++      return `Buffer.from(${JSON.stringify(c.base64)}, "base64")`;
++    case "error": {
++      const code = c.code ? `, code: ${renderCanon(c.code, opts)}` : "";
++      const props = (c.props ?? []).map(([k, v]) => `${k}: ${renderCanon(v, opts)}`).join(", ");
++      const extra = props ? ` { ${props} }` : "";
++      return `${c.name}(${truncStr(c.message)}${code})${extra}`;
++    }
++    case "opaque":
++      return `<${c.note}>`;
++  }
++}
++function errorParts(c) {
++  if (c.t === "error") {
++    return {
++      name: c.name,
++      message: c.message,
++      rest: canonicalJson({ code: c.code ?? null, props: c.props ?? [] })
++    };
++  }
++  return { name: "NonError:" + c.t, message: "", rest: canonicalJson(c) };
++}
++function describeOutcome(o) {
++  const asyncPrefix = o.async ? "async " : "";
++  if (o.ok) return `${asyncPrefix}returns ${renderCanon(o.value, { maxString: 80 })}`;
++  return `${asyncPrefix}throws ${renderCanon(o.error, { maxString: 80 })}`;
++}
++function compareOutcomes(expected, actual, opts = {}) {
++  const strict = opts.strictErrorMessages ?? false;
++  const mutationsDiffer = (() => {
++    const a = expected.argsAfter ?? [];
++    const b = actual.argsAfter ?? [];
++    const len = Math.max(a.length, b.length);
++    for (let i = 0; i < len; i++) {
++      if (canonicalJson(a[i] ?? null) !== canonicalJson(b[i] ?? null)) return true;
++    }
++    return false;
++  })();
++  if (expected.ok !== actual.ok) {
++    return {
++      match: false,
++      kind: "error",
++      messageOnly: false,
++      summary: `original ${describeOutcome(expected)} but candidate ${describeOutcome(actual)}`
++    };
++  }
++  if (expected.async !== actual.async) {
++    return {
++      match: false,
++      kind: "async",
++      messageOnly: false,
++      summary: `original ${expected.async ? "resolved asynchronously" : "returned synchronously"} but candidate ${actual.async ? "resolved asynchronously" : "returned synchronously"}`
++    };
++  }
++  if (expected.ok && actual.ok) {
++    if (canonicalJson(expected.value) !== canonicalJson(actual.value)) {
++      return {
++        match: false,
++        kind: "value",
++        messageOnly: false,
++        summary: `original returns ${renderCanon(expected.value, { maxString: 80 })} but candidate returns ${renderCanon(
++          actual.value,
++          { maxString: 80 }
++        )}`
++      };
++    }
++    if (mutationsDiffer) {
++      return {
++        match: false,
++        kind: "mutation",
++        messageOnly: false,
++        summary: "original and candidate mutate their arguments differently"
++      };
++    }
++    return { match: true, kind: "match", messageOnly: false, summary: "match" };
++  }
++  const exp = errorParts(expected.error);
++  const act = errorParts(actual.error);
++  if (exp.name !== act.name) {
++    return {
++      match: false,
++      kind: "error-class",
++      messageOnly: false,
++      summary: `original throws ${exp.name} but candidate throws ${act.name}`
++    };
++  }
++  if (exp.rest !== act.rest) {
++    return {
++      match: false,
++      kind: "error",
++      messageOnly: false,
++      summary: `error structure differs: original ${describeOutcome(expected)} vs candidate ${describeOutcome(actual)}`
++    };
++  }
++  if (exp.message !== act.message) {
++    const summary = `error message differs: original ${JSON.stringify(exp.message)} vs candidate ${JSON.stringify(act.message)}`;
++    return {
++      match: !strict,
++      kind: "message-only",
++      messageOnly: true,
++      summary
++    };
++  }
++  if (mutationsDiffer) {
++    return {
++      match: false,
++      kind: "mutation",
++      messageOnly: false,
++      summary: "arguments were mutated differently before throwing"
++    };
++  }
++  return { match: true, kind: "match", messageOnly: false, summary: "match" };
++}
++
++// packages/core/src/types.ts
++var TRIAL_PHASES = [
++  "OPEN",
++  "BASELINE",
++  "ELIGIBILITY",
++  "WATCH",
++  "BUILD",
++  "BREAK",
++  "REPAIR",
++  "GATE",
++  "SHIP"
++];
++var TRIAL_OUTCOMES = ["SHIPPED", "UNPROVEN", "REFUSED", "FAILED", "CANCELLED"];
++var TRIAL_STATES = [...TRIAL_PHASES, "AWAITING_APPROVAL", ...TRIAL_OUTCOMES];
++
++// packages/oracle/src/valuespec.ts
++function parseNumberSpec(v) {
++  if (v === "NaN") return NaN;
++  if (v === "-0") return -0;
++  if (v === "Infinity") return Infinity;
++  if (v === "-Infinity") return -Infinity;
++  const n = Number(v);
++  if (Number.isNaN(n) && v !== "NaN") throw new Error(`invalid number spec: ${v}`);
++  return n;
++}
++function materialize(spec) {
++  switch (spec.k) {
++    case "undefined":
++      return void 0;
++    case "null":
++      return null;
++    case "boolean":
++      return spec.v;
++    case "number":
++      return parseNumberSpec(spec.v);
++    case "string":
++      return spec.v;
++    case "bigint":
++      return BigInt(spec.v);
++    case "array": {
++      const arr = [];
++      for (const it of spec.items) {
++        if (it.k === "hole") {
++          arr.length += 1;
++          continue;
++        }
++        arr.push(materialize(it));
++      }
++      return arr;
++    }
++    case "object": {
++      const obj = spec.proto === "null" ? /* @__PURE__ */ Object.create(null) : {};
++      for (const [key, valueSpec] of spec.entries) {
++        Object.defineProperty(obj, key, {
++          value: materialize(valueSpec),
++          enumerable: true,
++          writable: true,
++          configurable: true
++        });
++      }
++      if (spec.coerceValueOf) {
++        const v = spec.coerceValueOf;
++        Object.defineProperty(obj, "valueOf", {
++          value: function valueOf() {
++            return materialize(v);
++          },
++          enumerable: false,
++          writable: true,
++          configurable: true
++        });
++      }
++      if (spec.coerceToString) {
++        const t = spec.coerceToString;
++        Object.defineProperty(obj, "toString", {
++          value: function toString() {
++            return materialize(t);
++          },
++          enumerable: false,
++          writable: true,
++          configurable: true
++        });
++      }
++      for (const g of spec.getters ?? []) {
++        const gs = g;
++        Object.defineProperty(obj, gs.key, {
++          enumerable: true,
++          configurable: true,
++          get() {
++            if (gs.throwMessage !== void 0) throw new Error(gs.throwMessage);
++            return gs.value ? materialize(gs.value) : void 0;
++          }
++        });
++      }
++      if (spec.frozen) Object.freeze(obj);
++      return obj;
++    }
++    case "date":
++      return spec.v === "invalid" ? /* @__PURE__ */ new Date(NaN) : new Date(spec.v);
++    case "regexp":
++      return new RegExp(spec.source, spec.flags);
++    case "map":
++      return new Map(spec.entries.map(([k, v]) => [materialize(k), materialize(v)]));
++    case "set":
++      return new Set(spec.values.map((v) => materialize(v)));
++    case "typedarray": {
++      const Ctor = globalThis[spec.kind];
++      if (typeof Ctor !== "function" || !/Array$/.test(spec.kind) || spec.kind === "Array") {
++        throw new Error(`unsupported typed array kind: ${spec.kind}`);
++      }
++      return new Ctor(spec.values);
++    }
++    case "buffer":
++      return Buffer.from(spec.base64, "base64");
++    case "symbol":
++      return Symbol(spec.description);
++    case "function": {
++      const specFn = spec;
++      const fn = function() {
++        if (specFn.throws) throw new Error("test function threw");
++        if (specFn.returns) return materialize(specFn.returns);
++        return void 0;
++      };
++      if (specFn.name) {
++        try {
++          Object.defineProperty(fn, "name", { value: specFn.name });
++        } catch {
++        }
++      }
++      return fn;
++    }
++    case "error": {
++      const Ctor = globalThis[spec.name];
++      if (typeof Ctor === "function" && /Error$/.test(spec.name)) {
++        return new Ctor(spec.message);
++      }
++      const err = new Error(spec.message);
++      err.name = spec.name;
++      return err;
++    }
++  }
++}
++function resolveSymbol(mod, symbol) {
++  if (mod === null || mod === void 0) return void 0;
++  const m = mod;
++  const def = m.default;
++  if (symbol === "default") {
++    if (typeof mod === "function") return mod;
++    if (typeof def === "function") return def;
++    return void 0;
++  }
++  if (typeof m[symbol] === "function") return m[symbol];
++  if (def && (typeof def === "object" || typeof def === "function")) {
++    const v = def[symbol];
++    if (typeof v === "function") return v;
++  }
++  return void 0;
++}
++function mutationSnapshot(args, before) {
++  let changed = false;
++  const out = [];
++  for (let i = 0; i < args.length; i++) {
++    let after;
++    try {
++      after = serializeValue(args[i]);
++    } catch {
++      after = { t: "opaque", note: "unserializable" };
++    }
++    if (canonicalJson(before[i]) !== canonicalJson(after)) {
++      changed = true;
++      out.push(after);
++    } else {
++      out.push(null);
++    }
++  }
++  return changed ? out : void 0;
++}
++var TIMEOUT_MARK = /* @__PURE__ */ Symbol("cutloose-timeout");
++var realSetTimeout = setTimeout;
++var realClearTimeout = clearTimeout;
++function withTimeout(value, ms) {
++  if (!ms || ms <= 0) return value;
++  return new Promise((resolve, reject) => {
++    const timer = realSetTimeout(() => reject(TIMEOUT_MARK), ms);
++    value.then(
++      (v) => {
++        realClearTimeout(timer);
++        resolve(v);
++      },
++      (e) => {
++        realClearTimeout(timer);
++        reject(e);
++      }
++    );
++  });
++}
++function isTimeoutMark(e) {
++  return e === TIMEOUT_MARK;
++}
++async function invokeCase(mod, c, opts = {}) {
++  const fn = resolveSymbol(mod, c.symbol);
++  if (!fn) return { missingExport: true };
++  let args;
++  try {
++    args = c.args.map((a) => materialize(a));
++  } catch (e) {
++    return { materializeError: e instanceof Error ? e.message : String(e) };
++  }
++  const before = args.map((a) => serializeValue(a));
++  let result;
++  let threw = false;
++  let error;
++  try {
++    result = Reflect.apply(fn, void 0, args);
++  } catch (e) {
++    threw = true;
++    error = e;
++  }
++  if (!threw && result !== null && (typeof result === "object" || typeof result === "function") && typeof result.then === "function") {
++    try {
++      const value = await withTimeout(Promise.resolve(result), opts.asyncTimeoutMs ?? 3e3);
++      const argsAfter2 = mutationSnapshot(args, before);
++      const outcome2 = { ok: true, async: true, value: serializeValue(value) };
++      if (argsAfter2) outcome2.argsAfter = argsAfter2;
++      return { outcome: outcome2 };
++    } catch (e) {
++      if (isTimeoutMark(e)) return { timedOut: true };
++      const argsAfter2 = mutationSnapshot(args, before);
++      const outcome2 = { ok: false, async: true, error: serializeValue(e) };
++      if (argsAfter2) outcome2.argsAfter = argsAfter2;
++      return { outcome: outcome2 };
++    }
++  }
++  const argsAfter = mutationSnapshot(args, before);
++  if (threw) {
++    const outcome2 = { ok: false, async: false, error: serializeValue(error) };
++    if (argsAfter) outcome2.argsAfter = argsAfter;
++    return { outcome: outcome2 };
++  }
++  const outcome = { ok: true, async: false, value: serializeValue(result) };
++  if (argsAfter) outcome.argsAfter = argsAfter;
++  return { outcome };
++}
++
++// packages/oracle/src/test-helper.ts
++async function runAndCompare(mod, c, opts = {}) {
++  const res = await invokeCase(mod, { symbol: c.symbol, args: c.args }, {
++    asyncTimeoutMs: opts.asyncTimeoutMs ?? 3e3
++  });
++  if (res.missingExport) {
++    return { match: false, kind: "error", summary: `export "${c.symbol}" is missing or not callable` };
++  }
++  if (res.timedOut) {
++    return { match: false, kind: "async", summary: "call timed out (the original package did not)" };
++  }
++  if (!res.outcome) {
++    return { match: false, kind: "error", summary: res.materializeError ?? "no outcome" };
++  }
++  const cmp = compareOutcomes(c.expected, res.outcome, { strictErrorMessages: opts.strictErrorMessages });
++  return { match: cmp.match, kind: cmp.kind, summary: cmp.summary };
++}
++export {
++  resolveSymbol,
++  runAndCompare
++};
+
+diff --git a/tests/cutloose/ms.behavior.test.ts b/tests/cutloose/ms.behavior.test.ts
+new file mode 100644
++++ b/tests/cutloose/ms.behavior.test.ts
+@@ -0,0 +1,91 @@
++// @ts-nocheck
++// Generated by Cutloose — permanent behavioral regression tests for the replacement of ms@2.1.3.
++// Expected outcomes were recorded by executing the original package (the oracle).
++import { describe, it, expect } from "vitest";
++import * as targetModule from "../../src/lib/replacements/ms";
++import { runAndCompare } from "./_cutloose_helpers.mjs";
++
++const CASES = [
++  {"id":"TC-001","symbol":"default","args":[{"k":"string","v":"1y"}],"input":"target(\"1y\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"31557600000"}}},
++  {"id":"TC-002","symbol":"default","args":[{"k":"string","v":"2m"}],"input":"target(\"2m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"120000"}}},
++  {"id":"TC-003","symbol":"default","args":[{"k":"string","v":"gibberish"}],"input":"target(\"gibberish\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-004","symbol":"default","args":[{"k":"string","v":"2h"}],"input":"target(\"2h\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"7200000"}}},
++  {"id":"TC-005","symbol":"default","args":[{"k":"string","v":"1s"}],"input":"target(\"1s\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"1000"}}},
++  {"id":"TC-006","symbol":"default","args":[{"k":"number","v":"3660000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(3660000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"1 hour"}}},
++  {"id":"TC-007","symbol":"default","args":[{"k":"number","v":"172800000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(172800000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2 days"}}},
++  {"id":"TC-008","symbol":"default","args":[{"k":"string","v":"45m"}],"input":"target(\"45m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"2700000"}}},
++  {"id":"TC-009","symbol":"default","args":[{"k":"string","v":"-5m"}],"input":"target(\"-5m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"-300000"}}},
++  {"id":"TC-010","symbol":"default","args":[{"k":"number","v":"172800000"}],"input":"target(172800000)","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2d"}}},
++  {"id":"TC-011","symbol":"default","args":[{"k":"number","v":"3600000"}],"input":"target(3600000)","expected":{"ok":true,"async":false,"value":{"t":"string","v":"1h"}}},
++  {"id":"TC-012","symbol":"default","args":[{"k":"string","v":""}],"input":"target(\"\")","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=\"\""}}},
++  {"id":"TC-013","symbol":"default","args":[{"k":"number","v":"120000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(120000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2 minutes"}}},
++  {"id":"TC-014","symbol":"default","args":[{"k":"number","v":"-1000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(-1000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"-1 second"}}},
++  {"id":"TC-015","symbol":"default","args":[{"k":"number","v":"2700000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(2700000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"45 minutes"}}},
++  {"id":"TC-016","symbol":"default","args":[{"k":"string","v":"30s"}],"input":"target(\"30s\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"30000"}}},
++  {"id":"TC-017","symbol":"default","args":[{"k":"string","v":"500ms"}],"input":"target(\"500ms\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"500"}}},
++  {"id":"TC-018","symbol":"default","args":[{"k":"string","v":"1 week"}],"input":"target(\"1 week\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"604800000"}}},
++  {"id":"TC-019","symbol":"default","args":[{"k":"string","v":"-1h"}],"input":"target(\"-1h\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"-3600000"}}},
++  {"id":"TC-020","symbol":"default","args":[{"k":"string","v":"60m"}],"input":"target(\"60m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"3600000"}}},
++  {"id":"TC-021","symbol":"default","args":[{"k":"string","v":"10m"}],"input":"target(\"10m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"600000"}}},
++  {"id":"TC-022","symbol":"default","args":[{"k":"number","v":"500"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(500, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"500 ms"}}},
++  {"id":"TC-023","symbol":"default","args":[{"k":"number","v":"1500"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(1500, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2 seconds"}}},
++  {"id":"TC-024","symbol":"default","args":[{"k":"number","v":"3300000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(3300000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"55 minutes"}}},
++  {"id":"TC-025","symbol":"default","args":[{"k":"string","v":"1 hour"}],"input":"target(\"1 hour\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"3600000"}}},
++  {"id":"TC-026","symbol":"default","args":[{"k":"number","v":"2700000"}],"input":"target(2700000)","expected":{"ok":true,"async":false,"value":{"t":"string","v":"45m"}}},
++  {"id":"TC-027","symbol":"default","args":[{"k":"string","v":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}],"input":"target(\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-028","symbol":"default","args":[{"k":"string","v":"3 Minutes"}],"input":"target(\"3 Minutes\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"180000"}}},
++  {"id":"TC-029","symbol":"default","args":[{"k":"string","v":"30m"}],"input":"target(\"30m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"1800000"}}},
++  {"id":"TC-030","symbol":"default","args":[{"k":"string","v":"100"}],"input":"target(\"100\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"100"}}},
++  {"id":"TC-031","symbol":"default","args":[{"k":"number","v":"0"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(0, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"0 ms"}}},
++  {"id":"TC-032","symbol":"default","args":[{"k":"string","v":"1h"}],"input":"target(\"1h\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"3600000"}}},
++  {"id":"TC-033","symbol":"default","args":[{"k":"string","v":"1d"}],"input":"target(\"1d\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"86400000"}}},
++  {"id":"TC-034","symbol":"default","args":[{"k":"string","v":"1m"}],"input":"target(\"1m\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"60000"}}},
++  {"id":"TC-035","symbol":"default","args":[{"k":"number","v":"3000000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(3000000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"50 minutes"}}},
++  {"id":"TC-036","symbol":"default","args":[{"k":"string","v":"90s"}],"input":"target(\"90s\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"90000"}}},
++  {"id":"TC-037","symbol":"default","args":[{"k":"string","v":"invalid"}],"input":"target(\"invalid\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-038","symbol":"default","args":[{"k":"number","v":"60000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(60000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"1 minute"}}},
++  {"id":"TC-039","symbol":"default","args":[{"k":"number","v":"1800000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(1800000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"30 minutes"}}},
++  {"id":"TC-040","symbol":"default","args":[{"k":"string","v":"2s"}],"input":"target(\"2s\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"2000"}}},
++  {"id":"TC-041","symbol":"default","args":[{"k":"string","v":"not-a-duration"}],"input":"target(\"not-a-duration\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-042","symbol":"default","args":[{"k":"number","v":"7200000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(7200000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2 hours"}}},
++  {"id":"TC-043","symbol":"default","args":[{"k":"string","v":"nope"}],"input":"target(\"nope\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-044","symbol":"default","args":[{"k":"string","v":"2 hours"}],"input":"target(\"2 hours\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"7200000"}}},
++  {"id":"TC-045","symbol":"default","args":[{"k":"number","v":"3540000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(3540000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"59 minutes"}}},
++  {"id":"TC-046","symbol":"default","args":[{"k":"number","v":"1200000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(1200000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"20 minutes"}}},
++  {"id":"TC-047","symbol":"default","args":[{"k":"number","v":"5400000"},{"k":"object","entries":[["long",{"k":"boolean","v":true}]]}],"input":"target(5400000, { long: true })","expected":{"ok":true,"async":false,"value":{"t":"string","v":"2 hours"}}},
++  {"id":"TC-048","symbol":"default","args":[{"k":"string","v":"1 day"}],"input":"target(\"1 day\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"86400000"}}},
++  {"id":"TC-049","symbol":"default","args":[{"k":"string","v":"30 minutes"}],"input":"target(\"30 minutes\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"1800000"}}},
++  {"id":"TC-050","symbol":"default","args":[{"k":"object","entries":[]}],"input":"target({  })","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val={}"}}},
++  {"id":"TC-051","symbol":"default","args":[{"k":"boolean","v":false}],"input":"target(false)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=false"}}},
++  {"id":"TC-052","symbol":"default","args":[{"k":"null"}],"input":"target(null)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=null"}}},
++  {"id":"TC-053","symbol":"default","args":[{"k":"boolean","v":true}],"input":"target(true)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=true"}}},
++  {"id":"TC-054","symbol":"default","args":[{"k":"undefined"}],"input":"target(undefined)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=undefined"}}},
++  {"id":"TC-055","symbol":"default","args":[{"k":"string","v":" "}],"input":"target(\" \")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-056","symbol":"default","args":[{"k":"string","v":""},{"k":"object","entries":[]}],"input":"target(\"\", {  })","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=\"\""}}},
++  {"id":"TC-057","symbol":"default","args":[{"k":"string","v":""},{"k":"undefined"}],"input":"target(\"\", undefined)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=\"\""}}},
++  {"id":"TC-058","symbol":"default","args":[{"k":"string","v":"1"}],"input":"target(\"1\")","expected":{"ok":true,"async":false,"value":{"t":"number","v":"1"}}},
++  {"id":"TC-059","symbol":"default","args":[{"k":"string","v":"d"}],"input":"target(\"d\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-060","symbol":"default","args":[{"k":"string","v":"h"}],"input":"target(\"h\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-061","symbol":"default","args":[{"k":"string","v":"m"}],"input":"target(\"m\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-062","symbol":"default","args":[{"k":"string","v":"s"}],"input":"target(\"s\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-063","symbol":"default","args":[{"k":"string","v":"w"}],"input":"target(\"w\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-064","symbol":"default","args":[{"k":"string","v":"y"}],"input":"target(\"y\")","expected":{"ok":true,"async":false,"value":{"t":"undefined"}}},
++  {"id":"TC-065","symbol":"default","args":[{"k":"number","v":"0"}],"input":"target(0)","expected":{"ok":true,"async":false,"value":{"t":"string","v":"0ms"}}},
++  {"id":"TC-066","symbol":"default","args":[{"k":"number","v":"1"}],"input":"target(1)","expected":{"ok":true,"async":false,"value":{"t":"string","v":"1ms"}}},
++  {"id":"TC-067","symbol":"default","args":[{"k":"boolean","v":false},{"k":"object","entries":[]}],"input":"target(false, {  })","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=false"}}},
++  {"id":"TC-068","symbol":"default","args":[{"k":"boolean","v":false},{"k":"null"}],"input":"target(false, null)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=false"}}},
++  {"id":"TC-069","symbol":"default","args":[{"k":"boolean","v":false},{"k":"undefined"}],"input":"target(false, undefined)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=false"}}},
++  {"id":"TC-070","symbol":"default","args":[{"k":"null"},{"k":"object","entries":[]}],"input":"target(null, {  })","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=null"}}},
++  {"id":"TC-071","symbol":"default","args":[{"k":"null"},{"k":"undefined"}],"input":"target(null, undefined)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=null"}}},
++  {"id":"TC-072","symbol":"default","args":[{"k":"boolean","v":true},{"k":"object","entries":[]}],"input":"target(true, {  })","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=true"}}},
++  {"id":"TC-073","symbol":"default","args":[{"k":"boolean","v":true},{"k":"undefined"}],"input":"target(true, undefined)","expected":{"ok":false,"async":false,"error":{"t":"error","name":"Error","message":"val is not a non-empty string or a valid number. val=true"}}}
++];
++
++describe("Cutloose: ms@2.1.3 behavior", () => {
++  for (const c of CASES) {
++    it(c.id + " · " + (c.input.length > 70 ? c.input.slice(0, 70) + "…" : c.input), async () => {
++      const r = await runAndCompare(targetModule, c, { strictErrorMessages: false });
++      expect(r).toEqual({ match: true, kind: "match", summary: "match" });
++    });
++  }
++});
+
+diff --git a/.cutloose/proofs/tr_01MAPG87WB8NSTTK6B9V6WDYRS.json b/.cutloose/proofs/tr_01MAPG87WB8NSTTK6B9V6WDYRS.json
+new file mode 100644
++++ b/.cutloose/proofs/tr_01MAPG87WB8NSTTK6B9V6WDYRS.json
+@@ -0,0 +1,406 @@
++{
++  "schemaVersion": "1.0",
++  "proofId": "pf_01MAPG9A5YYBZ1483JMSJFN0P7",
++  "trialId": "tr_01MAPG87WB8NSTTK6B9V6WDYRS",
++  "outcome": "SHIPPED",
++  "repo": {
++    "fullName": "pulse-deploy",
++    "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0"
++  },
++  "target": {
++    "name": "ms",
++    "version": "2.1.3",
++    "license": "MIT"
++  },
++  "runtime": {
++    "node": "v25.7.0",
++    "packageManager": "npm",
++    "platform": "win32",
++    "toolVersions": {
++      "cutloose": "0.1.0",
++      "contract": "1.0",
++      "oracle": "1.0.0",
++      "node": "v25.7.0"
++    }
++  },
++  "contractHash": "sha256:39966b5d7a0843a5d5c81debe5c2ffa40fa0893c19e35f808abc20fb44f54631",
++  "corpora": {
++    "publicHash": "sha256:cd2c04bd051fd6d4a4f0d709b745545ca8b0eea8c8184e5df1666a87dfae4313",
++    "heldoutHash": "sha256:19f8a392c8543c4cf24a731eb4ac95bbab2fc36bab84f5c8e31695ab290bfe8b",
++    "capturedCases": 72,
++    "breakerInputsEvaluated": 303,
++    "heldoutCases": 407
++  },
++  "candidate": {
++    "entry": "src/lib/replacements/ms.ts",
++    "files": [
++      {
++        "path": "src/lib/replacements/ms.ts",
++        "sha256": "sha256:2c10396b9807926b02443ae40ba9b5420d418f820707cac1849aa315cde369bf",
++        "loc": 54
++      }
++    ],
++    "model": "scripted-builder-v1",
++    "rationale": "Use a 365.25-day year constant to match the original duration scale."
++  },
++  "agents": {
++    "builderModel": "scripted-builder-v1",
++    "breakerModel": "scripted-breaker-v1",
++    "promptBundleHash": "sha256:ba473db47bdae1664c92daca11159a1db768373ce10b6dccf9ab1a0b9c3213cb",
++    "tokens": 740,
++    "costUsd": 0
++  },
++  "loop": {
++    "repairRounds": 1,
++    "breakerRounds": 2,
++    "counterexamplesFound": 1,
++    "counterexamplesFixed": 1,
++    "breakerInputsEvaluated": 303,
++    "generatorCasesEvaluated": 271,
++    "regressionCases": 1,
++    "heldoutCasesEvaluated": 392,
++    "wallClockMs": 35110,
++    "tokens": 740,
++    "costUsd": 0
++  },
++  "gate": {
++    "verdict": "PASS",
++    "checks": [
++      {
++        "id": "G0",
++        "name": "Baseline integrity",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0025"
++        ],
++        "metrics": {
++          "baselineTests": 70,
++          "baselineFailed": 0,
++          "stable": true
++        },
++        "message": "Baseline captured and reproducible: 70 passed, 0 failed, 0 skipped."
++      },
++      {
++        "id": "G1",
++        "name": "Surface completeness",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0026"
++        ],
++        "metrics": {
++          "usedExports": 1,
++          "missingExports": 0,
++          "missingExportCases": 0
++        },
++        "message": "All 1 used export(s) exist in the replacement and are callable."
++      },
++      {
++        "id": "G2",
++        "name": "Differential corpus",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0027"
++        ],
++        "metrics": {
++          "totalCases": 540,
++          "capturedCases": 71,
++          "breakerCases": 76,
++          "regressionCases": 1,
++          "heldoutCases": 392,
++          "deterministicCases": 0,
++          "mismatches": 0,
++          "messageOnlyMismatches": 0,
++          "invalidCases": 0
++        },
++        "message": "540 behavioral checks matched (captured 71, breaker 76, regression 1, held-out 392, edge 0)."
++      },
++      {
++        "id": "G3",
++        "name": "Purity & constraints",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0028"
++        ],
++        "metrics": {
++          "violations": 0,
++          "runtimeViolations": 0,
++          "deterministic": true,
++          "loc": 54,
++          "files": 1
++        },
++        "message": "Pure & deterministic: 54 LOC in 1 file(s), no forbidden APIs, deterministic across repeat runs."
++      },
++      {
++        "id": "G4",
++        "name": "Repo test regression",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0029"
++        ],
++        "metrics": {
++          "beforePassed": 70,
++          "beforeFailed": 0,
++          "afterPassed": 143,
++          "afterFailed": 0,
++          "newTests": 73,
++          "newFailures": 0,
++          "missingTests": 0
++        },
++        "message": "Tests: 70 passed → 143 passed, 0 new failures, 73 test(s) added."
++      },
++      {
++        "id": "G5",
++        "name": "Diff whitelist",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0030"
++        ],
++        "metrics": {
++          "changedFiles": 8,
++          "targetRemoved": true,
++          "targetImportsRemaining": 0
++        },
++        "message": "Only whitelisted changes: 8 file(s) changed; existing tests untouched.",
++        "details": {
++          "changed": [
++            {
++              "path": "package-lock.json",
++              "change": "modified"
++            },
++            {
++              "path": "package.json",
++              "change": "modified"
++            },
++            {
++              "path": "src/durations.ts",
++              "change": "modified"
++            },
++            {
++              "path": "src/lib/replacements/ms.ts",
++              "change": "added"
++            },
++            {
++              "path": "src/timeline.ts",
++              "change": "modified"
++            },
++            {
++              "path": "src/windows.ts",
++              "change": "modified"
++            },
++            {
++              "path": "tests/cutloose/_cutloose_helpers.mjs",
++              "change": "added"
++            },
++            {
++              "path": "tests/cutloose/ms.behavior.test.ts",
++              "change": "added"
++            }
++          ]
++        }
++      },
++      {
++        "id": "G6",
++        "name": "Typecheck & build",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0031"
++        ],
++        "metrics": {
++          "typecheckConfigured": true,
++          "typecheckOk": true,
++          "buildConfigured": false,
++          "buildOk": true
++        },
++        "message": "typecheck passed"
++      },
++      {
++        "id": "G7",
++        "name": "Verifier calibration",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0032"
++        ],
++        "metrics": {
++          "mutationScore": 0.975,
++          "threshold": 0.8,
++          "killed": 39,
++          "survived": 1,
++          "cases": 422
++        },
++        "message": "Mutation score 0.97 ≥ 0.80 (39/40 mutants killed over 422 cases).",
++        "details": {
++          "survivors": [
++            {
++              "id": "M-38",
++              "file": "src/lib/replacements/ms.ts",
++              "line": 24,
++              "operator": "number-literal",
++              "description": "number literal 1 -> 0",
++              "before": "1",
++              "after": "0"
++            }
++          ]
++        }
++      },
++      {
++        "id": "G8",
++        "name": "Clean-room similarity",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0033"
++        ],
++        "metrics": {
++          "similarityScore": 0.1593,
++          "threshold": 0.2
++        },
++        "message": "Clean-room similarity 0.159 < threshold 0.20."
++      },
++      {
++        "id": "G9",
++        "name": "Value & metrics",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0034"
++        ],
++        "metrics": {
++          "packagesRemoved": 1,
++          "transitiveRemoved": 0,
++          "installScriptsRemoved": 0,
++          "installBytesDelta": -6721
++        },
++        "message": "Removes 1 package(s), 0 transitive package(s), 0 install script(s); install bytes delta -6721."
++      },
++      {
++        "id": "G10",
++        "name": "Evidence integrity",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0035"
++        ],
++        "metrics": {
++          "records": 24,
++          "chainOk": true,
++          "missingArtifacts": 0
++        },
++        "message": "Evidence chain verified: 24 records, head sha256:2f2648da4c8084e7…"
++      },
++      {
++        "id": "G11",
++        "name": "Secret/leak scan",
++        "status": "PASS",
++        "evidenceIds": [
++          "E-0036"
++        ],
++        "metrics": {
++          "secretHits": 0,
++          "canaryHits": 0
++        },
++        "message": "No credentials, canary values or secrets found in candidate or artifacts."
++      }
++    ],
++    "metrics": {
++      "capturedCases": 71,
++      "breakerCases": 76,
++      "heldoutCases": 392,
++      "regressionCases": 1,
++      "deterministicCases": 0,
++      "differentialCases": 540,
++      "mismatches": 0,
++      "baselineTestsBefore": {
++        "passed": 70,
++        "failed": 0,
++        "skipped": 0
++      },
++      "baselineTestsAfter": {
++        "passed": 143,
++        "failed": 0,
++        "skipped": 0
++      },
++      "newTestsAdded": 73,
++      "mutationScore": 0.975,
++      "similarityScore": 0.1593,
++      "packagesRemoved": 1,
++      "transitiveRemoved": 0,
++      "installScriptsRemoved": 0,
++      "installBytesDelta": -6721,
++      "candidateFiles": 1,
++      "candidateLoc": 54
++    },
++    "mutationReport": {
++      "totalMutants": 40,
++      "killed": 39,
++      "survived": 1,
++      "score": 0.975,
++      "threshold": 0.8,
++      "survivors": [
++        {
++          "id": "M-38",
++          "file": "src/lib/replacements/ms.ts",
++          "line": 24,
++          "operator": "number-literal",
++          "description": "number literal 1 -> 0",
++          "before": "1",
++          "after": "0"
++        }
++      ],
++      "casesUsed": 422
++    },
++    "generatedAt": "2026-12-25T11:44:53.392Z"
++  },
++  "knownGaps": [],
++  "counterexamples": [
++    {
++      "id": "CX-001",
++      "trialId": "tr_01MAPG87WB8NSTTK6B9V6WDYRS",
++      "origin": "CAPTURED",
++      "round": 1,
++      "symbol": "default",
++      "case": {
++        "symbol": "default",
++        "args": [
++          {
++            "k": "string",
++            "v": "1y"
++          }
++        ]
++      },
++      "inputExpr": "target(\"1y\")",
++      "expected": {
++        "ok": true,
++        "async": false,
++        "value": {
++          "t": "number",
++          "v": "31557600000"
++        }
++      },
++      "actual": {
++        "ok": true,
++        "async": false,
++        "value": {
++          "t": "number",
++          "v": "31536000000"
++        }
++      },
++      "kind": "value",
++      "diffSummary": "original returns 31557600000 but candidate returns 31536000000",
++      "status": "FIXED",
++      "evidenceIds": [
++        "E-0010",
++        "E-0015"
++      ],
++      "foundAt": "2026-12-25T11:44:29.011Z",
++      "fixedInCandidate": 2
++    }
++  ],
++  "evidence": {
++    "headHash": "sha256:d324978405fb1009b9832d9f5c968c775306d2bb36bd960a78cb3b3ab6587d22",
++    "count": 37
++  },
++  "replayCommand": "npx cutloose replay tr_01MAPG87WB8NSTTK6B9V6WDYRS --offline",
++  "createdAt": "2026-12-25T11:44:53.438Z",
++  "signature": {
++    "algorithm": "ed25519",
++    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZY39EkRJCtktQBV//M1fCEvL4fU2CAftKa/TldlQiWE=\n-----END PUBLIC KEY-----\n",
++    "signature": "WzFsZWUeZjARPTU/sCk7HgaJ7MUbs5z/bQ8HayPZ10YuYWzpFJlcSsWz34yryCQHmeTBq086we8yUlGnwXbzBA=="
++  }
++}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "scope": {
+    "ecosystems": [
+      "npm"
+    ],
+    "languages": [
+      "typescript",
+      "javascript"
+    ],
+    "maxUsedExports": 5,
+    "requireBaselineTests": true,
+    "allowImpurePackages": false
+  },
+  "eligibility": {
+    "allow": [],
+    "deny": [],
+    "minBaselineTests": 1
+  },
+  "budgets": {
+    "wallClockSec": 1200,
+    "maxRepairRounds": 3,
+    "maxBreakerInputsPerRound": 300,
+    "maxBreakerInputsTotal": 1000,
+    "maxCostUsd": 5,
+    "maxCandidateFiles": 4,
+    "maxCandidateLoc": 400,
+    "maxBreakerRounds": 3
+  },
+  "verification": {
+    "mutationScoreThreshold": 0.8,
+    "similarityThreshold": 0.2,
+    "strictErrorMessages": false
+  },
+  "approval": {
+    "requireHuman": true,
+    "autoMerge": false
+  },
+  "shipping": {
+    "branchPrefix": "cutloose/",
+    "includeProofInRepo": true,
+    "addPermanentTests": true
+  },
+  "commands": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "models": {
+    "builder": "default",
+    "breaker": "default"
+  }
+}

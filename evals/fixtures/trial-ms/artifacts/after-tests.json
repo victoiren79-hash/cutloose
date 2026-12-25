@@ -1,0 +1,871 @@
+{
+  "runner": "vitest",
+  "command": "vitest run",
+  "total": 143,
+  "passed": 143,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "name": "tests/durations.test.ts › duration constants › exposes the expected millisecond constants",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 4.169799999999896
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › parses short unit forms",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 1.1539000000000215
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › parses long unit forms case-insensitively",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 3.6614999999999327
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › treats a bare numeric string as milliseconds",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.5731000000000677
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › passes finite numbers through",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.44889999999986685
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › keeps negative durations negative when written as strings",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.35940000000005057
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › trims surrounding whitespace before parsing",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.845299999999952
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › rejects empty, unparseable and non-finite inputs",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 5.491500000000087
+    },
+    {
+      "name": "tests/durations.test.ts › parseDuration › records the offending input on the error",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.8430999999998221
+    },
+    {
+      "name": "tests/durations.test.ts › parseAmount › combines an amount and an explicit unit",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 1.074200000000019
+    },
+    {
+      "name": "tests/durations.test.ts › parseAmount › normalises unit case and surrounding spaces",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.445699999999988
+    },
+    {
+      "name": "tests/durations.test.ts › parseAmount › rejects unknown units",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.41770000000019536
+    },
+    {
+      "name": "tests/durations.test.ts › formatCompact › formats sub-minute values in seconds",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.42190000000005057
+    },
+    {
+      "name": "tests/durations.test.ts › formatCompact › formats sub-hour values in minutes",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.8615999999999531
+    },
+    {
+      "name": "tests/durations.test.ts › formatCompact › delegates hour-plus values to short formatting",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.5376000000001113
+    },
+    {
+      "name": "tests/durations.test.ts › formatCompact › rejects non-finite values",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.4375999999999749
+    },
+    {
+      "name": "tests/durations.test.ts › formatLong › formats with pluralisation",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.7992000000001553
+    },
+    {
+      "name": "tests/durations.test.ts › formatLong › formats zero and negatives through the underlying formatter",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.7118000000000393
+    },
+    {
+      "name": "tests/durations.test.ts › formatLong › rejects non-finite values",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 1.052500000000009
+    },
+    {
+      "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › sums mixed duration inputs",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.5669000000000324
+    },
+    {
+      "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › clamps to bounds",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.6274000000000797
+    },
+    {
+      "name": "tests/durations.test.ts › totalDuration / clampDuration / describeDuration › describes durations for humans",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.5467999999998483
+    },
+    {
+      "name": "tests/durations.test.ts › parseRange › parses inclusive ranges",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 1.6657999999999902
+    },
+    {
+      "name": "tests/durations.test.ts › parseRange › rejects malformed and inverted ranges",
+      "status": "passed",
+      "file": "tests/durations.test.ts",
+      "durationMs": 0.6194000000000415
+    },
+    {
+      "name": "tests/labels.test.ts › statusBadgeClass › builds base status classes",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 9.391300000000001
+    },
+    {
+      "name": "tests/labels.test.ts › statusBadgeClass › marks terminal statuses",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.9813999999998941
+    },
+    {
+      "name": "tests/labels.test.ts › statusBadgeClass › only pulses running deployments",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.5516000000000076
+    },
+    {
+      "name": "tests/labels.test.ts › timelineRowClass › combines index parity, selection and severity",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 2.223799999999983
+    },
+    {
+      "name": "tests/labels.test.ts › windowChipClasses › accepts label arrays and extra flags",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.6047000000000935
+    },
+    {
+      "name": "tests/labels.test.ts › windowChipClasses › handles empty and missing label lists",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.5509999999999309
+    },
+    {
+      "name": "tests/labels.test.ts › deployButtonClass › handles variants, busy state and extra classes",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.7966000000001259
+    },
+    {
+      "name": "tests/labels.test.ts › planPanelClass › reflects open, frozen and soon states",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.9974999999999454
+    },
+    {
+      "name": "tests/labels.test.ts › severityDotClass and labels › builds dot classes",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.5432999999998174
+    },
+    {
+      "name": "tests/labels.test.ts › severityDotClass and labels › humanizes statuses",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 0.5300999999999476
+    },
+    {
+      "name": "tests/labels.test.ts › severityDotClass and labels › composes full event rows",
+      "status": "passed",
+      "file": "tests/labels.test.ts",
+      "durationMs": 1.2916999999999916
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › describes an open, healthy deployment",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 12.172900000000027
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › flags a window that opens within the hour",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.9716000000000804
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › flags the post-close freeze guard",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.7236000000000331
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › reports a fully closed window",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.7310999999999694
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › records SLA breaches",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 2.1213000000000193
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › falls back to the default SLA when the configured one is invalid",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.39390000000003056
+    },
+    {
+      "name": "tests/plan.test.ts › planDeployment › handles long windows and multi-day labels",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.6875
+    },
+    {
+      "name": "tests/plan.test.ts › estimateSlots › computes how many deploys fit into a window",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.9485999999999422
+    },
+    {
+      "name": "tests/plan.test.ts › estimateSlots › returns zero for non-positive deploy durations",
+      "status": "passed",
+      "file": "tests/plan.test.ts",
+      "durationMs": 0.5506000000000313
+    },
+    {
+      "name": "tests/timeline.test.ts › timeline constants › exposes SLA and cadence defaults",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 3.7562000000000353
+    },
+    {
+      "name": "tests/timeline.test.ts › parseOffset and cadence › parses offsets",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.7520999999999276
+    },
+    {
+      "name": "tests/timeline.test.ts › parseOffset and cadence › rejects unparseable offsets",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.7975000000001273
+    },
+    {
+      "name": "tests/timeline.test.ts › parseOffset and cadence › selects cadence by severity",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.5978999999999814
+    },
+    {
+      "name": "tests/timeline.test.ts › normalizeEvents and buildTimeline › sorts events by offset and defaults severity",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 1.8016000000000076
+    },
+    {
+      "name": "tests/timeline.test.ts › normalizeEvents and buildTimeline › attaches absolute timestamps",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 2.3044000000002143
+    },
+    {
+      "name": "tests/timeline.test.ts › formatElapsed › formats negative, sub-second and second ranges",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.7049999999999272
+    },
+    {
+      "name": "tests/timeline.test.ts › formatElapsed › formats minute and hour ranges in long form",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.8110999999998967
+    },
+    {
+      "name": "tests/timeline.test.ts › SLA helpers › resolves SLA strings safely",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.7566999999999098
+    },
+    {
+      "name": "tests/timeline.test.ts › SLA helpers › detects SLA breaches",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.8352999999999611
+    },
+    {
+      "name": "tests/timeline.test.ts › SLA helpers › computes remaining SLA time",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.7522000000001299
+    },
+    {
+      "name": "tests/timeline.test.ts › totalElapsed › uses resolution time when available",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.6667999999999665
+    },
+    {
+      "name": "tests/timeline.test.ts › totalElapsed › falls back to the latest event offset",
+      "status": "passed",
+      "file": "tests/timeline.test.ts",
+      "durationMs": 0.35710000000017317
+    },
+    {
+      "name": "tests/windows.test.ts › window constants › exposes guard and lead defaults",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 5.384999999999991
+    },
+    {
+      "name": "tests/windows.test.ts › resolveWindow › resolves a fully specified window",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 1.9997000000000753
+    },
+    {
+      "name": "tests/windows.test.ts › resolveWindow › applies defaults when optional fields are omitted",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.768100000000004
+    },
+    {
+      "name": "tests/windows.test.ts › resolveWindow › accepts long-form offsets",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 1.2006000000001222
+    },
+    {
+      "name": "tests/windows.test.ts › formatSpan › formats sub-minute, minute and hour-plus spans",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 1.4284999999999854
+    },
+    {
+      "name": "tests/windows.test.ts › window state helpers › reports open state at the boundaries",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.8519000000001142
+    },
+    {
+      "name": "tests/windows.test.ts › window state helpers › reports whether a window opens within the next hour",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 1.557800000000043
+    },
+    {
+      "name": "tests/windows.test.ts › window state helpers › tracks the freeze window",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.5515000000000327
+    },
+    {
+      "name": "tests/windows.test.ts › window state helpers › humanizes remaining time",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 1.9515999999998712
+    },
+    {
+      "name": "tests/windows.test.ts › planning helpers › picks the next open window",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.8130000000001019
+    },
+    {
+      "name": "tests/windows.test.ts › planning helpers › detects overlaps",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.6652000000001408
+    },
+    {
+      "name": "tests/windows.test.ts › planning helpers › computes free capacity in a day",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.6089000000001761
+    },
+    {
+      "name": "tests/windows.test.ts › planning helpers › summarizes a plan",
+      "status": "passed",
+      "file": "tests/windows.test.ts",
+      "durationMs": 0.33579999999983556
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-001 · target(\"1y\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 9.057999999999993
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-002 · target(\"2m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 1.1273000000001048
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-003 · target(\"gibberish\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.5384000000001379
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-004 · target(\"2h\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6459999999999582
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-005 · target(\"1s\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 2.391300000000001
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-006 · target(3660000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 1.9608999999998105
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-007 · target(172800000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.9383000000000266
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-008 · target(\"45m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.531400000000076
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-009 · target(\"-5m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6726000000001022
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-010 · target(172800000)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.8324000000000069
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-011 · target(3600000)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.5878000000000156
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-012 · target(\"\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.988700000000108
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-013 · target(120000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.630100000000084
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-014 · target(-1000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6102000000000771
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-015 · target(2700000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.4147000000000389
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-016 · target(\"30s\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.316300000000183
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-017 · target(\"500ms\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2420999999999367
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-018 · target(\"1 week\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3362999999999374
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-019 · target(\"-1h\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.41069999999990614
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-020 · target(\"60m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2494000000001506
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-021 · target(\"10m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.30409999999983484
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-022 · target(500, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3327999999999065
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-023 · target(1500, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6279999999999291
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-024 · target(3300000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2803999999998723
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-025 · target(\"1 hour\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2153000000000702
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-026 · target(2700000)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.16210000000000946
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-027 · target(\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.18329999999991742
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-028 · target(\"3 Minutes\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.18260000000009313
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-029 · target(\"30m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.1290999999998803
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-030 · target(\"100\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.18110000000001492
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-031 · target(0, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.23289999999997235
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-032 · target(\"1h\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.13979999999992287
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-033 · target(\"1d\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.17639999999983047
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-034 · target(\"1m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3630000000000564
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-035 · target(3000000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.32789999999999964
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-036 · target(\"90s\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3206000000000131
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-037 · target(\"invalid\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2563000000000102
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-038 · target(60000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3994999999999891
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-039 · target(1800000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.5389000000000124
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-040 · target(\"2s\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.28099999999994907
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-041 · target(\"not-a-duration\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.21260000000006585
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-042 · target(7200000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3734999999999218
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-043 · target(\"nope\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2139999999999418
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-044 · target(\"2 hours\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.23310000000014952
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-045 · target(3540000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3792000000000826
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-046 · target(1200000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.5506000000000313
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-047 · target(5400000, { long: true })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.36829999999986285
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-048 · target(\"1 day\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.29930000000013024
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-049 · target(\"30 minutes\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.39269999999987704
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-050 · target({  })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.4238000000000284
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-051 · target(false)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3466000000000804
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-052 · target(null)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.4475999999999658
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-053 · target(true)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.28470000000015716
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-054 · target(undefined)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.34349999999994907
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-055 · target(\" \")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.22229999999990468
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-056 · target(\"\", {  })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6157000000000608
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-057 · target(\"\", undefined)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.8899999999998727
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-058 · target(\"1\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2699000000000069
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-059 · target(\"d\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.33379999999988286
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-060 · target(\"h\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.39859999999998763
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-061 · target(\"m\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.48090000000001965
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-062 · target(\"s\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.47450000000003456
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-063 · target(\"w\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.6269999999999527
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-064 · target(\"y\")",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.3871999999998934
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-065 · target(0)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2442999999998392
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-066 · target(1)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2805000000000746
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-067 · target(false, {  })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.36220000000002983
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-068 · target(false, null)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.29779999999982465
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-069 · target(false, undefined)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.4154000000000906
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-070 · target(null, {  })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.2620999999999185
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-071 · target(null, undefined)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.17140000000017608
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-072 · target(true, {  })",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 4.320799999999963
+    },
+    {
+      "name": "tests/cutloose/ms.behavior.test.ts › Cutloose: ms@2.1.3 behavior › TC-073 · target(true, undefined)",
+      "status": "passed",
+      "file": "tests/cutloose/ms.behavior.test.ts",
+      "durationMs": 0.24410000000011678
+    }
+  ],
+  "exitCode": 0,
+  "durationMs": 2764,
+  "capturedAt": "2026-12-25T11:44:36.583Z"
+}

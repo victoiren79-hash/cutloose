@@ -1,0 +1,20 @@
+{
+  "trialId": "tr_01MAPG9GVRTGQ5S6NWM1NNZS08",
+  "outcome": "REFUSED",
+  "code": "R_SIDE_EFFECT",
+  "reason": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+  "target": "vitest@4.1.12",
+  "repo": "examples/demo-repo",
+  "provider": "scripted (deterministic, no LLM calls, no API keys)",
+  "note": "vitest is correctly refused during eligibility (side-effect/nondeterminism/large surface signals); no candidate is ever built and no PR can exist.",
+  "files": [
+    "trial.json",
+    "evidence.jsonl",
+    "events.jsonl",
+    "artifacts/policy.json",
+    "artifacts/baseline.json",
+    "artifacts/loop-stats.json",
+    "artifacts/agent-stats.json",
+    "artifacts/proof.json"
+  ]
+}

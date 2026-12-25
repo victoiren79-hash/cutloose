@@ -1,0 +1,15 @@
+{
+  "capturedCases": 71,
+  "breakerCases": 76,
+  "regressionCases": 1,
+  "heldoutCases": 392,
+  "deterministicCases": 0,
+  "totalCases": 540,
+  "mismatches": 0,
+  "messageOnlyMismatches": 0,
+  "invalidCases": 0,
+  "missingExportCount": 0,
+  "violationCount": 0,
+  "timeoutCount": 0,
+  "mismatchSamples": []
+}

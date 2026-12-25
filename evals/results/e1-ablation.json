@@ -1,0 +1,200 @@
+{
+  "id": "E1",
+  "name": "Verifier-arm ablation over deterministic mutants (offline; scripted fixture)",
+  "status": "ok",
+  "summary": "Arm A (public captured corpus, 72 cases) killed 15/16 mutants; Arm B (full Gate corpus, 540 cases incl. breaker/held-out) killed 16/16; 1 mutant(s) were caught only by the full arm.",
+  "metrics": {
+    "mutantsEvaluated": 16,
+    "publicCorpusCases": 72,
+    "fullCorpusCases": 540,
+    "killedByPublicCorpus": 15,
+    "killedByFullGateCorpus": 16,
+    "publicCorpusFalseAccepts": 1,
+    "fullCorpusFalseAccepts": 0,
+    "breakerOnlyMismatches": 1,
+    "neitherKilled": [],
+    "mutants": [
+      {
+        "id": "M-01",
+        "operator": "arithmetic",
+        "description": "binary operator * -> /",
+        "line": 2,
+        "mismatchesPublicCorpus": 53,
+        "mismatchesFullGateCorpus": 232,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 31557.6"
+      },
+      {
+        "id": "M-02",
+        "operator": "comparison",
+        "description": "binary operator > -> >=",
+        "line": 21,
+        "mismatchesPublicCorpus": 0,
+        "mismatchesFullGateCorpus": 2,
+        "killedBy": "full-only",
+        "example": "target(\"1                                                                                                   \") — original returns 1 but candidate returns undefined"
+      },
+      {
+        "id": "M-03",
+        "operator": "condition-negation",
+        "description": "negate if condition",
+        "line": 21,
+        "mismatchesPublicCorpus": 35,
+        "mismatchesFullGateCorpus": 209,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+      },
+      {
+        "id": "M-04",
+        "operator": "logical",
+        "description": "binary operator || -> &&",
+        "line": 25,
+        "mismatchesPublicCorpus": 33,
+        "mismatchesFullGateCorpus": 193,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 1"
+      },
+      {
+        "id": "M-05",
+        "operator": "math-round",
+        "description": "Math.round -> Math.floor",
+        "line": 32,
+        "mismatchesPublicCorpus": 4,
+        "mismatchesFullGateCorpus": 7,
+        "killedBy": "both",
+        "example": "target(1500, { long: true }) — original returns \"2 seconds\" but candidate returns \"1 seconds\""
+      },
+      {
+        "id": "M-06",
+        "operator": "negation",
+        "description": "remove logical negation",
+        "line": 23,
+        "mismatchesPublicCorpus": 42,
+        "mismatchesFullGateCorpus": 328,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+      },
+      {
+        "id": "M-07",
+        "operator": "number-literal",
+        "description": "number literal 1000 -> 1001",
+        "line": 1,
+        "mismatchesPublicCorpus": 40,
+        "mismatchesFullGateCorpus": 192,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 31589157600"
+      },
+      {
+        "id": "M-08",
+        "operator": "return-value",
+        "description": "replace return value with undefined",
+        "line": 27,
+        "mismatchesPublicCorpus": 35,
+        "mismatchesFullGateCorpus": 208,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+      },
+      {
+        "id": "M-09",
+        "operator": "string-literal",
+        "description": "string literal \"ms\" -> \"\"",
+        "line": 25,
+        "mismatchesPublicCorpus": 3,
+        "mismatchesFullGateCorpus": 48,
+        "killedBy": "both",
+        "example": "target(\"100\") — original returns 100 but candidate returns undefined"
+      },
+      {
+        "id": "M-10",
+        "operator": "arithmetic",
+        "description": "binary operator * -> /",
+        "line": 3,
+        "mismatchesPublicCorpus": 40,
+        "mismatchesFullGateCorpus": 197,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 8.766"
+      },
+      {
+        "id": "M-11",
+        "operator": "comparison",
+        "description": "binary operator === -> !==",
+        "line": 26,
+        "mismatchesPublicCorpus": 35,
+        "mismatchesFullGateCorpus": 208,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+      },
+      {
+        "id": "M-12",
+        "operator": "condition-negation",
+        "description": "negate if condition",
+        "line": 23,
+        "mismatchesPublicCorpus": 42,
+        "mismatchesFullGateCorpus": 328,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+      },
+      {
+        "id": "M-13",
+        "operator": "number-literal",
+        "description": "number literal 60 -> 61",
+        "line": 2,
+        "mismatchesPublicCorpus": 39,
+        "mismatchesFullGateCorpus": 162,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 32083560000"
+      },
+      {
+        "id": "M-14",
+        "operator": "return-value",
+        "description": "replace return value with undefined",
+        "line": 32,
+        "mismatchesPublicCorpus": 21,
+        "mismatchesFullGateCorpus": 27,
+        "killedBy": "both",
+        "example": "target(3660000, { long: true }) — original returns \"1 hour\" but candidate returns undefined"
+      },
+      {
+        "id": "M-15",
+        "operator": "string-literal",
+        "description": "string literal \"s\" -> \"\"",
+        "line": 31,
+        "mismatchesPublicCorpus": 15,
+        "mismatchesFullGateCorpus": 20,
+        "killedBy": "both",
+        "example": "target(172800000, { long: true }) — original returns \"2 days\" but candidate returns \"2 day\""
+      },
+      {
+        "id": "M-16",
+        "operator": "arithmetic",
+        "description": "binary operator * -> /",
+        "line": 4,
+        "mismatchesPublicCorpus": 34,
+        "mismatchesFullGateCorpus": 170,
+        "killedBy": "both",
+        "example": "target(\"1y\") — original returns 31557600000 but candidate returns 0.002435"
+      }
+    ],
+    "fixtureLoop": {
+      "repairRounds": 1,
+      "breakerRounds": 2,
+      "breakerInputsEvaluated": 303,
+      "counterexamplesFound": 1,
+      "counterexamplesFixed": 1
+    },
+    "fixtureCounterexamples": [
+      {
+        "id": "CX-001",
+        "status": "FIXED",
+        "input": "target(\"1y\")",
+        "summary": "original returns 31557600000 but candidate returns 31536000000"
+      }
+    ]
+  },
+  "notes": [
+    "Offline verifier-arm ablation: Arm A = captured public corpus only; Arm B = full Gate corpus (captured + Breaker + regression + held-out). Both are evaluated with the same original package artifact and the same candidate mutants.",
+    "The scripted-provider fixture's Builder starts with a known 365-day-year defect which the deterministic corpus catches as CX-001 and repairs in candidate v2 (see counterexamples.json).",
+    "A live-LLM single-agent-vs-loop ablation (Arm A without Breaker/Gate, Arm B with) requires API keys; it is not fabricated here and is left to a keyed run (see evals/README.md)."
+  ],
+  "ranAt": "2026-12-25T17:27:33.336Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "E9",
+  "name": "Replay determinism: two offline bundle replays produce byte-identical canonical reports",
+  "status": "ok",
+  "summary": "Two independent offline replays (no API keys, no repo access) produced byte-identical canonical reports: 540 differential cases, 0 mismatches, similarity 0.1593; exit codes 0/0.",
+  "metrics": {
+    "identical": true,
+    "fieldsCompared": [
+      "ok",
+      "mode",
+      "outcome",
+      "proofId",
+      "checks (id, ok, skipped, message)",
+      "recomputed (cases, mismatches, similarity, mutation, baselines, gate)",
+      "notes"
+    ],
+    "runs": [
+      {
+        "ok": true,
+        "mode": "bundle-replay",
+        "checks": 18,
+        "recomputed": {
+          "totalCases": 540,
+          "matched": 540,
+          "mismatches": 0,
+          "invalid": 0,
+          "expectedDrift": 0,
+          "similarityScore": 0.1593,
+          "mutationRecomputed": false
+        }
+      },
+      {
+        "ok": true,
+        "mode": "bundle-replay",
+        "checks": 18,
+        "recomputed": {
+          "totalCases": 540,
+          "matched": 540,
+          "mismatches": 0,
+          "invalid": 0,
+          "expectedDrift": 0,
+          "similarityScore": 0.1593,
+          "mutationRecomputed": false
+        }
+      }
+    ],
+    "canonicalHashRun1": "sha256:2788",
+    "recordedDifferentialCases": 540,
+    "recordedMismatches": 0
+  },
+  "notes": [
+    "Bundle-level replay re-executes the recorded differential corpus against the recorded original package and candidate artifacts, plus determinism screen and similarity. Full repository-level replay (tests, typecheck, mutation, gate recomputation) is exercised by npm run judge-check."
+  ],
+  "ranAt": "2026-12-25T17:28:13.695Z"
+}

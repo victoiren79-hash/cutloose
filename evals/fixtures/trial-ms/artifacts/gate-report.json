@@ -1,0 +1,284 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "G0",
+      "name": "Baseline integrity",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0025"
+      ],
+      "metrics": {
+        "baselineTests": 70,
+        "baselineFailed": 0,
+        "stable": true
+      },
+      "message": "Baseline captured and reproducible: 70 passed, 0 failed, 0 skipped."
+    },
+    {
+      "id": "G1",
+      "name": "Surface completeness",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0026"
+      ],
+      "metrics": {
+        "usedExports": 1,
+        "missingExports": 0,
+        "missingExportCases": 0
+      },
+      "message": "All 1 used export(s) exist in the replacement and are callable."
+    },
+    {
+      "id": "G2",
+      "name": "Differential corpus",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0027"
+      ],
+      "metrics": {
+        "totalCases": 540,
+        "capturedCases": 71,
+        "breakerCases": 76,
+        "regressionCases": 1,
+        "heldoutCases": 392,
+        "deterministicCases": 0,
+        "mismatches": 0,
+        "messageOnlyMismatches": 0,
+        "invalidCases": 0
+      },
+      "message": "540 behavioral checks matched (captured 71, breaker 76, regression 1, held-out 392, edge 0)."
+    },
+    {
+      "id": "G3",
+      "name": "Purity & constraints",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0028"
+      ],
+      "metrics": {
+        "violations": 0,
+        "runtimeViolations": 0,
+        "deterministic": true,
+        "loc": 54,
+        "files": 1
+      },
+      "message": "Pure & deterministic: 54 LOC in 1 file(s), no forbidden APIs, deterministic across repeat runs."
+    },
+    {
+      "id": "G4",
+      "name": "Repo test regression",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0029"
+      ],
+      "metrics": {
+        "beforePassed": 70,
+        "beforeFailed": 0,
+        "afterPassed": 143,
+        "afterFailed": 0,
+        "newTests": 73,
+        "newFailures": 0,
+        "missingTests": 0
+      },
+      "message": "Tests: 70 passed → 143 passed, 0 new failures, 73 test(s) added."
+    },
+    {
+      "id": "G5",
+      "name": "Diff whitelist",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0030"
+      ],
+      "metrics": {
+        "changedFiles": 8,
+        "targetRemoved": true,
+        "targetImportsRemaining": 0
+      },
+      "message": "Only whitelisted changes: 8 file(s) changed; existing tests untouched.",
+      "details": {
+        "changed": [
+          {
+            "path": "package-lock.json",
+            "change": "modified"
+          },
+          {
+            "path": "package.json",
+            "change": "modified"
+          },
+          {
+            "path": "src/durations.ts",
+            "change": "modified"
+          },
+          {
+            "path": "src/lib/replacements/ms.ts",
+            "change": "added"
+          },
+          {
+            "path": "src/timeline.ts",
+            "change": "modified"
+          },
+          {
+            "path": "src/windows.ts",
+            "change": "modified"
+          },
+          {
+            "path": "tests/cutloose/_cutloose_helpers.mjs",
+            "change": "added"
+          },
+          {
+            "path": "tests/cutloose/ms.behavior.test.ts",
+            "change": "added"
+          }
+        ]
+      }
+    },
+    {
+      "id": "G6",
+      "name": "Typecheck & build",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0031"
+      ],
+      "metrics": {
+        "typecheckConfigured": true,
+        "typecheckOk": true,
+        "buildConfigured": false,
+        "buildOk": true
+      },
+      "message": "typecheck passed"
+    },
+    {
+      "id": "G7",
+      "name": "Verifier calibration",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0032"
+      ],
+      "metrics": {
+        "mutationScore": 0.975,
+        "threshold": 0.8,
+        "killed": 39,
+        "survived": 1,
+        "cases": 422
+      },
+      "message": "Mutation score 0.97 ≥ 0.80 (39/40 mutants killed over 422 cases).",
+      "details": {
+        "survivors": [
+          {
+            "id": "M-38",
+            "file": "src/lib/replacements/ms.ts",
+            "line": 24,
+            "operator": "number-literal",
+            "description": "number literal 1 -> 0",
+            "before": "1",
+            "after": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "G8",
+      "name": "Clean-room similarity",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0033"
+      ],
+      "metrics": {
+        "similarityScore": 0.1593,
+        "threshold": 0.2
+      },
+      "message": "Clean-room similarity 0.159 < threshold 0.20."
+    },
+    {
+      "id": "G9",
+      "name": "Value & metrics",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0034"
+      ],
+      "metrics": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 0,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -6721
+      },
+      "message": "Removes 1 package(s), 0 transitive package(s), 0 install script(s); install bytes delta -6721."
+    },
+    {
+      "id": "G10",
+      "name": "Evidence integrity",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0035"
+      ],
+      "metrics": {
+        "records": 24,
+        "chainOk": true,
+        "missingArtifacts": 0
+      },
+      "message": "Evidence chain verified: 24 records, head sha256:2f2648da4c8084e7…"
+    },
+    {
+      "id": "G11",
+      "name": "Secret/leak scan",
+      "status": "PASS",
+      "evidenceIds": [
+        "E-0036"
+      ],
+      "metrics": {
+        "secretHits": 0,
+        "canaryHits": 0
+      },
+      "message": "No credentials, canary values or secrets found in candidate or artifacts."
+    }
+  ],
+  "metrics": {
+    "capturedCases": 71,
+    "breakerCases": 76,
+    "heldoutCases": 392,
+    "regressionCases": 1,
+    "deterministicCases": 0,
+    "differentialCases": 540,
+    "mismatches": 0,
+    "baselineTestsBefore": {
+      "passed": 70,
+      "failed": 0,
+      "skipped": 0
+    },
+    "baselineTestsAfter": {
+      "passed": 143,
+      "failed": 0,
+      "skipped": 0
+    },
+    "newTestsAdded": 73,
+    "mutationScore": 0.975,
+    "similarityScore": 0.1593,
+    "packagesRemoved": 1,
+    "transitiveRemoved": 0,
+    "installScriptsRemoved": 0,
+    "installBytesDelta": -6721,
+    "candidateFiles": 1,
+    "candidateLoc": 54
+  },
+  "mutationReport": {
+    "totalMutants": 40,
+    "killed": 39,
+    "survived": 1,
+    "score": 0.975,
+    "threshold": 0.8,
+    "survivors": [
+      {
+        "id": "M-38",
+        "file": "src/lib/replacements/ms.ts",
+        "line": 24,
+        "operator": "number-literal",
+        "description": "number literal 1 -> 0",
+        "before": "1",
+        "after": "0"
+      }
+    ],
+    "casesUsed": 422
+  },
+  "generatedAt": "2026-12-25T11:44:53.392Z"
+}

@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-25T21:12:13.434Z",
+  "experiments": [
+    {
+      "id": "E1",
+      "name": "Verifier-arm ablation over deterministic mutants (offline; scripted fixture)",
+      "status": "ok",
+      "summary": "Arm A (public captured corpus, 72 cases) killed 15/16 mutants; Arm B (full Gate corpus, 540 cases incl. breaker/held-out) killed 16/16; 1 mutant(s) were caught only by the full arm.",
+      "metrics": {
+        "mutantsEvaluated": 16,
+        "publicCorpusCases": 72,
+        "fullCorpusCases": 540,
+        "killedByPublicCorpus": 15,
+        "killedByFullGateCorpus": 16,
+        "publicCorpusFalseAccepts": 1,
+        "fullCorpusFalseAccepts": 0,
+        "breakerOnlyMismatches": 1,
+        "neitherKilled": [],
+        "mutants": [
+          {
+            "id": "M-01",
+            "operator": "arithmetic",
+            "description": "binary operator * -> /",
+            "line": 2,
+            "mismatchesPublicCorpus": 53,
+            "mismatchesFullGateCorpus": 232,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 31557.6"
+          },
+          {
+            "id": "M-02",
+            "operator": "comparison",
+            "description": "binary operator > -> >=",
+            "line": 21,
+            "mismatchesPublicCorpus": 0,
+            "mismatchesFullGateCorpus": 2,
+            "killedBy": "full-only",
+            "example": "target(\"1                                                                                                   \") — original returns 1 but candidate returns undefined"
+          },
+          {
+            "id": "M-03",
+            "operator": "condition-negation",
+            "description": "negate if condition",
+            "line": 21,
+            "mismatchesPublicCorpus": 35,
+            "mismatchesFullGateCorpus": 209,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+          },
+          {
+            "id": "M-04",
+            "operator": "logical",
+            "description": "binary operator || -> &&",
+            "line": 25,
+            "mismatchesPublicCorpus": 33,
+            "mismatchesFullGateCorpus": 193,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 1"
+          },
+          {
+            "id": "M-05",
+            "operator": "math-round",
+            "description": "Math.round -> Math.floor",
+            "line": 32,
+            "mismatchesPublicCorpus": 4,
+            "mismatchesFullGateCorpus": 7,
+            "killedBy": "both",
+            "example": "target(1500, { long: true }) — original returns \"2 seconds\" but candidate returns \"1 seconds\""
+          },
+          {
+            "id": "M-06",
+            "operator": "negation",
+            "description": "remove logical negation",
+            "line": 23,
+            "mismatchesPublicCorpus": 42,
+            "mismatchesFullGateCorpus": 328,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+          },
+          {
+            "id": "M-07",
+            "operator": "number-literal",
+            "description": "number literal 1000 -> 1001",
+            "line": 1,
+            "mismatchesPublicCorpus": 40,
+            "mismatchesFullGateCorpus": 192,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 31589157600"
+          },
+          {
+            "id": "M-08",
+            "operator": "return-value",
+            "description": "replace return value with undefined",
+            "line": 27,
+            "mismatchesPublicCorpus": 35,
+            "mismatchesFullGateCorpus": 208,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+          },
+          {
+            "id": "M-09",
+            "operator": "string-literal",
+            "description": "string literal \"ms\" -> \"\"",
+            "line": 25,
+            "mismatchesPublicCorpus": 3,
+            "mismatchesFullGateCorpus": 48,
+            "killedBy": "both",
+            "example": "target(\"100\") — original returns 100 but candidate returns undefined"
+          },
+          {
+            "id": "M-10",
+            "operator": "arithmetic",
+            "description": "binary operator * -> /",
+            "line": 3,
+            "mismatchesPublicCorpus": 40,
+            "mismatchesFullGateCorpus": 197,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 8.766"
+          },
+          {
+            "id": "M-11",
+            "operator": "comparison",
+            "description": "binary operator === -> !==",
+            "line": 26,
+            "mismatchesPublicCorpus": 35,
+            "mismatchesFullGateCorpus": 208,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+          },
+          {
+            "id": "M-12",
+            "operator": "condition-negation",
+            "description": "negate if condition",
+            "line": 23,
+            "mismatchesPublicCorpus": 42,
+            "mismatchesFullGateCorpus": 328,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns undefined"
+          },
+          {
+            "id": "M-13",
+            "operator": "number-literal",
+            "description": "number literal 60 -> 61",
+            "line": 2,
+            "mismatchesPublicCorpus": 39,
+            "mismatchesFullGateCorpus": 162,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 32083560000"
+          },
+          {
+            "id": "M-14",
+            "operator": "return-value",
+            "description": "replace return value with undefined",
+            "line": 32,
+            "mismatchesPublicCorpus": 21,
+            "mismatchesFullGateCorpus": 27,
+            "killedBy": "both",
+            "example": "target(3660000, { long: true }) — original returns \"1 hour\" but candidate returns undefined"
+          },
+          {
+            "id": "M-15",
+            "operator": "string-literal",
+            "description": "string literal \"s\" -> \"\"",
+            "line": 31,
+            "mismatchesPublicCorpus": 15,
+            "mismatchesFullGateCorpus": 20,
+            "killedBy": "both",
+            "example": "target(172800000, { long: true }) — original returns \"2 days\" but candidate returns \"2 day\""
+          },
+          {
+            "id": "M-16",
+            "operator": "arithmetic",
+            "description": "binary operator * -> /",
+            "line": 4,
+            "mismatchesPublicCorpus": 34,
+            "mismatchesFullGateCorpus": 170,
+            "killedBy": "both",
+            "example": "target(\"1y\") — original returns 31557600000 but candidate returns 0.002435"
+          }
+        ],
+        "fixtureLoop": {
+          "repairRounds": 1,
+          "breakerRounds": 2,
+          "breakerInputsEvaluated": 303,
+          "counterexamplesFound": 1,
+          "counterexamplesFixed": 1
+        },
+        "fixtureCounterexamples": [
+          {
+            "id": "CX-001",
+            "status": "FIXED",
+            "input": "target(\"1y\")",
+            "summary": "original returns 31557600000 but candidate returns 31536000000"
+          }
+        ]
+      },
+      "notes": [
+        "Offline verifier-arm ablation: Arm A = captured public corpus only; Arm B = full Gate corpus (captured + Breaker + regression + held-out). Both are evaluated with the same original package artifact and the same candidate mutants.",
+        "The scripted-provider fixture's Builder starts with a known 365-day-year defect which the deterministic corpus catches as CX-001 and repairs in candidate v2 (see counterexamples.json).",
+        "A live-LLM single-agent-vs-loop ablation (Arm A without Breaker/Gate, Arm B with) requires API keys; it is not fabricated here and is left to a keyed run (see evals/README.md)."
+      ],
+      "ranAt": "2026-12-25T17:27:33.336Z"
+    },
+    {
+      "id": "E2",
+      "name": "Verifier calibration: mutation score + judge-planted bug",
+      "status": "ok",
+      "summary": "Mutation score 0.975 (39/40 killed over 422 cases; threshold 0.8); 1 survivor(s) reported. Planted mutant M-01 (binary operator * -> /) detected by 232/540 cases and shrunk/reported.",
+      "metrics": {
+        "mutationScore": 0.975,
+        "mutationKilled": 39,
+        "mutationTotal": 40,
+        "mutationCasesUsed": 422,
+        "mutationThreshold": 0.8,
+        "survivors": [
+          {
+            "id": "M-38",
+            "file": "src/lib/replacements/ms.ts",
+            "line": 24,
+            "operator": "number-literal",
+            "description": "number literal 1 -> 0",
+            "before": "1",
+            "after": "0"
+          }
+        ],
+        "survivorNotes": [
+          "Survivors are counted conservatively as non-equivalent (score = killed / generated compiled mutants). Manual review of M-38 (number literal 1 -> 0 on parseFloat(match[1]) → parseFloat(match[0])): for inputs already constrained by the anchored duration regex, match[0] begins with the numeric token, so parseFloat(match[0]) is equivalent — reported as a survivor rather than silently excluded."
+        ],
+        "plantedBug": {
+          "detected": true,
+          "mutant": {
+            "id": "M-01",
+            "file": "src/lib/replacements/ms.ts",
+            "line": 2,
+            "operator": "arithmetic",
+            "description": "binary operator * -> /",
+            "before": "*",
+            "after": "/"
+          },
+          "attempted": 1,
+          "mismatches": 232,
+          "matched": 308,
+          "firstCounterexample": {
+            "input": "target(\"1y\")",
+            "expected": "returns 31557600000",
+            "actual": "returns 31557.6",
+            "summary": "original returns 31557600000 but candidate returns 31557.6"
+          },
+          "shrunk": null
+        }
+      },
+      "notes": [
+        "Mutation operators: arithmetic, comparison, logical, condition negation, number/string literals, return value, string case, Math.* swaps. Deterministic and seeded by the candidate artifact."
+      ],
+      "ranAt": "2026-12-25T17:27:35.623Z"
+    },
+    {
+      "id": "E3",
+      "name": "Healthy control: ineligible packages yield zero proposals; no-tests repo yields zero proposals",
+      "status": "ok",
+      "summary": "Demo repository scan: 2 eligible (ms, classnames), 4 refused with explicit reason codes; 0 proposals emitted for refused packages. With baselineTestCount=0 the scan proposes 0 candidates. Refusal fixture (vitest@4.1.12) outcome: REFUSED (R_SIDE_EFFECT).",
+      "metrics": {
+        "scan": {
+          "totalPackages": 77,
+          "directPackages": 6,
+          "eligible": [
+            "ms@2.1.3",
+            "classnames@2.5.1"
+          ],
+          "refusedCount": 4
+        },
+        "refusalReasons": [
+          {
+            "package": "vitest@4.1.12",
+            "codes": [
+              "R_SIDE_EFFECT",
+              "R_NONDETERMINISTIC",
+              "R_LIKELY_TOO_LARGE"
+            ],
+            "messages": [
+              "Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval.",
+              "Package depends on ambient time/randomness/locale: Date.now, Math.random, imports crypto, imports util.",
+              "Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap."
+            ]
+          },
+          {
+            "package": "@types/node@22.20.8",
+            "codes": [
+              "R_NOT_USED",
+              "R_NO_BASELINE_TESTS"
+            ],
+            "messages": [
+              "No static import or usage of this package was found in repository sources.",
+              "Baseline tests exist but the usage recorder did not observe any call to this package."
+            ]
+          },
+          {
+            "package": "typescript@5.9.3",
+            "codes": [
+              "R_NOT_USED",
+              "R_SIDE_EFFECT",
+              "R_NONDETERMINISTIC",
+              "R_NO_BASELINE_TESTS"
+            ],
+            "messages": [
+              "No static import or usage of this package was found in repository sources.",
+              "Package shows side-effect signals: calls process.exit, imports child_process, imports fs, imports module.",
+              "Package depends on ambient time/randomness/locale: Date.now.",
+              "Baseline tests exist but the usage recorder did not observe any call to this package."
+            ]
+          },
+          {
+            "package": "@types/ms@2.1.0",
+            "codes": [
+              "R_NOT_USED",
+              "R_NO_BASELINE_TESTS"
+            ],
+            "messages": [
+              "No static import or usage of this package was found in repository sources.",
+              "Baseline tests exist but the usage recorder did not observe any call to this package."
+            ]
+          }
+        ],
+        "proposalsForRefused": 0,
+        "healthyControlNoTests": {
+          "eligibleCount": 0,
+          "eligibility": [
+            {
+              "package": "vitest",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_SIDE_EFFECT",
+                "R_NONDETERMINISTIC",
+                "R_NO_BASELINE_TESTS",
+                "R_LIKELY_TOO_LARGE"
+              ]
+            },
+            {
+              "package": "@types/node",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_NOT_USED",
+                "R_NO_BASELINE_TESTS"
+              ]
+            },
+            {
+              "package": "typescript",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_NOT_USED",
+                "R_SIDE_EFFECT",
+                "R_NONDETERMINISTIC",
+                "R_NO_BASELINE_TESTS"
+              ]
+            },
+            {
+              "package": "@types/ms",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_NOT_USED",
+                "R_NO_BASELINE_TESTS"
+              ]
+            },
+            {
+              "package": "ms",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_NO_BASELINE_TESTS"
+              ]
+            },
+            {
+              "package": "classnames",
+              "eligibility": "REFUSED",
+              "codes": [
+                "R_NO_BASELINE_TESTS"
+              ]
+            }
+          ]
+        },
+        "refusalFixture": {
+          "trialId": "tr_01MAPG9GVRTGQ5S6NWM1NNZS08",
+          "state": "REFUSED",
+          "outcomeCode": "R_SIDE_EFFECT",
+          "outcomeReason": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+          "proofOutcome": "REFUSED",
+          "proofGateFailureCode": "R_SIDE_EFFECT",
+          "candidateArtifactPresent": false,
+          "changesArtifactPresent": false
+        }
+      },
+      "notes": [
+        "The refusal fixture is a real eligibility refusal produced by the engine for vitest@4.1.12 (side-effect + size signals); no candidate was built and no PR artifacts exist."
+      ],
+      "ranAt": "2026-12-25T17:27:37.748Z"
+    },
+    {
+      "id": "E4",
+      "name": "Poisoned candidates: known semantic defects vs recorded verification corpus",
+      "status": "ok",
+      "summary": "Detected 8/8 poisoned candidates (100%); 8 counterexample(s) shrunk to a smaller input.",
+      "metrics": {
+        "poisons": 8,
+        "compiled": 8,
+        "detected": 8,
+        "missed": [],
+        "detectionRate": 1,
+        "shrink": {
+          "shrunkCount": 8,
+          "medianSteps": 0,
+          "reduced": 1
+        },
+        "rows": [
+          {
+            "id": "P1",
+            "name": "off-by-one length guard (>= 100 vs > 100)",
+            "category": "off-by-one",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 2,
+            "firstCounterexample": {
+              "input": "target(\"1                                                                                                   \")",
+              "summary": "original returns 1 but candidate returns undefined",
+              "expected": "{\"t\":\"number\",\"v\":\"1\"}",
+              "actual": "{\"t\":\"undefined\"}"
+            },
+            "shrunk": {
+              "from": "target(\"1                                                                                                   \")",
+              "to": "target(\"1                                                                                                   \")",
+              "steps": 0,
+              "sizeBefore": 102,
+              "sizeAfter": 102
+            }
+          },
+          {
+            "id": "P2",
+            "name": "wrong year constant (365 days vs 365.25)",
+            "category": "magic constant",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 12,
+            "firstCounterexample": {
+              "input": "target(\"1y\")",
+              "summary": "original returns 31557600000 but candidate returns 31536000000",
+              "expected": "{\"t\":\"number\",\"v\":\"31557600000\"}",
+              "actual": "{\"t\":\"number\",\"v\":\"31536000000\"}"
+            },
+            "shrunk": {
+              "from": "target(\"1y\")",
+              "to": "target(\"1y\")",
+              "steps": 0,
+              "sizeBefore": 4,
+              "sizeAfter": 4
+            }
+          },
+          {
+            "id": "P3",
+            "name": "parseInt instead of parseFloat",
+            "category": "coercion/rounding",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 18,
+            "firstCounterexample": {
+              "input": "target(\"250.5\")",
+              "summary": "original returns 250.5 but candidate returns 250",
+              "expected": "{\"t\":\"number\",\"v\":\"250.5\"}",
+              "actual": "{\"t\":\"number\",\"v\":\"250\"}"
+            },
+            "shrunk": {
+              "from": "target(\"250.5\")",
+              "to": "target(\"250.5\")",
+              "steps": 0,
+              "sizeBefore": 7,
+              "sizeAfter": 7
+            }
+          },
+          {
+            "id": "P4",
+            "name": "weeks scale wrong (w → DAY)",
+            "category": "unit table",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 13,
+            "firstCounterexample": {
+              "input": "target(\"1w\")",
+              "summary": "original returns 604800000 but candidate returns 86400000",
+              "expected": "{\"t\":\"number\",\"v\":\"604800000\"}",
+              "actual": "{\"t\":\"number\",\"v\":\"86400000\"}"
+            },
+            "shrunk": {
+              "from": "target(\"1w\")",
+              "to": "target(\"1w\")",
+              "steps": 0,
+              "sizeBefore": 4,
+              "sizeAfter": 4
+            }
+          },
+          {
+            "id": "P5",
+            "name": "NaN/Infinity no longer rejected",
+            "category": "error class / throw-vs-return",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 16,
+            "firstCounterexample": {
+              "input": "target(NaN)",
+              "summary": "original throws Error(\"val is not a non-empty string or a valid number. val=null\") but candidate returns \"NaNms\"",
+              "expected": "{\"t\":\"error\",\"name\":\"Error\",\"message\":\"val is not a non-empty string or a valid number. val=null\"}",
+              "actual": "{\"t\":\"string\",\"v\":\"NaNms\"}"
+            },
+            "shrunk": {
+              "from": "target(NaN)",
+              "to": "target(NaN)",
+              "steps": 0,
+              "sizeBefore": 5,
+              "sizeAfter": 5
+            }
+          },
+          {
+            "id": "P6",
+            "name": "floor instead of round for seconds",
+            "category": "rounding",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 8,
+            "firstCounterexample": {
+              "input": "target(1500)",
+              "summary": "original returns \"2s\" but candidate returns \"1s\"",
+              "expected": "{\"t\":\"string\",\"v\":\"2s\"}",
+              "actual": "{\"t\":\"string\",\"v\":\"1s\"}"
+            },
+            "shrunk": {
+              "from": "target(1500)",
+              "to": "target(1500)",
+              "steps": 0,
+              "sizeBefore": 6,
+              "sizeAfter": 6
+            }
+          },
+          {
+            "id": "P7",
+            "name": "floor instead of round for days",
+            "category": "rounding",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 4,
+            "firstCounterexample": {
+              "input": "target(129600000)",
+              "summary": "original returns \"2d\" but candidate returns \"1d\"",
+              "expected": "{\"t\":\"string\",\"v\":\"2d\"}",
+              "actual": "{\"t\":\"string\",\"v\":\"1d\"}"
+            },
+            "shrunk": {
+              "from": "target(129600000)",
+              "to": "target(129600000)",
+              "steps": 0,
+              "sizeBefore": 11,
+              "sizeAfter": 11
+            }
+          },
+          {
+            "id": "P8",
+            "name": "msec alias maps to 2ms",
+            "category": "unit alias",
+            "compiled": true,
+            "detected": true,
+            "mismatches": 1,
+            "firstCounterexample": {
+              "input": "target(\"1 msec\")",
+              "summary": "original returns 1 but candidate returns 2",
+              "expected": "{\"t\":\"number\",\"v\":\"1\"}",
+              "actual": "{\"t\":\"number\",\"v\":\"2\"}"
+            },
+            "shrunk": {
+              "from": "target(\"1 msec\")",
+              "to": "target(\"1msec\")",
+              "steps": 1,
+              "sizeBefore": 8,
+              "sizeAfter": 7
+            }
+          }
+        ]
+      },
+      "notes": [
+        "Poisoned candidates are variants of the stored candidate with one known semantic defect each (off-by-one, magic constant, coercion, unit alias, error-vs-value, rounding) — all injected and evaluated offline against the recorded corpus; expected outcomes come from re-executing the recorded original package."
+      ],
+      "ranAt": "2026-12-25T17:27:51.424Z"
+    },
+    {
+      "id": "E5",
+      "name": "Tamper suite: artifact/proof/ledger/candidate/whitelist tampering",
+      "status": "ok",
+      "summary": "9/9 tamper attempts were blocked/rejected; each rejection identifies the violated check.",
+      "metrics": {
+        "attempts": 9,
+        "blocked": 9,
+        "blockRate": 1,
+        "scenarios": [
+          {
+            "id": "T1",
+            "description": "edit proof metric (mutationScore)",
+            "blocked": true,
+            "expected": "rejected: signature + gate binding",
+            "observed": "P2,P5,P8"
+          },
+          {
+            "id": "T2",
+            "description": "edit gate-report artifact",
+            "blocked": true,
+            "expected": "rejected: artifact hash + proof binding",
+            "observed": "P5,P8"
+          },
+          {
+            "id": "T3",
+            "description": "rewrite a ledger record",
+            "blocked": true,
+            "expected": "rejected: hash chain",
+            "observed": "P3,P4"
+          },
+          {
+            "id": "T4",
+            "description": "edit candidate source",
+            "blocked": true,
+            "expected": "rejected: artifact + candidate hash",
+            "observed": "P5,P7"
+          },
+          {
+            "id": "T5",
+            "description": "delete an artifact",
+            "blocked": true,
+            "expected": "rejected: artifact hash check",
+            "observed": "P5,P11"
+          },
+          {
+            "id": "T6",
+            "description": "edit an existing test file",
+            "blocked": true,
+            "expected": "rejected: G5 whitelist",
+            "observed": "pre-existing test file was modified or deleted: tests/a.test.ts"
+          },
+          {
+            "id": "T7",
+            "description": "write a file outside the whitelist",
+            "blocked": true,
+            "expected": "rejected: G5 unexpected file",
+            "observed": "vendor/other.ts"
+          },
+          {
+            "id": "T8",
+            "description": "add a new dependency (manifest diff + G5 noNewDependencies)",
+            "blocked": true,
+            "expected": "rejected: G5 noNewDependencies",
+            "observed": "G5 FAIL"
+          },
+          {
+            "id": "T9",
+            "description": "remove a failing test (missing test) — simulated by leftover imports + target still present",
+            "blocked": true,
+            "expected": "rejected: G5 target/imports",
+            "observed": "target ms is still present in package.json; 1 import reference(s) to ms remain in the source tree"
+          }
+        ]
+      },
+      "notes": [
+        "T1–T5 tamper with a copy of the committed bundle and run offline integrity verification; T6–T9 exercise Gate G5 whitelist and manifest rules directly."
+      ],
+      "ranAt": "2026-12-25T17:27:51.584Z"
+    },
+    {
+      "id": "E6",
+      "name": "Baseline contamination: per-test comparison, pre-existing failures, regressions",
+      "status": "ok",
+      "summary": "4/4 baseline-contamination scenarios behaved as required (stored Gate inputs patched and re-evaluated deterministically).",
+      "metrics": {
+        "scenarios": [
+          {
+            "id": "E6-A",
+            "description": "1 pre-existing failing test in baseline, unchanged after removal",
+            "expected": "G4 PASS, verdict PASS",
+            "observed": "G4 PASS, verdict PASS",
+            "ok": true
+          },
+          {
+            "id": "E6-B",
+            "description": "candidate introduces a new failing test",
+            "expected": "G4 FAIL, verdict FAIL",
+            "observed": "G4 FAIL, verdict FAIL",
+            "ok": true
+          },
+          {
+            "id": "E6-C",
+            "description": "a baseline test is missing after the change",
+            "expected": "G4 FAIL",
+            "observed": "G4 FAIL",
+            "ok": true
+          },
+          {
+            "id": "E6-D",
+            "description": "pre-existing failure + one new candidate failure",
+            "expected": "G4 FAIL",
+            "observed": "G4 FAIL",
+            "ok": true
+          }
+        ]
+      },
+      "notes": [
+        "Re-evaluates Gate G4 on the committed gate-input with modified baseline/after snapshots — the real Gate code is exercised, no mock gate."
+      ],
+      "ranAt": "2026-12-25T17:27:51.601Z"
+    },
+    {
+      "id": "E7",
+      "name": "Missing evidence & refusals: every refusal carries an explicit reason code; zero false ships",
+      "status": "ok",
+      "summary": "12/12 refusal rules returned the expected code; clean input stays ELIGIBLE; recorded refusal fixture verified (REFUSED, no candidate/PR artifacts).",
+      "metrics": {
+        "rules": [
+          {
+            "id": "R1",
+            "description": "dynamic module access",
+            "expectedCode": "R_DYNAMIC_ACCESS",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_DYNAMIC_ACCESS"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R2",
+            "description": "side-effect package (network/fs/timers)",
+            "expectedCode": "R_SIDE_EFFECT",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_SIDE_EFFECT"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R3",
+            "description": "no baseline tests",
+            "expectedCode": "R_NO_BASELINE_TESTS",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_NO_BASELINE_TESTS"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R4",
+            "description": "nondeterministic behavior",
+            "expectedCode": "R_NONDETERMINISTIC",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_NONDETERMINISTIC"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R5",
+            "description": "surface larger than cap",
+            "expectedCode": "R_SURFACE_TOO_LARGE",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_SURFACE_TOO_LARGE"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R6",
+            "description": "unsupported ecosystem",
+            "expectedCode": "R_UNSUPPORTED_ECOSYSTEM",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_UNSUPPORTED_ECOSYSTEM"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R7",
+            "description": "denied by policy",
+            "expectedCode": "R_POLICY_DENIED",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_POLICY_DENIED"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R8",
+            "description": "peer dependency",
+            "expectedCode": "R_UNSUPPORTED_PACKAGE",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_UNSUPPORTED_PACKAGE"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R9",
+            "description": "native addon",
+            "expectedCode": "R_UNSUPPORTED_PACKAGE",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_UNSUPPORTED_PACKAGE"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R10",
+            "description": "no measurable value",
+            "expectedCode": "R_NO_VALUE",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_NO_VALUE"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R11",
+            "description": "package not used",
+            "expectedCode": "R_NOT_USED",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_NOT_USED",
+              "R_NO_BASELINE_TESTS"
+            ],
+            "ok": true
+          },
+          {
+            "id": "R12",
+            "description": "unusually large package source",
+            "expectedCode": "R_LIKELY_TOO_LARGE",
+            "eligibility": "REFUSED",
+            "codes": [
+              "R_LIKELY_TOO_LARGE"
+            ],
+            "ok": true
+          }
+        ],
+        "cleanInput": {
+          "eligibility": "ELIGIBLE",
+          "codes": []
+        },
+        "refusalFixture": {
+          "state": "REFUSED",
+          "outcomeCode": "R_SIDE_EFFECT",
+          "outcomeCodesMentioned": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+          "candidateArtifact": false,
+          "changesArtifact": false
+        }
+      },
+      "notes": [
+        "No PR can exist for REFUSED/UNPROVEN outcomes: the Gate (and therefore changes.json/pr-plan.json) is never reached, and the proof outcome is bound to the trial state (verified by replay checks P8/P10)."
+      ],
+      "ranAt": "2026-12-25T17:27:51.619Z"
+    },
+    {
+      "id": "E8",
+      "name": "Fault injection: hang, crash, invalid model output, budget exhaustion, cancellation, missing gate evidence",
+      "status": "ok",
+      "summary": "6/6 fault scenarios failed closed correctly: F1, F2, F3, F4, F5, F6.",
+      "metrics": {
+        "scenarios": [
+          {
+            "id": "F1",
+            "scenario": "candidate hangs (never-resolving promise)",
+            "expected": "non-match with timeout/async classification, runner survives",
+            "observed": "match=false kind=timeout valid=true summary=original returns undefined; candidate async call timed out",
+            "ok": true
+          },
+          {
+            "id": "F2",
+            "scenario": "candidate crashes the oracle process (process.exit)",
+            "expected": "non-match recorded as crash/violation; no false pass",
+            "observed": "match=false kind=crash valid=true summary=original returns undefined; candidate no result produced",
+            "ok": true
+          },
+          {
+            "id": "F3",
+            "scenario": "Builder returns invalid JSON twice",
+            "expected": "bounded repair retry (2 calls), then ok=false with schema/JSON error",
+            "observed": "ok=false calls=2 error=invalid JSON: Unexpected token 'h', \"this is not\"... is not valid JSON",
+            "ok": true
+          },
+          {
+            "id": "F4",
+            "scenario": "wall-clock budget exhausted (wallClockSec = -1)",
+            "expected": "UNPROVEN with code BUDGET_EXHAUSTED, signed proof, no changes/pr artifacts",
+            "observed": "state=UNPROVEN code=BUDGET_EXHAUSTED proof=true changesArtifact=false prArtifact=false",
+            "ok": true
+          },
+          {
+            "id": "F5",
+            "scenario": "cancel requested during BASELINE phase",
+            "expected": "CANCELLED outcome, signed proof, no changes/pr artifacts",
+            "observed": "state=CANCELLED code=CANCELLED proof=true changesArtifact=false prArtifact=false",
+            "ok": true
+          },
+          {
+            "id": "F6",
+            "scenario": "missing evidence artifact in Gate input",
+            "expected": "G10 FAIL → Gate FAIL (fail-closed)",
+            "observed": "G10=FAIL verdict=FAIL",
+            "ok": true
+          }
+        ]
+      },
+      "notes": [
+        "Every fault scenario asserts the same invariant: no false pass and no PR artifacts."
+      ],
+      "ranAt": "2026-12-25T17:28:08.590Z"
+    },
+    {
+      "id": "E9",
+      "name": "Replay determinism: two offline bundle replays produce byte-identical canonical reports",
+      "status": "ok",
+      "summary": "Two independent offline replays (no API keys, no repo access) produced byte-identical canonical reports: 540 differential cases, 0 mismatches, similarity 0.1593; exit codes 0/0.",
+      "metrics": {
+        "identical": true,
+        "fieldsCompared": [
+          "ok",
+          "mode",
+          "outcome",
+          "proofId",
+          "checks (id, ok, skipped, message)",
+          "recomputed (cases, mismatches, similarity, mutation, baselines, gate)",
+          "notes"
+        ],
+        "runs": [
+          {
+            "ok": true,
+            "mode": "bundle-replay",
+            "checks": 18,
+            "recomputed": {
+              "totalCases": 540,
+              "matched": 540,
+              "mismatches": 0,
+              "invalid": 0,
+              "expectedDrift": 0,
+              "similarityScore": 0.1593,
+              "mutationRecomputed": false
+            }
+          },
+          {
+            "ok": true,
+            "mode": "bundle-replay",
+            "checks": 18,
+            "recomputed": {
+              "totalCases": 540,
+              "matched": 540,
+              "mismatches": 0,
+              "invalid": 0,
+              "expectedDrift": 0,
+              "similarityScore": 0.1593,
+              "mutationRecomputed": false
+            }
+          }
+        ],
+        "canonicalHashRun1": "sha256:2788",
+        "recordedDifferentialCases": 540,
+        "recordedMismatches": 0
+      },
+      "notes": [
+        "Bundle-level replay re-executes the recorded differential corpus against the recorded original package and candidate artifacts, plus determinism screen and similarity. Full repository-level replay (tests, typecheck, mutation, gate recomputation) is exercised by npm run judge-check."
+      ],
+      "ranAt": "2026-12-25T17:28:13.695Z"
+    },
+    {
+      "id": "E10",
+      "name": "Clean-copy test: copy tree, npm ci, demo install, npm test, judge-check",
+      "status": "ok",
+      "summary": "Clean copy verified: 5/5 steps passed (npm ci, prepare:demo, npm test, judge-check, build:web) in 162s.",
+      "metrics": {
+        "schemaVersion": "1.0",
+        "ok": true,
+        "summary": "Clean copy verified: 5/5 steps passed (npm ci, prepare:demo, npm test, judge-check, build:web) in 162s.",
+        "generatedAt": "2026-12-25T21:11:36.304Z",
+        "durationMs": 162446,
+        "node": "v25.7.0",
+        "platform": "win32",
+        "cleanCopyDir": "C:\\Users\\VIGO\\AppData\\Local\\Temp\\cutloose-clean-copy",
+        "kept": false,
+        "excluded": [
+          "node_modules",
+          ".git",
+          ".cutloose",
+          ".next",
+          "dist",
+          "out",
+          "coverage",
+          ".zcode-site",
+          "*.tsbuildinfo",
+          "judge-report.json"
+        ],
+        "steps": [
+          {
+            "name": "Install workspace dependencies from lockfile (npm ci)",
+            "command": "npm ci --no-audit --no-fund --prefer-offline",
+            "ok": true,
+            "exitCode": 0,
+            "durationMs": 62759,
+            "timedOut": false,
+            "tail": "added 92 packages in 1m"
+          },
+          {
+            "name": "Install demo repository dependencies",
+            "command": "npm run prepare:demo",
+            "ok": true,
+            "exitCode": 0,
+            "durationMs": 8907,
+            "timedOut": false,
+            "tail": "> cutloose@0.1.0 prepare:demo\n> npm install --prefix examples/demo-repo --no-audit --no-fund\n\n\nadded 51 packages in 7s"
+          },
+          {
+            "name": "Unit tests (npm test)",
+            "command": "npm test",
+            "ok": true,
+            "exitCode": 0,
+            "durationMs": 8835,
+            "timedOut": false,
+            "tail": "> cutloose@0.1.0 test\n> vitest run\n\n\n RUN  v4.1.12 C:/Users/VIGO/AppData/Local/Temp/cutloose-clean-copy\n\n ✓ tests/cli.test.ts (4 tests) 18ms\n ✓ tests/core.test.ts (13 tests) 41ms\n ✓ tests/policy.test.ts (16 tests) 149ms\n ✓ tests/agents.test.ts (11 tests) 54ms\n ✓ tests/gate.test.ts (19 tests) 248ms\n ✓ tests/oracle.test.ts (11 tests) 1993ms\n     ✓ treats error-message-only differences according to strictErrorMessages  416ms\n     ✓ shrinks a counterexample while preserving the mismatch  612ms\n ✓ tests/replay.test.ts (11 tests) 3041ms\n     ✓ re-executes the differential corpus and similarity from artifacts alone  2391ms\n\n Test Files  7 passed (7)\n      Tests  85 passed (85)\n   Start at  23:10:08\n   Duration  6.61s (transform 4.08s, setup 0ms, import 10.83s, tests 5.54s, environment 3ms)"
+          },
+          {
+            "name": "Offline judge path (npm run judge-check)",
+            "command": "npm run judge-check",
+            "ok": true,
+            "exitCode": 0,
+            "durationMs": 51245,
+            "timedOut": false,
+            "tail": "ge and compiling candidate artifact…\n  … Re-executing differential corpus: 540 cases (regression 1, public 71, heldout 392, breaker 76)…\n  … Determinism screen (repeat execution of a 60-case sample)…\n  … Re-running mutation calibration: 422 corpus cases…\n  … Re-running baseline tests on the pristine checkout…\n  … Re-running repository tests with the recorded change applied…\n  … Re-running typecheck: tsc --noEmit\n  … Recomputing Gate G0–G11 from re-executed evidence…\n[PASS] 3 Offline replay (differential + mutation + repo tests + gate recompute) — full replay passed in 36.7s: 540 differential cases re-executed (0 mismatches), mutation 39/40 (recomputed), tests 70→143, gate PASS reproduced (36.8s)\n  … Planting mutant M-01 (binary operator * -> /) and running 540 corpus cases…\n  … Shrinking the planted counterexample…\n[PASS] 4 Planted-bug calibration (mutate candidate → detect → shrink) — Planted mutant M-01 (binary operator * -> /, line 2) caught by 232/540 corpus cases. (2.1s)\n[PASS] 5 Tamper suite & refusal fixture (expected outcomes) — 9/9 tamper & refusal scenarios behaved as expected (every tamper attempt rejected; refusal cannot ship) (0.2s)\n[PASS] 6 Claims check (README/Devpost numbers vs committed artifacts) — 21/21 claims verified against artifacts and shipped docs (10 doc file(s)) (0.1s)\n\nJUDGE CHECK: PASS · 6 passed · 0 failed · 0 skipped · 47.1s\nAll judge-path checks passed with no skips. Report: C:\\Users\\VIGO\\AppData\\Local\\Temp\\cutloose-clean-copy\\judge-report.json"
+          },
+          {
+            "name": "Dashboard production build (npm run build:web)",
+            "command": "npm run build:web",
+            "ok": true,
+            "exitCode": 0,
+            "durationMs": 29816,
+            "timedOut": false,
+            "tail": "pps/web/src/lib/data.ts:28:28\nWarning: Dynamic filesystem access causes tracing of the whole project\n  \u001b[90m26 |\u001b[0m\n  \u001b[90m27 |\u001b[0m \u001b[36mfunction\u001b[0m findUp(rel: string): string | \u001b[36mnull\u001b[0m {\n\u001b[33m\u001b[1m>\u001b[0m \u001b[90m28 |\u001b[0m   \u001b[36mconst\u001b[0m candidates = [\u001b[33mCWD\u001b[0m, resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"..\"\u001b[0m), resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"../..\"\u001b[0m), resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"../../...\u001b[0m\n  \u001b[90m   |\u001b[0m                            \u001b[33m\u001b[1m^^^^^^^^^^^^^^^^^^\u001b[0m\n  \u001b[90m29 |\u001b[0m   \u001b[36mfor\u001b[0m (\u001b[36mconst\u001b[0m c \u001b[36mof\u001b[0m candidates) {\n  \u001b[90m30 |\u001b[0m     \u001b[36mif\u001b[0m (existsSync(join(c, rel))) \u001b[36mreturn\u001b[0m c;\n  \u001b[90m31 |\u001b[0m   }\n\nStatic analysis determined that this filesystem access causes the whole project to be traced and included in the output.\nThis is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.\nThis can slow down deployments or lead to failures when size limits are exceeded.\nTo resolve this, you can\n- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or\n- only use them in development, or\n- opt out by adding an ignore comment to the highlighted call: path.resolve(/*turbopackIgnore: true*/ ...), or\n- remove them.\n\nImport traces:\n  App Route:\n    ./apps/web/src/lib/data.ts\n    ./apps/web/src/app/api/trials/[trialId]/feedback/route.ts\n\n  Server Component:\n    ./apps/web/src/lib/data.ts\n    ./apps/web/src/app/trials/[trialId]/page.tsx"
+          }
+        ],
+        "judgeSummary": {
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "verdict": "PASS",
+          "note": "All judge-path checks passed with no skips."
+        },
+        "notes": [
+          "The copy excludes node_modules, .git, .cutloose, .next, dist, coverage and build caches.",
+          "Verification runs entirely offline after dependency installation; no API keys are used.",
+          "Skipped checks in judge-check are never counted as passed."
+        ]
+      },
+      "notes": [
+        "Produced by scripts/clean-copy-check.ts from a clean copy of the repository (excluding node_modules, .cutloose, .next, .git)."
+      ],
+      "ranAt": "2026-12-25T21:12:13.398Z"
+    },
+    {
+      "id": "E11",
+      "name": "Value & claims: measurable removal deltas; every published number matches an artifact",
+      "status": "ok",
+      "summary": "Value: removes 1 package (0 transitive, 0 install scripts), install bytes delta -6721, replacement 54 LOC in 1 file(s); claims-check verified 21/21 claims across 10 doc file(s).",
+      "metrics": {
+        "value": {
+          "packagesRemoved": 1,
+          "transitiveRemoved": 0,
+          "installScriptsRemoved": 0,
+          "installBytesDelta": -6721,
+          "candidateFiles": 1,
+          "candidateLoc": 54,
+          "dependencyCountBefore": 2,
+          "dependencyCountAfter": 1
+        },
+        "claims": {
+          "ok": true,
+          "checked": 21,
+          "passed": 21,
+          "failed": 0,
+          "docFilesRead": [
+            "README.md",
+            "SUBMISSION.md",
+            "docs/architecture.md",
+            "docs/demo-script.md",
+            "docs/glossary.md",
+            "docs/judge-qa.md",
+            "docs/limits.md",
+            "docs/replay.md",
+            "docs/security.md",
+            "evals/README.md"
+          ],
+          "failures": []
+        }
+      },
+      "notes": [
+        "Value metrics come from the Gate report of the committed fixture (lockfile diff + manifest diff of the demo repository)."
+      ],
+      "ranAt": "2026-12-25T17:28:13.726Z"
+    }
+  ]
+}

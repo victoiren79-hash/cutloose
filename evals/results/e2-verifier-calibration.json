@@ -1,0 +1,53 @@
+{
+  "id": "E2",
+  "name": "Verifier calibration: mutation score + judge-planted bug",
+  "status": "ok",
+  "summary": "Mutation score 0.975 (39/40 killed over 422 cases; threshold 0.8); 1 survivor(s) reported. Planted mutant M-01 (binary operator * -> /) detected by 232/540 cases and shrunk/reported.",
+  "metrics": {
+    "mutationScore": 0.975,
+    "mutationKilled": 39,
+    "mutationTotal": 40,
+    "mutationCasesUsed": 422,
+    "mutationThreshold": 0.8,
+    "survivors": [
+      {
+        "id": "M-38",
+        "file": "src/lib/replacements/ms.ts",
+        "line": 24,
+        "operator": "number-literal",
+        "description": "number literal 1 -> 0",
+        "before": "1",
+        "after": "0"
+      }
+    ],
+    "survivorNotes": [
+      "Survivors are counted conservatively as non-equivalent (score = killed / generated compiled mutants). Manual review of M-38 (number literal 1 -> 0 on parseFloat(match[1]) → parseFloat(match[0])): for inputs already constrained by the anchored duration regex, match[0] begins with the numeric token, so parseFloat(match[0]) is equivalent — reported as a survivor rather than silently excluded."
+    ],
+    "plantedBug": {
+      "detected": true,
+      "mutant": {
+        "id": "M-01",
+        "file": "src/lib/replacements/ms.ts",
+        "line": 2,
+        "operator": "arithmetic",
+        "description": "binary operator * -> /",
+        "before": "*",
+        "after": "/"
+      },
+      "attempted": 1,
+      "mismatches": 232,
+      "matched": 308,
+      "firstCounterexample": {
+        "input": "target(\"1y\")",
+        "expected": "returns 31557600000",
+        "actual": "returns 31557.6",
+        "summary": "original returns 31557600000 but candidate returns 31557.6"
+      },
+      "shrunk": null
+    }
+  },
+  "notes": [
+    "Mutation operators: arithmetic, comparison, logical, condition negation, number/string literals, return value, string case, Math.* swaps. Deterministic and seeded by the candidate artifact."
+  ],
+  "ranAt": "2026-12-25T17:27:35.623Z"
+}

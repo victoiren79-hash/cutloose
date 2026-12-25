@@ -1,0 +1,10 @@
+{"seq":1,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"trial.opened","timestamp":"2026-12-25T11:45:00.292Z","data":{"target":"vitest@4.1.12","repo":"pulse-deploy","commit":"c4f7687a8d1ca32eb4979e06812d021a2498ebc0"}}
+{"seq":2,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"trial.state_changed","timestamp":"2026-12-25T11:45:00.317Z","phase":"BASELINE"}
+{"seq":3,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"phase.started","timestamp":"2026-12-25T11:45:00.318Z","phase":"BASELINE"}
+{"seq":4,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"phase.completed","timestamp":"2026-12-25T11:45:07.532Z","phase":"BASELINE"}
+{"seq":5,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"log","timestamp":"2026-12-25T11:45:07.533Z","phase":"BASELINE","message":"Baseline: 70/70 tests passed (vitest); repository has 77 packages."}
+{"seq":6,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"phase.completed","timestamp":"2026-12-25T11:45:07.534Z","phase":"BASELINE"}
+{"seq":7,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"trial.state_changed","timestamp":"2026-12-25T11:45:07.551Z","phase":"ELIGIBILITY"}
+{"seq":8,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"phase.started","timestamp":"2026-12-25T11:45:07.552Z","phase":"ELIGIBILITY"}
+{"seq":9,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"evidence.appended","timestamp":"2026-12-25T11:45:08.248Z","phase":"ELIGIBILITY","data":{"evidenceId":"E-0003","kind":"eligibility_decision"}}
+{"seq":10,"trialId":"tr_01MAPG9GVRTGQ5S6NWM1NNZS08","type":"trial.refused","timestamp":"2026-12-25T11:45:08.293Z","message":"R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.","data":{"code":"R_SIDE_EFFECT","proofId":"pf_01MAPG9RNQJSMYXH547EEHZ6TV"}}

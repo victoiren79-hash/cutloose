@@ -1,0 +1,63 @@
+{
+  "id": "tr_01MAPG9GVRTGQ5S6NWM1NNZS08",
+  "tenantId": "local",
+  "createdAt": "2026-12-25T11:45:00.280Z",
+  "updatedAt": "2026-12-25T11:45:08.284Z",
+  "repo": {
+    "path": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo",
+    "fullName": "pulse-deploy",
+    "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0",
+    "packageManager": "npm",
+    "defaultBranch": "main"
+  },
+  "target": {
+    "name": "vitest",
+    "version": "4.1.12",
+    "license": "MIT"
+  },
+  "policySnapshotHash": "sha256:987180298fc85c5a1b32d98b0039af8ac67b1f18d03ca0212ff53379f2cef15d",
+  "state": "REFUSED",
+  "budgets": {
+    "wallClockSec": 1200,
+    "maxRepairRounds": 3,
+    "maxBreakerInputsPerRound": 300,
+    "maxBreakerInputsTotal": 1000,
+    "maxCostUsd": 5,
+    "maxCandidateFiles": 4,
+    "maxCandidateLoc": 400,
+    "maxBreakerRounds": 3
+  },
+  "budgetsUsed": {
+    "wallClockSec": 8,
+    "repairRounds": 0,
+    "breakerInputs": 0,
+    "tokens": 0,
+    "costUsd": 0
+  },
+  "artifacts": {
+    "policy.json": "sha256:4cd015b4a32c9d29ed2a67cc52be71f7a3893e3b5c668401e2a1ec28b7896cae",
+    "baseline.json": "sha256:d978e422d5821c0eb748af83bd0ae93f41c1271a6859db902a2c7d02debec0c8",
+    "loop-stats.json": "sha256:e3fb1f48d52a68f20e6067a62bf34b11cfe509d555ce60048ab091d97a766d53",
+    "agent-stats.json": "sha256:1e09b481ae63d8cdeb2f9f368b1bc3670b0af5843e0a38c29666f29c37e02074",
+    "proof.json": "sha256:ef1fa5d6e295abb97bdf494eb4be48f8787020a3c05a01eb40e2e0b7636f9a96"
+  },
+  "phases": [
+    {
+      "phase": "BASELINE",
+      "status": "ok",
+      "startedAt": "2026-12-25T11:45:00.308Z",
+      "endedAt": "2026-12-25T11:45:07.534Z"
+    },
+    {
+      "phase": "ELIGIBILITY",
+      "status": "refused",
+      "startedAt": "2026-12-25T11:45:07.543Z",
+      "endedAt": "2026-12-25T11:45:08.249Z",
+      "summary": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap."
+    }
+  ],
+  "candidateVersions": 0,
+  "outcomeCode": "R_SIDE_EFFECT",
+  "outcomeReason": "R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.",
+  "proofId": "pf_01MAPG9RNQJSMYXH547EEHZ6TV"
+}

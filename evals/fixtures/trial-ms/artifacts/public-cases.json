@@ -1,0 +1,926 @@
+[
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "gibberish"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2h"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1s"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3660000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "172800000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "45m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "-5m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "172800000"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3600000"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": ""
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "120000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "-1000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "2700000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "30s"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "500ms"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1 week"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "-1h"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "60m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "10m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "500"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "1500"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3300000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1 hour"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "2700000"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "3 Minutes"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "30m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "100"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "0"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1h"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1d"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3000000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "90s"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "invalid"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "60000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1y"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "1800000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2s"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "not-a-duration"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "7200000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "nope"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2 hours"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3540000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "1200000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "5400000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1 day"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "30 minutes"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "soon"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "300000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "2400000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2 days"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "4m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "２ days"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "30d"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "5m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "25m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "1800000"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "90000"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "250.5"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1 month"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "90000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "2d"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "1.5h"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "15m"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "3600000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "86400000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "1000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "0"
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "number",
+        "v": "169200000"
+      },
+      {
+        "k": "object",
+        "entries": [
+          [
+            "long",
+            {
+              "k": "boolean",
+              "v": true
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "symbol": "default",
+    "args": [
+      {
+        "k": "string",
+        "v": "0m"
+      }
+    ]
+  }
+]

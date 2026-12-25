@@ -1,0 +1,89 @@
+{"seq":1,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.opened","timestamp":"2026-12-25T11:44:18.331Z","data":{"target":"ms@2.1.3","repo":"pulse-deploy","commit":"c4f7687a8d1ca32eb4979e06812d021a2498ebc0"}}
+{"seq":2,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:18.358Z","phase":"BASELINE"}
+{"seq":3,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:18.359Z","phase":"BASELINE"}
+{"seq":4,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:25.313Z","phase":"BASELINE"}
+{"seq":5,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:25.314Z","phase":"BASELINE","message":"Baseline: 70/70 tests passed (vitest); repository has 77 packages."}
+{"seq":6,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:25.315Z","phase":"BASELINE"}
+{"seq":7,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:25.330Z","phase":"ELIGIBILITY"}
+{"seq":8,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:25.331Z","phase":"ELIGIBILITY"}
+{"seq":9,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:25.958Z","phase":"ELIGIBILITY","data":{"evidenceId":"E-0003","kind":"eligibility_decision"}}
+{"seq":10,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:25.959Z","phase":"ELIGIBILITY","message":"Eligible: ms@2.1.3 — 1 used export(s), 20 call site(s)."}
+{"seq":11,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:25.960Z","phase":"ELIGIBILITY"}
+{"seq":12,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:25.978Z","phase":"WATCH"}
+{"seq":13,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:25.978Z","phase":"WATCH"}
+{"seq":14,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:27.608Z","phase":"WATCH","data":{"evidenceId":"E-0004","kind":"watch_call_summary"}}
+{"seq":15,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:27.860Z","phase":"WATCH","data":{"evidenceId":"E-0005","kind":"determinism_screen"}}
+{"seq":16,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:27.949Z","phase":"WATCH"}
+{"seq":17,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:27.950Z","phase":"WATCH","message":"Contract locked: 1 symbol(s), 72 captured cases, 407 held-out cases (hash sha256:19f8a392…)."}
+{"seq":18,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:27.951Z","phase":"WATCH"}
+{"seq":19,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:27.967Z","phase":"BUILD"}
+{"seq":20,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:27.968Z","phase":"BUILD"}
+{"seq":21,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"candidate.created","timestamp":"2026-12-25T11:44:28.091Z","phase":"BUILD","data":{"version":1,"entry":"src/lib/replacements/ms.ts","loc":54,"files":1}}
+{"seq":22,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:28.092Z","phase":"BUILD"}
+{"seq":23,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:28.095Z","phase":"BUILD","message":"Builder candidate v1: 54 LOC in 1 file(s), exports [default]."}
+{"seq":24,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:28.096Z","phase":"BUILD"}
+{"seq":25,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:28.114Z","phase":"BREAK"}
+{"seq":26,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:28.115Z","phase":"BREAK"}
+{"seq":27,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:28.138Z","phase":"BREAK","message":"Breaker round 1: asking the Breaker for adversarial cases…"}
+{"seq":28,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:28.164Z","phase":"BREAK","message":"Breaker round 1: evaluating 257 input(s) (225 generated, 32 from Breaker: Cover every unit spelling, length boundaries, and rounding/pluralization thresho)…"}
+{"seq":29,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.013Z","phase":"BREAK","data":{"evidenceId":"E-0010","kind":"counterexample_found"}}
+{"seq":30,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"counterexample.found","timestamp":"2026-12-25T11:44:29.014Z","phase":"BREAK","data":{"id":"CX-001","origin":"CAPTURED","input":"target(\"1y\")","expected":"31557600000","actual":"31536000000","summary":"original returns 31557600000 but candidate returns 31536000000","round":1}}
+{"seq":31,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.016Z","phase":"BREAK","data":{"evidenceId":"E-0011","kind":"breaker_batch"}}
+{"seq":32,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.018Z","phase":"BREAK","data":{"evidenceId":"E-0012","kind":"differential_result"}}
+{"seq":33,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"breaker.batch","timestamp":"2026-12-25T11:44:29.019Z","phase":"BREAK","data":{"round":1,"cases":257,"mismatches":6,"newCounterexamples":1,"hypothesis":"Cover every unit spelling, length boundaries, and rounding/pluralization thresholds."}}
+{"seq":34,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.020Z","phase":"BREAK","message":"Breaker round 1: 251/257 matched, 1 new counterexample(s)."}
+{"seq":35,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:29.020Z","phase":"BREAK"}
+{"seq":36,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:29.037Z","phase":"REPAIR"}
+{"seq":37,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:29.037Z","phase":"REPAIR"}
+{"seq":38,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.039Z","phase":"REPAIR","message":"Repair round 1: Builder is fixing 1 counterexample(s) (CX-001)…"}
+{"seq":39,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"candidate.created","timestamp":"2026-12-25T11:44:29.088Z","phase":"REPAIR","data":{"version":2,"entry":"src/lib/replacements/ms.ts","loc":54,"files":1}}
+{"seq":40,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.221Z","phase":"REPAIR","data":{"evidenceId":"E-0015","kind":"repair_attempt"}}
+{"seq":41,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"counterexample.fixed","timestamp":"2026-12-25T11:44:29.222Z","phase":"REPAIR","data":{"id":"CX-001","candidateVersion":2}}
+{"seq":42,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.223Z","phase":"REPAIR","message":"Repair round 1: candidate v2 — 1 fixed, 0 still open."}
+{"seq":43,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:29.224Z","phase":"REPAIR"}
+{"seq":44,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:29.244Z","phase":"BREAK"}
+{"seq":45,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:29.245Z","phase":"BREAK"}
+{"seq":46,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.264Z","phase":"BREAK","message":"Breaker round 2: asking the Breaker for adversarial cases…"}
+{"seq":47,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.277Z","phase":"BREAK","message":"Breaker round 2: evaluating 46 input(s) (46 generated, 0 from Breaker: No further scripted hypotheses.)…"}
+{"seq":48,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.520Z","phase":"BREAK","data":{"evidenceId":"E-0016","kind":"breaker_batch"}}
+{"seq":49,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.522Z","phase":"BREAK","data":{"evidenceId":"E-0017","kind":"differential_result"}}
+{"seq":50,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"breaker.batch","timestamp":"2026-12-25T11:44:29.523Z","phase":"BREAK","data":{"round":2,"cases":46,"mismatches":0,"newCounterexamples":0,"hypothesis":"No further scripted hypotheses."}}
+{"seq":51,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.524Z","phase":"BREAK","message":"Breaker round 2: 46/46 matched, 0 new counterexample(s)."}
+{"seq":52,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:29.524Z","phase":"BREAK"}
+{"seq":53,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:29.535Z","phase":"BREAK","data":{"evidenceId":"E-0018","kind":"loop_converged"}}
+{"seq":54,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.state_changed","timestamp":"2026-12-25T11:44:29.543Z","phase":"GATE"}
+{"seq":55,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.started","timestamp":"2026-12-25T11:44:29.544Z","phase":"GATE"}
+{"seq":56,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:29.572Z","phase":"GATE","message":"Gate: evaluating 540 behavioral checks against the original package…"}
+{"seq":57,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:30.707Z","phase":"GATE","message":"Gate differential: 540/540 matched."}
+{"seq":58,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:33.813Z","phase":"GATE","message":"Gate: running repository test suite with the change applied…"}
+{"seq":59,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:38.971Z","phase":"GATE","message":"Gate: mutation calibration over 422 cases…"}
+{"seq":60,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:53.313Z","phase":"GATE","message":"Gate mutation score: 39/40 = 0.97 (threshold 0.8)."}
+{"seq":61,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.354Z","phase":"GATE","data":{"evidenceId":"E-0025","kind":"gate_check"}}
+{"seq":62,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.357Z","phase":"GATE","data":{"evidenceId":"E-0026","kind":"gate_check"}}
+{"seq":63,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.360Z","phase":"GATE","data":{"evidenceId":"E-0027","kind":"gate_check"}}
+{"seq":64,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.363Z","phase":"GATE","data":{"evidenceId":"E-0028","kind":"gate_check"}}
+{"seq":65,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.366Z","phase":"GATE","data":{"evidenceId":"E-0029","kind":"gate_check"}}
+{"seq":66,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.370Z","phase":"GATE","data":{"evidenceId":"E-0030","kind":"gate_check"}}
+{"seq":67,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.377Z","phase":"GATE","data":{"evidenceId":"E-0031","kind":"gate_check"}}
+{"seq":68,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.380Z","phase":"GATE","data":{"evidenceId":"E-0032","kind":"gate_check"}}
+{"seq":69,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.383Z","phase":"GATE","data":{"evidenceId":"E-0033","kind":"gate_check"}}
+{"seq":70,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.386Z","phase":"GATE","data":{"evidenceId":"E-0034","kind":"gate_check"}}
+{"seq":71,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.390Z","phase":"GATE","data":{"evidenceId":"E-0035","kind":"gate_check"}}
+{"seq":72,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"evidence.appended","timestamp":"2026-12-25T11:44:53.392Z","phase":"GATE","data":{"evidenceId":"E-0036","kind":"gate_check"}}
+{"seq":73,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.407Z","phase":"GATE","data":{"id":"G0","name":"Baseline integrity","status":"PASS","message":"Baseline captured and reproducible: 70 passed, 0 failed, 0 skipped."}}
+{"seq":74,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.408Z","phase":"GATE","data":{"id":"G1","name":"Surface completeness","status":"PASS","message":"All 1 used export(s) exist in the replacement and are callable."}}
+{"seq":75,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.409Z","phase":"GATE","data":{"id":"G2","name":"Differential corpus","status":"PASS","message":"540 behavioral checks matched (captured 71, breaker 76, regression 1, held-out 392, edge 0)."}}
+{"seq":76,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.410Z","phase":"GATE","data":{"id":"G3","name":"Purity & constraints","status":"PASS","message":"Pure & deterministic: 54 LOC in 1 file(s), no forbidden APIs, deterministic across repeat runs."}}
+{"seq":77,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.411Z","phase":"GATE","data":{"id":"G4","name":"Repo test regression","status":"PASS","message":"Tests: 70 passed → 143 passed, 0 new failures, 73 test(s) added."}}
+{"seq":78,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.412Z","phase":"GATE","data":{"id":"G5","name":"Diff whitelist","status":"PASS","message":"Only whitelisted changes: 8 file(s) changed; existing tests untouched."}}
+{"seq":79,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.413Z","phase":"GATE","data":{"id":"G6","name":"Typecheck & build","status":"PASS","message":"typecheck passed"}}
+{"seq":80,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.414Z","phase":"GATE","data":{"id":"G7","name":"Verifier calibration","status":"PASS","message":"Mutation score 0.97 ≥ 0.80 (39/40 mutants killed over 422 cases)."}}
+{"seq":81,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.414Z","phase":"GATE","data":{"id":"G8","name":"Clean-room similarity","status":"PASS","message":"Clean-room similarity 0.159 < threshold 0.20."}}
+{"seq":82,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.415Z","phase":"GATE","data":{"id":"G9","name":"Value & metrics","status":"PASS","message":"Removes 1 package(s), 0 transitive package(s), 0 install script(s); install bytes delta -6721."}}
+{"seq":83,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.416Z","phase":"GATE","data":{"id":"G10","name":"Evidence integrity","status":"PASS","message":"Evidence chain verified: 24 records, head sha256:2f2648da4c8084e7…"}}
+{"seq":84,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.check","timestamp":"2026-12-25T11:44:53.417Z","phase":"GATE","data":{"id":"G11","name":"Secret/leak scan","status":"PASS","message":"No credentials, canary values or secrets found in candidate or artifacts."}}
+{"seq":85,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"gate.completed","timestamp":"2026-12-25T11:44:53.418Z","phase":"GATE","data":{"verdict":"PASS","metrics":{"capturedCases":71,"breakerCases":76,"heldoutCases":392,"regressionCases":1,"deterministicCases":0,"differentialCases":540,"mismatches":0,"baselineTestsBefore":{"passed":70,"failed":0,"skipped":0},"baselineTestsAfter":{"passed":143,"failed":0,"skipped":0},"newTestsAdded":73,"mutationScore":0.975,"similarityScore":0.1593,"packagesRemoved":1,"transitiveRemoved":0,"installScriptsRemoved":0,"installBytesDelta":-6721,"candidateFiles":1,"candidateLoc":54}}}
+{"seq":86,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"log","timestamp":"2026-12-25T11:44:53.420Z","phase":"GATE","message":"Gate verdict: PASS — 12/12 checks passed."}
+{"seq":87,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.needs_approval","timestamp":"2026-12-25T11:44:53.542Z","phase":"AWAITING_APPROVAL","message":"Proof passed. Awaiting human approval before opening a PR.","data":{"branch":"cutloose/ms-6wdyrs","changedFiles":9,"testsAdded":73}}
+{"seq":88,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"phase.completed","timestamp":"2026-12-25T11:44:53.543Z","phase":"GATE"}
+{"seq":89,"trialId":"tr_01MAPG87WB8NSTTK6B9V6WDYRS","type":"trial.shipped","timestamp":"2026-12-25T11:44:59.136Z","phase":"SHIPPED","message":"Local patch prepared (GitHub not connected).","data":{"provider":"local","url":null,"branch":"cutloose/ms-6wdyrs"}}

@@ -1,0 +1,7243 @@
+{
+  "cases": [
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "gibberish"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3660000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "172800000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "45m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-5m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "172800000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3600000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "120000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2700000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500ms"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 week"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "60m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "10m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3300000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hour"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2700000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "3 Minutes"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "100"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3000000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "90s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "invalid"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "60000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1800000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2s"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "not-a-duration"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "7200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "nope"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 hours"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3540000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 day"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30 minutes"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "soon"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "300000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "2400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 days"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "4m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "２ days"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "30d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "5m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "25m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1800000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "250.5"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 month"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2d"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5h"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "15m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "3600000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "169200000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0m"
+        }
+      ]
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": true
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": true
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": true
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": true
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": true
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-0"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-0"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-0"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1.5"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1.5"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "NaN"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "NaN"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "NaN"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "NaN"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "NaN"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "Infinity"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "Infinity"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "Infinity"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "Infinity"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "Infinity"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-Infinity"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-Infinity"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-Infinity"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-Infinity"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-Infinity"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "9007199254740991"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "9007199254740991"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "9007199254740991"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "9007199254740991"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "9007199254740991"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1e21"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1e21"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1e21"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1e21"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1e21"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1e-7"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1e-7"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1e-7"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1e-7"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1e-7"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "100"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "100"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "100"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "100"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "100"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "365.25"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "365.25"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "365.25"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "365.25"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "365.25"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1500"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1500"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1500"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-1500"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "90000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-90000"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-90000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-90000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-90000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "-90000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "5400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "129600000"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "129600000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "129600000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "129600000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "129600000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "86400000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1001"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1001"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1001"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1001"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "1001"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "  "
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "  "
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "  "
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "  "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "  "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 msec"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 msecs"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 millisecond"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 milliseconds"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 ms"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500 msecs"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 sec"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 secs"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 second"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 seconds"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 s"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 min"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 mins"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 minute"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 m"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hr"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hrs"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hours"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 h"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 days"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 d"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 weeks"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 w"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 yr"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 yrs"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 year"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 years"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 y"
+        }
+      ],
+      "note": "unit alias coverage"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1                                                                                                  "
+        }
+      ],
+      "note": "99-char valid input"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1                                                                                                   "
+        }
+      ],
+      "note": "100-char valid input (length boundary)"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1                                                                                                    "
+        }
+      ],
+      "note": "101-char input (rejected)"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "note": "100-char numeric string"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "\"as"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "397month"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "s:cJJ",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "D&",
+              {
+                "k": "undefined"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-251"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500 milliseconds"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "Z-(",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 hour"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-495w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "oU~=j",
+              {
+                "k": "undefined"
+              }
+            ],
+            [
+              "0\",[:",
+              {
+                "k": "number",
+                "v": "-417941"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "338 days"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              ",",
+              {
+                "k": "string",
+                "v": "-422 minutes"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": ""
+              }
+            ],
+            [
+              "long",
+              {
+                "k": "string",
+                "v": "&indr"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "Mfl&}K "
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "76"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ":!"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "6x-/w",
+              {
+                "k": "number",
+                "v": "50412"
+              }
+            ],
+            [
+              "V&o:H{xz",
+              {
+                "k": "string",
+                "v": "^'}};K/}'"
+              }
+            ],
+            [
+              "\"C",
+              {
+                "k": "string",
+                "v": "&kySw!h\"I8"
+              }
+            ],
+            [
+              "-",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-5m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "34"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "0b"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "string",
+                "v": "|L4CG"
+              }
+            ],
+            [
+              "radix",
+              {
+                "k": "number",
+                "v": "5"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "34"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "15 m"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-495"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "bind",
+              {
+                "k": "number",
+                "v": "-6"
+              }
+            ],
+            [
+              "r\\R",
+              {
+                "k": "string",
+                "v": "134"
+              }
+            ],
+            [
+              "t",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "62@sZ"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "number",
+                "v": "32"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1v%t"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1v%t"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1000"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "string",
+                "v": "DCMBHV"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "4"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "U\"z"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "0 days"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "&us@>>4",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-375"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-375"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": []
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "hI$",
+              {
+                "k": "undefined"
+              }
+            ],
+            [
+              "%pOK( ",
+              {
+                "k": "number",
+                "v": "0"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "string",
+                "v": "}Yw zt"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "*WE"
+              }
+            ],
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": "_$u "
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": "2Q"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "string",
+                "v": ""
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "291d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "h2wS_8KZ",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "T",
+              {
+                "k": "string",
+                "v": "1of"
+              }
+            ],
+            [
+              "koEJ",
+              {
+                "k": "string",
+                "v": ";,CQO@O1`K"
+              }
+            ],
+            [
+              "&",
+              {
+                "k": "string",
+                "v": "-494 days"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "291d"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "342938"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "g-",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "-HG[,",
+              {
+                "k": "string",
+                "v": "Zi"
+              }
+            ],
+            [
+              "U",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "O;zyy-",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "|w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "8"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "Xm!\\>"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "P'SW8(J?",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ],
+            [
+              "PJ",
+              {
+                "k": "string",
+                "v": "15M"
+              }
+            ],
+            [
+              "+(>>",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "FN4}[XLc",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "P"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "P"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        },
+        {
+          "k": "null"
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "r6\"",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "B\\j",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "]w`B<o=",
+              {
+                "k": "string",
+                "v": "-479m"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-416d"
+        },
+        {
+          "k": "boolean",
+          "v": false
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-416d"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "q"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "string",
+                "v": "]#"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "|.Yl"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": ""
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-3h"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "number",
+                "v": "34"
+              }
+            ],
+            [
+              "long",
+              {
+                "k": "string",
+                "v": "{1J="
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "apply"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "-1"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "number",
+                "v": "-1"
+              }
+            ],
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": "M.*a"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "31"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "apply"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "-1"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "Hev!"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "^gR@Yj"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "B'eZ!",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "9$M\"A&9",
+              {
+                "k": "string",
+                "v": "261d"
+              }
+            ],
+            [
+              "5=$",
+              {
+                "k": "number",
+                "v": "-1.7771973616883924e-167"
+              }
+            ],
+            [
+              "Zxf67",
+              {
+                "k": "undefined"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ""
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "number",
+                "v": "21"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "2"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "s;,v"
+              }
+            ],
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": "u"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ".5"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ".5"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ".5"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ".5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": ".5"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "ms"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "ms"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "ms"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "ms"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "ms"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "s"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "h"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "h"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "h"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "h"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "h"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "y"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "y"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "y"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "y"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "y"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1s"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1h"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1w"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1w"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1w"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        },
+        {
+          "k": "undefined"
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1y"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "boolean",
+          "v": false
+        },
+        {
+          "k": "null"
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-4w"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-5m"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-94"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "f!F."
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " 15m"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 day"
+        }
+      ],
+      "note": "boundary:arg0"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "f!F."
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "null"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "3}",
+              {
+                "k": "string",
+                "v": "TE"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 days"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "number",
+          "v": "-391177"
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1 minute"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "N+a/#p-JF"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-288month"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "U"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 day"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "$",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "%eF",
+              {
+                "k": "string",
+                "v": "wV0"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-497 seconds"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "2 days"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "boundary:arg0+opt"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-363 minutes"
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "250 hours"
+        },
+        {
+          "k": "string",
+          "v": "-30h"
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "1.5 hours"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "D",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "_I",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500 msecs"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "string",
+                "v": "#zY)"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "=l"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "7N?:YT",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "hy\"TY*",
+              {
+                "k": "undefined"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-4w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "x4,L%Cs",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "z",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "MO^",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "w"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "number",
+                "v": "9"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "6"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " 15m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "string",
+                "v": "9U"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "number",
+                "v": "13"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "m<k"
+              }
+            ]
+          ]
+        },
+        {
+          "k": "object",
+          "entries": []
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "e=,$."
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "$"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "8.151683103819253e-249"
+        }
+      ],
+      "note": "fuzz:arity-"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-430 minutes"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "`=!M`x`"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "x",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "-y\"!,Rr",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ],
+            [
+              "Oh-z&a",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "419178"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "1"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "999"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "compact",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "string",
+                "v": "y}!|eH"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "object",
+          "entries": []
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "string",
+                "v": "U\"h1"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": " 15m"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "strict",
+              {
+                "k": "string",
+                "v": "OO>"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "bKCe("
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "d"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "vsP"
+              }
+            ],
+            [
+              "long",
+              {
+                "k": "string",
+                "v": "N"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "33"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "500 msecs"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "encoding",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "number",
+                "v": "36"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "%z"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "radix",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ],
+            [
+              "compact",
+              {
+                "k": "string",
+                "v": "Ni%S\"J"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-1 day"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "\\",
+              {
+                "k": "undefined"
+              }
+            ],
+            [
+              "n9kEEP",
+              {
+                "k": "string",
+                "v": "277 hours"
+              }
+            ],
+            [
+              " 22",
+              {
+                "k": "number",
+                "v": "150777"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "-404s"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "separator",
+              {
+                "k": "string",
+                "v": "QI{ya"
+              }
+            ],
+            [
+              "encoding",
+              {
+                "k": "string",
+                "v": "T2y6l?"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "string",
+          "v": "r#j$"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "u8",
+              {
+                "k": "number",
+                "v": "Infinity"
+              }
+            ],
+            [
+              ",#<)?Y",
+              {
+                "k": "boolean",
+                "v": true
+              }
+            ],
+            [
+              "d4tmG",
+              {
+                "k": "string",
+                "v": "500ms"
+              }
+            ],
+            [
+              "bk\\",
+              {
+                "k": "boolean",
+                "v": false
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "undefined"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "\\",
+              {
+                "k": "number",
+                "v": "-8.792786101106484e-75"
+              }
+            ],
+            [
+              "b}}`D|",
+              {
+                "k": "null"
+              }
+            ],
+            [
+              "Nx8~t",
+              {
+                "k": "number",
+                "v": "80822"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    },
+    {
+      "symbol": "default",
+      "args": [
+        {
+          "k": "number",
+          "v": "8.151683103819253e-249"
+        },
+        {
+          "k": "object",
+          "entries": [
+            [
+              "long",
+              {
+                "k": "number",
+                "v": "16"
+              }
+            ],
+            [
+              "strict",
+              {
+                "k": "number",
+                "v": "12"
+              }
+            ],
+            [
+              "separator",
+              {
+                "k": "null"
+              }
+            ]
+          ]
+        }
+      ],
+      "note": "fuzz"
+    }
+  ]
+}

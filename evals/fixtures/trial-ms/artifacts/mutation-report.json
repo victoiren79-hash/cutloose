@@ -1,0 +1,19 @@
+{
+  "totalMutants": 40,
+  "killed": 39,
+  "survived": 1,
+  "score": 0.975,
+  "threshold": 0.8,
+  "survivors": [
+    {
+      "id": "M-38",
+      "file": "src/lib/replacements/ms.ts",
+      "line": 24,
+      "operator": "number-literal",
+      "description": "number literal 1 -> 0",
+      "before": "1",
+      "after": "0"
+    }
+  ],
+  "casesUsed": 422
+}

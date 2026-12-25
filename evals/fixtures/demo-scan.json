@@ -1,0 +1,671 @@
+{
+  "repo": {
+    "path": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo",
+    "fullName": "pulse-deploy",
+    "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0",
+    "packageManager": "npm",
+    "defaultBranch": "main"
+  },
+  "scannedAt": "2026-12-25T11:52:06.649Z",
+  "directPackages": 6,
+  "totalPackages": 77,
+  "eligible": 2,
+  "refused": 4,
+  "installScriptPackages": [
+    "fsevents"
+  ],
+  "candidates": [
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "dependencyType": "dependencies",
+      "eligibility": "ELIGIBLE",
+      "reasons": [
+        {
+          "code": "OK_ECOSYSTEM",
+          "message": "npm package in a JavaScript/TypeScript repository."
+        },
+        {
+          "code": "OK_SURFACE",
+          "message": "1 used export (≤ 5) across 20 call sites."
+        },
+        {
+          "code": "OK_STATIC_ACCESS",
+          "message": "All usages are static, analyzable imports."
+        },
+        {
+          "code": "OK_PURITY",
+          "message": "No network, filesystem, environment or timer usage found in package source."
+        },
+        {
+          "code": "OK_TESTS",
+          "message": "Usage is witnessed by 70 baseline tests."
+        },
+        {
+          "code": "OK_VALUE",
+          "message": "Removal deletes at least one direct third-party package."
+        }
+      ],
+      "usedExports": [
+        {
+          "name": "default",
+          "kind": "function",
+          "importStyles": [
+            "default"
+          ],
+          "callsites": 20
+        }
+      ],
+      "callsites": 20,
+      "usageSites": [
+        {
+          "file": "src/durations.ts",
+          "line": 1,
+          "column": 8,
+          "importStyle": "default",
+          "importedSymbols": [
+            "default"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "src/timeline.ts",
+          "line": 1,
+          "column": 8,
+          "importStyle": "default",
+          "importedSymbols": [
+            "default"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "src/windows.ts",
+          "line": 1,
+          "column": 8,
+          "importStyle": "default",
+          "importedSymbols": [
+            "default"
+          ],
+          "dynamic": false
+        }
+      ],
+      "dynamicAccess": [],
+      "sideEffectSignals": [],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 0,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -6721,
+        "packageTreeBytes": 6721
+      },
+      "riskSignals": [],
+      "confidence": "high",
+      "score": 5.95,
+      "rankingReasons": [
+        "7 kB removed",
+        "1 used export · 20 call sites",
+        "~111 LOC to replace"
+      ],
+      "estimatedSurface": "1 export · ~111 LOC in package · entry index.js",
+      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\ms/index.js",
+      "sourceFiles": [
+        "index.js"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "classnames",
+      "version": "2.5.1",
+      "dependencyType": "dependencies",
+      "eligibility": "ELIGIBLE",
+      "reasons": [
+        {
+          "code": "OK_ECOSYSTEM",
+          "message": "npm package in a JavaScript/TypeScript repository."
+        },
+        {
+          "code": "OK_SURFACE",
+          "message": "1 used export (≤ 5) across 7 call sites."
+        },
+        {
+          "code": "OK_STATIC_ACCESS",
+          "message": "All usages are static, analyzable imports."
+        },
+        {
+          "code": "OK_PURITY",
+          "message": "No network, filesystem, environment or timer usage found in package source."
+        },
+        {
+          "code": "OK_TESTS",
+          "message": "Usage is witnessed by 70 baseline tests."
+        },
+        {
+          "code": "OK_VALUE",
+          "message": "Removal deletes at least one direct third-party package."
+        }
+      ],
+      "usedExports": [
+        {
+          "name": "default",
+          "kind": "function",
+          "importStyles": [
+            "default"
+          ],
+          "callsites": 7
+        }
+      ],
+      "callsites": 7,
+      "usageSites": [
+        {
+          "file": "src/labels.ts",
+          "line": 1,
+          "column": 8,
+          "importStyle": "default",
+          "importedSymbols": [
+            "default"
+          ],
+          "dynamic": false
+        }
+      ],
+      "dynamicAccess": [],
+      "sideEffectSignals": [],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 0,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -23581,
+        "packageTreeBytes": 23581
+      },
+      "riskSignals": [],
+      "confidence": "high",
+      "score": 5.27,
+      "rankingReasons": [
+        "23 kB removed",
+        "1 used export · 7 call sites",
+        "~193 LOC to replace"
+      ],
+      "estimatedSurface": "1 export · ~193 LOC in package · entry index.js",
+      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\classnames/index.js",
+      "sourceFiles": [
+        "bind.js",
+        "dedupe.js",
+        "index.js"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "vitest",
+      "version": "4.1.12",
+      "dependencyType": "devDependencies",
+      "eligibility": "REFUSED",
+      "reasons": [
+        {
+          "code": "R_SIDE_EFFECT",
+          "message": "Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval."
+        },
+        {
+          "code": "R_NONDETERMINISTIC",
+          "message": "Package depends on ambient time/randomness/locale: Date.now, Math.random, imports crypto, imports util."
+        },
+        {
+          "code": "R_LIKELY_TOO_LARGE",
+          "message": "Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap."
+        }
+      ],
+      "usedExports": [
+        {
+          "name": "describe",
+          "kind": "function",
+          "importStyles": [
+            "named"
+          ],
+          "callsites": 26
+        },
+        {
+          "name": "expect",
+          "kind": "function",
+          "importStyles": [
+            "named"
+          ],
+          "callsites": 242
+        },
+        {
+          "name": "it",
+          "kind": "function",
+          "importStyles": [
+            "named"
+          ],
+          "callsites": 70
+        }
+      ],
+      "callsites": 338,
+      "usageSites": [
+        {
+          "file": "tests/durations.test.ts",
+          "line": 1,
+          "column": 10,
+          "importStyle": "named",
+          "importedSymbols": [
+            "describe"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/durations.test.ts",
+          "line": 1,
+          "column": 20,
+          "importStyle": "named",
+          "importedSymbols": [
+            "expect"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/durations.test.ts",
+          "line": 1,
+          "column": 28,
+          "importStyle": "named",
+          "importedSymbols": [
+            "it"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/labels.test.ts",
+          "line": 1,
+          "column": 10,
+          "importStyle": "named",
+          "importedSymbols": [
+            "describe"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/labels.test.ts",
+          "line": 1,
+          "column": 20,
+          "importStyle": "named",
+          "importedSymbols": [
+            "expect"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/labels.test.ts",
+          "line": 1,
+          "column": 28,
+          "importStyle": "named",
+          "importedSymbols": [
+            "it"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/plan.test.ts",
+          "line": 1,
+          "column": 10,
+          "importStyle": "named",
+          "importedSymbols": [
+            "describe"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/plan.test.ts",
+          "line": 1,
+          "column": 20,
+          "importStyle": "named",
+          "importedSymbols": [
+            "expect"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/plan.test.ts",
+          "line": 1,
+          "column": 28,
+          "importStyle": "named",
+          "importedSymbols": [
+            "it"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/timeline.test.ts",
+          "line": 1,
+          "column": 10,
+          "importStyle": "named",
+          "importedSymbols": [
+            "describe"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/timeline.test.ts",
+          "line": 1,
+          "column": 20,
+          "importStyle": "named",
+          "importedSymbols": [
+            "expect"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/timeline.test.ts",
+          "line": 1,
+          "column": 28,
+          "importStyle": "named",
+          "importedSymbols": [
+            "it"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/windows.test.ts",
+          "line": 1,
+          "column": 10,
+          "importStyle": "named",
+          "importedSymbols": [
+            "describe"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/windows.test.ts",
+          "line": 1,
+          "column": 20,
+          "importStyle": "named",
+          "importedSymbols": [
+            "expect"
+          ],
+          "dynamic": false
+        },
+        {
+          "file": "tests/windows.test.ts",
+          "line": 1,
+          "column": 28,
+          "importStyle": "named",
+          "importedSymbols": [
+            "it"
+          ],
+          "dynamic": false
+        }
+      ],
+      "dynamicAccess": [],
+      "sideEffectSignals": [
+        "calls fetch",
+        "calls process.cwd",
+        "calls process.exit",
+        "calls setInterval",
+        "calls setTimeout",
+        "global mutation",
+        "imports async_hooks",
+        "imports child_process",
+        "imports fs",
+        "imports fs/promises",
+        "imports http",
+        "imports https",
+        "imports module",
+        "imports net",
+        "imports os",
+        "imports perf_hooks",
+        "imports process",
+        "imports readline",
+        "imports timers",
+        "imports tls",
+        "imports vm",
+        "imports worker_threads",
+        "reads process.argv",
+        "reads process.cwd",
+        "reads process.env",
+        "reads process.platform",
+        "uses __dirname/__filename"
+      ],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 70,
+        "installScriptsRemoved": 1,
+        "installBytesDelta": -47658530,
+        "packageTreeBytes": 47658530
+      },
+      "riskSignals": [
+        "transitive-deps:70",
+        "dev-dependency"
+      ],
+      "confidence": "low",
+      "score": 239.5,
+      "rankingReasons": [
+        "install scripts: 1",
+        "transitive deps: 70",
+        "−70 transitive packages",
+        "−1 install script",
+        "46542 kB removed",
+        "3 used exports · 338 call sites",
+        "~27586 LOC to replace"
+      ],
+      "estimatedSurface": "3 exports · ~27586 LOC in package · entry dist/index.js",
+      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\vitest/dist/index.js",
+      "sourceFiles": [
+        "browser/context.js",
+        "dist/browser.js",
+        "dist/chunks/_commonjsHelpers.D26ty3Ew.js",
+        "dist/chunks/acorn.B2iPLyUM.js",
+        "dist/chunks/base.B6Opl8PE.js",
+        "dist/chunks/benchmark.CX_oY03V.js",
+        "dist/chunks/cac.DzDtg8hz.js",
+        "dist/chunks/console.3WNpx0tS.js",
+        "dist/chunks/constants.CPYnjOGj.js",
+        "dist/chunks/coverage.CTzCuANN.js",
+        "dist/chunks/coverage.DM_a_rWm.js",
+        "dist/chunks/creator.DgVhQm5q.js",
+        "dist/chunks/defaults.9aQKnqFk.js",
+        "dist/chunks/env.D4Lgay0q.js",
+        "dist/chunks/evaluatedModules.Dg1zASAC.js",
+        "dist/chunks/globals.Dj1TGiMC.js",
+        "dist/chunks/index.BCY_7LL2.js",
+        "dist/chunks/index.CMESou6r.js",
+        "dist/chunks/index.Chj8NDwU.js",
+        "dist/chunks/index.DC7d2Pf8.js",
+        "dist/chunks/index.DXx9Dtk7.js",
+        "dist/chunks/index.DdgEv5B1.js",
+        "dist/chunks/index.UpGiHP7g.js",
+        "dist/chunks/index.og1WyBLx.js",
+        "dist/chunks/init-forks.H5ZuobOQ.js",
+        "dist/chunks/init-threads.6kl1khcL.js",
+        "dist/chunks/init.k9zZ9sLh.js",
+        "dist/chunks/inspector.CvyFGlXm.js",
+        "dist/chunks/modules.BJuCwlRJ.js",
+        "dist/chunks/native.DPzPHdi5.js",
+        "dist/chunks/nativeModuleMocker.BkNfQMkH.js",
+        "dist/chunks/nativeModuleRunner.BIakptoF.js",
+        "dist/chunks/node.COQbm6gK.js",
+        "dist/chunks/rpc.MzXet3jl.js",
+        "dist/chunks/setup-common.DYx3LtFI.js",
+        "dist/chunks/startVitestModuleRunner.DB-7oCpn.js",
+        "dist/chunks/test.DNmyFkvJ.js",
+        "dist/chunks/traces.DT5aQ62U.js",
+        "dist/chunks/utils.BS4fH3nR.js",
+        "dist/chunks/utils.BX5Fg8C4.js",
+        "dist/chunks/vm.CXMd5FHa.js",
+        "dist/cli.js",
+        "dist/config.cjs",
+        "dist/config.js",
+        "dist/coverage.js",
+        "dist/environments.js",
+        "dist/index.js",
+        "dist/module-evaluator.js",
+        "dist/node.js",
+        "dist/nodejs-worker-loader.js",
+        "dist/path.js",
+        "dist/reporters.js",
+        "dist/runners.js",
+        "dist/runtime.js",
+        "dist/snapshot.js",
+        "dist/spy.js",
+        "dist/suite.js",
+        "dist/worker.js",
+        "dist/workers/forks.js",
+        "dist/workers/runVmTests.js",
+        "dist/workers/threads.js",
+        "dist/workers/vmForks.js",
+        "dist/workers/vmThreads.js",
+        "index.cjs",
+        "suppress-warnings.cjs",
+        "vitest.mjs"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "@types/node",
+      "version": "22.20.8",
+      "dependencyType": "devDependencies",
+      "eligibility": "REFUSED",
+      "reasons": [
+        {
+          "code": "R_NOT_USED",
+          "message": "No static import or usage of this package was found in repository sources."
+        },
+        {
+          "code": "R_NO_BASELINE_TESTS",
+          "message": "Baseline tests exist but the usage recorder did not observe any call to this package."
+        }
+      ],
+      "usedExports": [],
+      "callsites": 0,
+      "usageSites": [],
+      "dynamicAccess": [],
+      "sideEffectSignals": [],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 1,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -2523516,
+        "packageTreeBytes": 2523516
+      },
+      "riskSignals": [
+        "transitive-deps:1",
+        "dev-dependency"
+      ],
+      "confidence": "low",
+      "score": 15.11,
+      "rankingReasons": [
+        "transitive deps: 1",
+        "−1 transitive packages",
+        "2464 kB removed",
+        "0 used exports · 0 call sites"
+      ],
+      "estimatedSurface": "no static source",
+      "sourceFiles": [],
+      "license": "MIT"
+    },
+    {
+      "name": "typescript",
+      "version": "5.9.3",
+      "dependencyType": "devDependencies",
+      "eligibility": "REFUSED",
+      "reasons": [
+        {
+          "code": "R_NOT_USED",
+          "message": "No static import or usage of this package was found in repository sources."
+        },
+        {
+          "code": "R_SIDE_EFFECT",
+          "message": "Package shows side-effect signals: calls process.exit, imports child_process, imports fs, imports module."
+        },
+        {
+          "code": "R_NONDETERMINISTIC",
+          "message": "Package depends on ambient time/randomness/locale: Date.now."
+        },
+        {
+          "code": "R_NO_BASELINE_TESTS",
+          "message": "Baseline tests exist but the usage recorder did not observe any call to this package."
+        }
+      ],
+      "usedExports": [],
+      "callsites": 0,
+      "usageSites": [],
+      "dynamicAccess": [],
+      "sideEffectSignals": [
+        "calls process.exit",
+        "imports child_process",
+        "imports fs",
+        "imports module",
+        "imports net",
+        "imports os",
+        "imports readline",
+        "reads process.argv",
+        "reads process.env",
+        "reads process.platform"
+      ],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 0,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -23625066,
+        "packageTreeBytes": 23625066
+      },
+      "riskSignals": [
+        "dev-dependency"
+      ],
+      "confidence": "low",
+      "score": 9.46,
+      "rankingReasons": [
+        "23071 kB removed",
+        "0 used exports · 0 call sites",
+        "~909 LOC to replace"
+      ],
+      "estimatedSurface": "~909 LOC in package · entry lib/typescript.js",
+      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\typescript/lib/typescript.js",
+      "sourceFiles": [
+        "lib/_tsserver.js",
+        "lib/_typingsInstaller.js",
+        "lib/tsc.js",
+        "lib/tsserver.js",
+        "lib/tsserverlibrary.js",
+        "lib/typingsInstaller.js",
+        "lib/watchGuard.js"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "@types/ms",
+      "version": "2.1.0",
+      "dependencyType": "devDependencies",
+      "eligibility": "REFUSED",
+      "reasons": [
+        {
+          "code": "R_NOT_USED",
+          "message": "No static import or usage of this package was found in repository sources."
+        },
+        {
+          "code": "R_NO_BASELINE_TESTS",
+          "message": "Baseline tests exist but the usage recorder did not observe any call to this package."
+        }
+      ],
+      "usedExports": [],
+      "callsites": 0,
+      "usageSites": [],
+      "dynamicAccess": [],
+      "sideEffectSignals": [],
+      "value": {
+        "packagesRemoved": 1,
+        "transitiveRemoved": 0,
+        "installScriptsRemoved": 0,
+        "installBytesDelta": -5101,
+        "packageTreeBytes": 5101
+      },
+      "riskSignals": [
+        "dev-dependency"
+      ],
+      "confidence": "low",
+      "score": 6.51,
+      "rankingReasons": [
+        "5 kB removed",
+        "0 used exports · 0 call sites"
+      ],
+      "estimatedSurface": "no static source",
+      "sourceFiles": [],
+      "license": "MIT"
+    }
+  ]
+}

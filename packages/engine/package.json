@@ -1,0 +1,24 @@
+{
+  "name": "@cutloose/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@cutloose/core": "0.1.0",
+    "@cutloose/policy": "0.1.0",
+    "@cutloose/analyzer": "0.1.0",
+    "@cutloose/recorder": "0.1.0",
+    "@cutloose/oracle": "0.1.0",
+    "@cutloose/agents": "0.1.0",
+    "@cutloose/gate": "0.1.0",
+    "@cutloose/sandbox": "0.1.0"
+  }
+}

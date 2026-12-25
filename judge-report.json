@@ -1,0 +1,545 @@
+{
+  "schemaVersion": "1.0",
+  "startedAt": "2026-12-25T21:07:17.694Z",
+  "finishedAt": "2026-12-25T21:08:12.337Z",
+  "durationMs": 54643,
+  "node": "v25.7.0",
+  "platform": "win32",
+  "checks": [
+    {
+      "id": "1",
+      "name": "Unit tests (vitest)",
+      "status": "PASS",
+      "message": "all unit tests passed (Test Files  7 passed (7) ·       Tests  85 passed (85))",
+      "durationMs": 7925
+    },
+    {
+      "id": "2",
+      "name": "Proof bundle verification (fixtures)",
+      "status": "PASS",
+      "message": "2/2 fixtures verified: signatures, ledger chains, artifact/contract/corpus/candidate hashes, gate binding",
+      "durationMs": 56,
+      "details": [
+        {
+          "fixture": "refusal-vitest",
+          "ok": true,
+          "checks": 16,
+          "failed": [],
+          "proofId": "pf_01MAPG9RNQJSMYXH547EEHZ6TV",
+          "outcome": "REFUSED",
+          "contentHash": "sha256:0cc2f3301a89429e3f74c68a2b8b1f89d435aa4f3782a3c500768904f15ba50d"
+        },
+        {
+          "fixture": "trial-ms",
+          "ok": true,
+          "checks": 16,
+          "failed": [],
+          "proofId": "pf_01MAPG9A5YYBZ1483JMSJFN0P7",
+          "outcome": "SHIPPED",
+          "contentHash": "sha256:3912b31ebea842fc118818b6cb781b53cca546c519523739f49dd1a4b4462be0"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Offline replay (differential + mutation + repo tests + gate recompute)",
+      "status": "PASS",
+      "message": "full replay passed in 44.1s: 540 differential cases re-executed (0 mismatches), mutation 39/40 (recomputed), tests 70→143, gate PASS reproduced",
+      "durationMs": 44175,
+      "details": {
+        "refusal": {
+          "ok": true,
+          "mode": "hashes-only",
+          "checks": 12,
+          "outcome": "REFUSED",
+          "message": "trial ended REFUSED (R_SIDE_EFFECT) before a candidate existed — no behavioral corpus to replay; bundle integrity verified (R_SIDE_EFFECT: Package shows side-effect signals: calls fetch, calls process.cwd, calls process.exit, calls setInterval. | R_LIKELY_TOO_LARGE: Package source is 27586 LOC; replacement likely exceeds the 400 LOC cap.)"
+        },
+        "replay": {
+          "ok": true,
+          "mode": "full-replay",
+          "durationMs": 44148,
+          "checks": [
+            {
+              "id": "P1",
+              "ok": true,
+              "skipped": false,
+              "message": "proof pf_01MAPG9A5YYBZ1483JMSJFN0P7 · schema 1.0 · trial tr_01MAPG87WB8NSTTK6B9V6WDYRS"
+            },
+            {
+              "id": "P2",
+              "ok": true,
+              "skipped": false,
+              "message": "valid signature over canonical proof content (ed25519)"
+            },
+            {
+              "id": "P3",
+              "ok": true,
+              "skipped": false,
+              "message": "39 records chained; head sha256:0dae3a1c523f8f373…"
+            },
+            {
+              "id": "P4",
+              "ok": true,
+              "skipped": false,
+              "message": "proof anchors chain at record 37/39 (sha256:d324978405fb1…); 2 later record(s) extend the same chain"
+            },
+            {
+              "id": "P5",
+              "ok": true,
+              "skipped": false,
+              "message": "28 artifacts match their recorded sha256"
+            },
+            {
+              "id": "P6",
+              "ok": true,
+              "skipped": false,
+              "message": "contract hash, public corpus hash and held-out corpus hash all recompute and bind to the proof"
+            },
+            {
+              "id": "P7",
+              "ok": true,
+              "skipped": false,
+              "message": "1 candidate file(s) match proof hashes"
+            },
+            {
+              "id": "P8",
+              "ok": true,
+              "skipped": false,
+              "message": "gate PASS, 12 checks identical to proof.gate"
+            },
+            {
+              "id": "P9",
+              "ok": true,
+              "skipped": false,
+              "message": "1 counterexample(s), all resolved"
+            },
+            {
+              "id": "P10",
+              "ok": true,
+              "skipped": false,
+              "message": "outcome SHIPPED consistent with trial state SHIPPED; target ms@2.1.3"
+            },
+            {
+              "id": "P11",
+              "ok": true,
+              "skipped": false,
+              "message": "19 artifacts present"
+            },
+            {
+              "id": "R1",
+              "ok": true,
+              "skipped": false,
+              "message": "2 recorded file(s) restored; main index.js (cjs)"
+            },
+            {
+              "id": "R2",
+              "ok": true,
+              "skipped": false,
+              "message": "1 file(s) compiled to an isolated oracle module"
+            },
+            {
+              "id": "R3",
+              "ok": true,
+              "skipped": false,
+              "message": "540 cases re-executed: 540 matched, 0 mismatch(es), 0 unverifiable, 0 expected-outcome drift(s); recorded: 540 cases / 0 mismatch(es)"
+            },
+            {
+              "id": "R4",
+              "ok": true,
+              "skipped": false,
+              "message": "original unstable 0/60; candidate unstable 0/60"
+            },
+            {
+              "id": "R5",
+              "ok": true,
+              "skipped": false,
+              "message": "score 0.1593 (recorded 0.1593); threshold 0.2; 98/615 candidate 5-grams shared with original"
+            },
+            {
+              "id": "R6",
+              "ok": true,
+              "skipped": false,
+              "message": "recomputed 39/40 killed → score 0.975 over 422 cases; recorded 39/40 → 0.975; threshold 0.8"
+            },
+            {
+              "id": "R7",
+              "ok": true,
+              "skipped": false,
+              "message": "checkout copied; 2 recorded original package file(s) restored into node_modules/ms"
+            },
+            {
+              "id": "R8",
+              "ok": true,
+              "skipped": false,
+              "message": "recomputed 70/70 passed, 0 failed, 0 skipped; recorded 70/70 passed, 0 failed, 0 skipped"
+            },
+            {
+              "id": "R9",
+              "ok": true,
+              "skipped": false,
+              "message": "9 change(s) applied to the checkout"
+            },
+            {
+              "id": "R10",
+              "ok": true,
+              "skipped": false,
+              "message": "70/70 → 143/143 passed; 0 failed; 0 new failure(s), 0 missing, 73 new test(s); recorded after: 143/143"
+            },
+            {
+              "id": "R11",
+              "ok": true,
+              "skipped": false,
+              "message": "typecheck passed; build not configured"
+            },
+            {
+              "id": "R12",
+              "ok": true,
+              "skipped": false,
+              "message": "only whitelisted changes: 8 changed file(s); target removed from manifest; 0 target import(s) remaining"
+            },
+            {
+              "id": "R13",
+              "ok": true,
+              "skipped": false,
+              "message": "verdict PASS; 12/12 checks and all recorded gate metrics reproduce"
+            }
+          ],
+          "recomputed": {
+            "totalCases": 540,
+            "matched": 540,
+            "mismatches": 0,
+            "invalid": 0,
+            "expectedDrift": 0,
+            "similarityScore": 0.1593,
+            "mutationRecomputed": true,
+            "mutationScore": 0.975,
+            "mutationKilled": 39,
+            "mutationTotal": 40,
+            "baselineTests": {
+              "passed": 70,
+              "failed": 0,
+              "skipped": 0,
+              "total": 70
+            },
+            "afterTests": {
+              "passed": 143,
+              "failed": 0,
+              "skipped": 0,
+              "total": 143
+            },
+            "newTests": 73,
+            "typecheckOk": true,
+            "gateVerdict": "PASS",
+            "gateChecks": [
+              {
+                "id": "G0",
+                "status": "PASS"
+              },
+              {
+                "id": "G1",
+                "status": "PASS"
+              },
+              {
+                "id": "G2",
+                "status": "PASS"
+              },
+              {
+                "id": "G3",
+                "status": "PASS"
+              },
+              {
+                "id": "G4",
+                "status": "PASS"
+              },
+              {
+                "id": "G5",
+                "status": "PASS"
+              },
+              {
+                "id": "G6",
+                "status": "PASS"
+              },
+              {
+                "id": "G7",
+                "status": "PASS"
+              },
+              {
+                "id": "G8",
+                "status": "PASS"
+              },
+              {
+                "id": "G9",
+                "status": "PASS"
+              },
+              {
+                "id": "G10",
+                "status": "PASS"
+              },
+              {
+                "id": "G11",
+                "status": "PASS"
+              }
+            ],
+            "gateMetricDrift": []
+          }
+        }
+      }
+    },
+    {
+      "id": "4",
+      "name": "Planted-bug calibration (mutate candidate → detect → shrink)",
+      "status": "PASS",
+      "message": "Planted mutant M-01 (binary operator * -> /, line 2) caught by 232/540 corpus cases.",
+      "durationMs": 2214,
+      "details": {
+        "mutant": {
+          "id": "M-01",
+          "file": "src/lib/replacements/ms.ts",
+          "line": 2,
+          "operator": "arithmetic",
+          "description": "binary operator * -> /",
+          "before": "*",
+          "after": "/"
+        },
+        "attempted": 1,
+        "mismatches": 232,
+        "matched": 308,
+        "firstCounterexample": {
+          "input": "target(\"1y\")",
+          "expected": "returns 31557600000",
+          "actual": "returns 31557.6",
+          "summary": "original returns 31557600000 but candidate returns 31557.6"
+        },
+        "shrunk": null
+      }
+    },
+    {
+      "id": "5",
+      "name": "Tamper suite & refusal fixture (expected outcomes)",
+      "status": "PASS",
+      "message": "9/9 tamper & refusal scenarios behaved as expected (every tamper attempt rejected; refusal cannot ship)",
+      "durationMs": 229,
+      "details": [
+        {
+          "id": "T1",
+          "description": "edit proof metric (mutationScore)",
+          "ok": true,
+          "expected": "rejected: P2 signature + P5 artifact hash + P8 gate binding",
+          "observed": "P2,P5,P8"
+        },
+        {
+          "id": "T2",
+          "description": "edit gate-report.json artifact",
+          "ok": true,
+          "expected": "rejected: P5 artifact hash + P8 gate binding",
+          "observed": "P5,P8"
+        },
+        {
+          "id": "T3",
+          "description": "rewrite a ledger record payload",
+          "ok": true,
+          "expected": "rejected: P3 hash chain + P4 ledger binding",
+          "observed": "P3,P4"
+        },
+        {
+          "id": "T4",
+          "description": "delete a ledger record",
+          "ok": true,
+          "expected": "rejected: P3 hash chain",
+          "observed": "P3,P4"
+        },
+        {
+          "id": "T5",
+          "description": "edit candidate source in artifact",
+          "ok": true,
+          "expected": "rejected: P5 artifact hash + P7 candidate hash",
+          "observed": "P5,P7"
+        },
+        {
+          "id": "T6",
+          "description": "edit contract.json",
+          "ok": true,
+          "expected": "rejected: P6 contract hash lock",
+          "observed": "P5,P6"
+        },
+        {
+          "id": "T7",
+          "description": "delete mutation-report.json artifact",
+          "ok": true,
+          "expected": "rejected: P5 missing artifact",
+          "observed": "P5,P11"
+        },
+        {
+          "id": "T8",
+          "description": "refusal fixture (vitest)",
+          "ok": true,
+          "expected": "REFUSED with R_SIDE_EFFECT, no candidate/PR artifacts, integrity OK, hashes-only replay",
+          "observed": "state=REFUSED code=R_SIDE_EFFECT proof=REFUSED/R_SIDE_EFFECT candidateArtifact=false replay=hashes-only/true"
+        },
+        {
+          "id": "T9",
+          "description": "refusal fixture cannot ship (no PR/changes artifacts)",
+          "ok": true,
+          "expected": "no pr.json / changes.json in refusal bundle",
+          "observed": "absent"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Claims check (README/Devpost numbers vs committed artifacts)",
+      "status": "PASS",
+      "message": "21/21 claims verified against artifacts and shipped docs (10 doc file(s))",
+      "durationMs": 42,
+      "details": {
+        "docFilesRead": [
+          "README.md",
+          "SUBMISSION.md",
+          "docs/architecture.md",
+          "docs/demo-script.md",
+          "docs/glossary.md",
+          "docs/judge-qa.md",
+          "docs/limits.md",
+          "docs/replay.md",
+          "docs/security.md",
+          "evals/README.md"
+        ],
+        "results": [
+          {
+            "id": "fixture-differential-cases",
+            "ok": true,
+            "actual": 540,
+            "message": "artifact value 540 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-differential-mismatches",
+            "ok": true,
+            "actual": 0,
+            "message": "artifact value 0 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-tests-before",
+            "ok": true,
+            "actual": 70,
+            "message": "artifact value 70 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-tests-after",
+            "ok": true,
+            "actual": 143,
+            "message": "artifact value 143 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-new-tests",
+            "ok": true,
+            "actual": 73,
+            "message": "artifact value 73 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-mutation-score",
+            "ok": true,
+            "actual": 0.975,
+            "message": "artifact value 0.975 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-mutation-killed",
+            "ok": true,
+            "actual": 39,
+            "message": "artifact value 39 matches claim"
+          },
+          {
+            "id": "fixture-mutation-total",
+            "ok": true,
+            "actual": 40,
+            "message": "artifact value 40 matches claim"
+          },
+          {
+            "id": "fixture-mutation-cases",
+            "ok": true,
+            "actual": 422,
+            "message": "artifact value 422 matches claim"
+          },
+          {
+            "id": "fixture-similarity",
+            "ok": true,
+            "actual": 0.1593,
+            "message": "artifact value 0.1593 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-gate-checks",
+            "ok": true,
+            "actual": 12,
+            "message": "artifact value 12 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-gate-verdict",
+            "ok": true,
+            "actual": "PASS",
+            "message": "artifact value \"PASS\" matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-counterexample-input",
+            "ok": true,
+            "actual": "target(\"1y\")",
+            "message": "artifact value \"target(\\\"1y\\\")\" matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-counterexample-status",
+            "ok": true,
+            "actual": "FIXED",
+            "message": "artifact value \"FIXED\" matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-loop-repair-rounds",
+            "ok": true,
+            "actual": 1,
+            "message": "artifact value 1 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-loop-breaker-rounds",
+            "ok": true,
+            "actual": 2,
+            "message": "artifact value 2 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-breaker-inputs",
+            "ok": true,
+            "actual": 303,
+            "message": "artifact value 303 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-evidence-records",
+            "ok": true,
+            "actual": 37,
+            "message": "artifact value 37 matches claim; doc patterns present"
+          },
+          {
+            "id": "fixture-install-bytes",
+            "ok": true,
+            "actual": -6721,
+            "message": "artifact value -6721 matches claim; doc patterns present"
+          },
+          {
+            "id": "refusal-outcome",
+            "ok": true,
+            "actual": "REFUSED",
+            "message": "artifact value \"REFUSED\" matches claim; doc patterns present"
+          },
+          {
+            "id": "refusal-code",
+            "ok": true,
+            "actual": "R_SIDE_EFFECT",
+            "message": "artifact value \"R_SIDE_EFFECT\" matches claim; doc patterns present"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "verdict": "PASS",
+    "note": "All judge-path checks passed with no skips."
+  }
+}

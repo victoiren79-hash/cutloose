@@ -1,0 +1,30 @@
+version: 1
+
+scope:
+  ecosystems: [npm]
+  languages: [typescript, javascript]
+  maxUsedExports: 5
+  requireBaselineTests: true
+  allowImpurePackages: false
+
+budgets:
+  wallClockSeconds: 1200
+  maxRepairRounds: 3
+  maxBreakerInputsPerRound: 300
+  maxBreakerInputsTotal: 1000
+  maxCostUsd: 5
+  maxCandidateFiles: 4
+  maxCandidateLoc: 400
+
+verification:
+  mutationScoreThreshold: 0.80
+  similarityThreshold: 0.20
+  strictErrorMessages: false
+
+commands:
+  test: "vitest run"
+  typecheck: "tsc --noEmit"
+
+models:
+  builder: default
+  breaker: default

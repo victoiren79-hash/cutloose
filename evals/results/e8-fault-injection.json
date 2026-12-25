@@ -1,0 +1,56 @@
+{
+  "id": "E8",
+  "name": "Fault injection: hang, crash, invalid model output, budget exhaustion, cancellation, missing gate evidence",
+  "status": "ok",
+  "summary": "6/6 fault scenarios failed closed correctly: F1, F2, F3, F4, F5, F6.",
+  "metrics": {
+    "scenarios": [
+      {
+        "id": "F1",
+        "scenario": "candidate hangs (never-resolving promise)",
+        "expected": "non-match with timeout/async classification, runner survives",
+        "observed": "match=false kind=timeout valid=true summary=original returns undefined; candidate async call timed out",
+        "ok": true
+      },
+      {
+        "id": "F2",
+        "scenario": "candidate crashes the oracle process (process.exit)",
+        "expected": "non-match recorded as crash/violation; no false pass",
+        "observed": "match=false kind=crash valid=true summary=original returns undefined; candidate no result produced",
+        "ok": true
+      },
+      {
+        "id": "F3",
+        "scenario": "Builder returns invalid JSON twice",
+        "expected": "bounded repair retry (2 calls), then ok=false with schema/JSON error",
+        "observed": "ok=false calls=2 error=invalid JSON: Unexpected token 'h', \"this is not\"... is not valid JSON",
+        "ok": true
+      },
+      {
+        "id": "F4",
+        "scenario": "wall-clock budget exhausted (wallClockSec = -1)",
+        "expected": "UNPROVEN with code BUDGET_EXHAUSTED, signed proof, no changes/pr artifacts",
+        "observed": "state=UNPROVEN code=BUDGET_EXHAUSTED proof=true changesArtifact=false prArtifact=false",
+        "ok": true
+      },
+      {
+        "id": "F5",
+        "scenario": "cancel requested during BASELINE phase",
+        "expected": "CANCELLED outcome, signed proof, no changes/pr artifacts",
+        "observed": "state=CANCELLED code=CANCELLED proof=true changesArtifact=false prArtifact=false",
+        "ok": true
+      },
+      {
+        "id": "F6",
+        "scenario": "missing evidence artifact in Gate input",
+        "expected": "G10 FAIL → Gate FAIL (fail-closed)",
+        "observed": "G10=FAIL verdict=FAIL",
+        "ok": true
+      }
+    ]
+  },
+  "notes": [
+    "Every fault scenario asserts the same invariant: no false pass and no PR artifacts."
+  ],
+  "ranAt": "2026-12-25T17:28:08.590Z"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "E10",
+  "name": "Clean-copy test: copy tree, npm ci, demo install, npm test, judge-check",
+  "status": "ok",
+  "summary": "Clean copy verified: 5/5 steps passed (npm ci, prepare:demo, npm test, judge-check, build:web) in 162s.",
+  "metrics": {
+    "schemaVersion": "1.0",
+    "ok": true,
+    "summary": "Clean copy verified: 5/5 steps passed (npm ci, prepare:demo, npm test, judge-check, build:web) in 162s.",
+    "generatedAt": "2026-12-25T21:11:36.304Z",
+    "durationMs": 162446,
+    "node": "v25.7.0",
+    "platform": "win32",
+    "cleanCopyDir": "C:\\Users\\VIGO\\AppData\\Local\\Temp\\cutloose-clean-copy",
+    "kept": false,
+    "excluded": [
+      "node_modules",
+      ".git",
+      ".cutloose",
+      ".next",
+      "dist",
+      "out",
+      "coverage",
+      ".zcode-site",
+      "*.tsbuildinfo",
+      "judge-report.json"
+    ],
+    "steps": [
+      {
+        "name": "Install workspace dependencies from lockfile (npm ci)",
+        "command": "npm ci --no-audit --no-fund --prefer-offline",
+        "ok": true,
+        "exitCode": 0,
+        "durationMs": 62759,
+        "timedOut": false,
+        "tail": "added 92 packages in 1m"
+      },
+      {
+        "name": "Install demo repository dependencies",
+        "command": "npm run prepare:demo",
+        "ok": true,
+        "exitCode": 0,
+        "durationMs": 8907,
+        "timedOut": false,
+        "tail": "> cutloose@0.1.0 prepare:demo\n> npm install --prefix examples/demo-repo --no-audit --no-fund\n\n\nadded 51 packages in 7s"
+      },
+      {
+        "name": "Unit tests (npm test)",
+        "command": "npm test",
+        "ok": true,
+        "exitCode": 0,
+        "durationMs": 8835,
+        "timedOut": false,
+        "tail": "> cutloose@0.1.0 test\n> vitest run\n\n\n RUN  v4.1.12 C:/Users/VIGO/AppData/Local/Temp/cutloose-clean-copy\n\n ✓ tests/cli.test.ts (4 tests) 18ms\n ✓ tests/core.test.ts (13 tests) 41ms\n ✓ tests/policy.test.ts (16 tests) 149ms\n ✓ tests/agents.test.ts (11 tests) 54ms\n ✓ tests/gate.test.ts (19 tests) 248ms\n ✓ tests/oracle.test.ts (11 tests) 1993ms\n     ✓ treats error-message-only differences according to strictErrorMessages  416ms\n     ✓ shrinks a counterexample while preserving the mismatch  612ms\n ✓ tests/replay.test.ts (11 tests) 3041ms\n     ✓ re-executes the differential corpus and similarity from artifacts alone  2391ms\n\n Test Files  7 passed (7)\n      Tests  85 passed (85)\n   Start at  23:10:08\n   Duration  6.61s (transform 4.08s, setup 0ms, import 10.83s, tests 5.54s, environment 3ms)"
+      },
+      {
+        "name": "Offline judge path (npm run judge-check)",
+        "command": "npm run judge-check",
+        "ok": true,
+        "exitCode": 0,
+        "durationMs": 51245,
+        "timedOut": false,
+        "tail": "ge and compiling candidate artifact…\n  … Re-executing differential corpus: 540 cases (regression 1, public 71, heldout 392, breaker 76)…\n  … Determinism screen (repeat execution of a 60-case sample)…\n  … Re-running mutation calibration: 422 corpus cases…\n  … Re-running baseline tests on the pristine checkout…\n  … Re-running repository tests with the recorded change applied…\n  … Re-running typecheck: tsc --noEmit\n  … Recomputing Gate G0–G11 from re-executed evidence…\n[PASS] 3 Offline replay (differential + mutation + repo tests + gate recompute) — full replay passed in 36.7s: 540 differential cases re-executed (0 mismatches), mutation 39/40 (recomputed), tests 70→143, gate PASS reproduced (36.8s)\n  … Planting mutant M-01 (binary operator * -> /) and running 540 corpus cases…\n  … Shrinking the planted counterexample…\n[PASS] 4 Planted-bug calibration (mutate candidate → detect → shrink) — Planted mutant M-01 (binary operator * -> /, line 2) caught by 232/540 corpus cases. (2.1s)\n[PASS] 5 Tamper suite & refusal fixture (expected outcomes) — 9/9 tamper & refusal scenarios behaved as expected (every tamper attempt rejected; refusal cannot ship) (0.2s)\n[PASS] 6 Claims check (README/Devpost numbers vs committed artifacts) — 21/21 claims verified against artifacts and shipped docs (10 doc file(s)) (0.1s)\n\nJUDGE CHECK: PASS · 6 passed · 0 failed · 0 skipped · 47.1s\nAll judge-path checks passed with no skips. Report: C:\\Users\\VIGO\\AppData\\Local\\Temp\\cutloose-clean-copy\\judge-report.json"
+      },
+      {
+        "name": "Dashboard production build (npm run build:web)",
+        "command": "npm run build:web",
+        "ok": true,
+        "exitCode": 0,
+        "durationMs": 29816,
+        "timedOut": false,
+        "tail": "pps/web/src/lib/data.ts:28:28\nWarning: Dynamic filesystem access causes tracing of the whole project\n  \u001b[90m26 |\u001b[0m\n  \u001b[90m27 |\u001b[0m \u001b[36mfunction\u001b[0m findUp(rel: string): string | \u001b[36mnull\u001b[0m {\n\u001b[33m\u001b[1m>\u001b[0m \u001b[90m28 |\u001b[0m   \u001b[36mconst\u001b[0m candidates = [\u001b[33mCWD\u001b[0m, resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"..\"\u001b[0m), resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"../..\"\u001b[0m), resolve(\u001b[33mCWD\u001b[0m, \u001b[32m\"../../...\u001b[0m\n  \u001b[90m   |\u001b[0m                            \u001b[33m\u001b[1m^^^^^^^^^^^^^^^^^^\u001b[0m\n  \u001b[90m29 |\u001b[0m   \u001b[36mfor\u001b[0m (\u001b[36mconst\u001b[0m c \u001b[36mof\u001b[0m candidates) {\n  \u001b[90m30 |\u001b[0m     \u001b[36mif\u001b[0m (existsSync(join(c, rel))) \u001b[36mreturn\u001b[0m c;\n  \u001b[90m31 |\u001b[0m   }\n\nStatic analysis determined that this filesystem access causes the whole project to be traced and included in the output.\nThis is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.\nThis can slow down deployments or lead to failures when size limits are exceeded.\nTo resolve this, you can\n- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or\n- only use them in development, or\n- opt out by adding an ignore comment to the highlighted call: path.resolve(/*turbopackIgnore: true*/ ...), or\n- remove them.\n\nImport traces:\n  App Route:\n    ./apps/web/src/lib/data.ts\n    ./apps/web/src/app/api/trials/[trialId]/feedback/route.ts\n\n  Server Component:\n    ./apps/web/src/lib/data.ts\n    ./apps/web/src/app/trials/[trialId]/page.tsx"
+      }
+    ],
+    "judgeSummary": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "verdict": "PASS",
+      "note": "All judge-path checks passed with no skips."
+    },
+    "notes": [
+      "The copy excludes node_modules, .git, .cutloose, .next, dist, coverage and build caches.",
+      "Verification runs entirely offline after dependency installation; no API keys are used.",
+      "Skipped checks in judge-check are never counted as passed."
+    ]
+  },
+  "notes": [
+    "Produced by scripts/clean-copy-check.ts from a clean copy of the repository (excluding node_modules, .cutloose, .next, .git)."
+  ],
+  "ranAt": "2026-12-25T21:12:13.398Z"
+}

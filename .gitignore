@@ -1,0 +1,38 @@
+node_modules/
+.next/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+
+# Cutloose runtime state (trials contain repo snapshots and artifacts)
+.cutloose/store/
+.cutloose/tmp/
+.cutloose-watch/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Demo repo installs are reproducible from its lockfile
+examples/demo-repo/node_modules/
+examples/demo-repo/.cutloose/store/
+examples/demo-repo/.cutloose/tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Hosted showcase staging (scripts/build-hosted.ts)
+.zcode-site/
+/.zcode-site.json
+
+# Vercel local link / build metadata
+.vercel/
+
+# Local-only Devpost submission materials (do not push)
+/devpost.md
+/devpost-media/
+/cutloose-submission.zip
