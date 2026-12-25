@@ -1,0 +1,24 @@
+# Local dependencies and build output
+node_modules
+**/node_modules
+.next
+**/.next
+**/dist
+**/out
+**/coverage
+**/*.tsbuildinfo
+
+# Local runtime state, temp files, and hosted-site staging
+.cutloose
+**/.cutloose
+.cutloose-watch
+.zcode-site
+.vercel
+
+# Local-only submission materials and environment files
+.env
+.env.*
+devpost.md
+devpost-media
+cutloose-submission.zip
+*.log
