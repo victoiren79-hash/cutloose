@@ -7,7 +7,7 @@
 **Links**
 
 - Repository: this repository (the commit submitted on Devpost)
-- Live dashboard (hosted showcase): https://cutloose-s36b.zai-ai.site — opens on a clean landing page with no demo data; the primary action explains how to run Cutloose on your machine, and a subtle **Open the demo** link shows the read-only committed fixtures with live integrity checks. Trials, repository scans, approvals and replay spawn real local processes, so they run on your machine via `npm run dev` (Quickstart in README); the hosted UI labels itself read-only and disables those actions.
+- Live dashboard (Vercel): https://cutloose-alpha.vercel.app — opens on a clean landing page with no demo data; the primary action explains how to run Cutloose on your machine, and a subtle **Open the demo** link shows the read-only committed fixtures with live integrity checks. Trials, repository scans, approvals and replay spawn real local processes, so they run on your machine via `npm run dev` (Quickstart in README); the hosted UI labels itself read-only and disables those actions. Alternate mirror: https://cutloose-s36b.zai-ai.site.
 - Demo video: see the video URL on the Devpost submission page
 - Architecture & setup summary: [`README.md`](./README.md) and [`docs/architecture.md`](./docs/architecture.md)
 - Offline judge path: `npm run judge-check` (no API keys, no network)
