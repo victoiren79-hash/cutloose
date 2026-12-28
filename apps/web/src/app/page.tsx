@@ -72,7 +72,7 @@ export default async function DashboardPage() {
               <div className="card__head"><div className="card__title">Quickstart</div></div>
               <div className="card__body stack stack--sm">
                 <CodeBlock
-                  code={`git clone https://github.com/victoiren79-hash/cutlose.git\ncd cutlose && npm ci && npm run prepare:demo\nnpm run dev`}
+                  code={`git clone https://github.com/victoiren79-hash/cutloose.git\ncd cutloose && npm ci && npm run prepare:demo\nnpm run dev`}
                   language="bash"
                   lineNumbers={false}
                 />
