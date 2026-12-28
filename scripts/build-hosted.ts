@@ -186,7 +186,7 @@ exec node apps/web/server.js
   log("  disabled in hosted mode: start trial, connect repo, rescan, approve, cancel, feedback, replay");
   log("");
   log("Next:");
-  log("  node \"C:/Users/VIGO/.zcode/cli/plugins/cache/zcode-plugins-official/zcode-site/0.5.1/skills/site-deploy/scripts/zcode-site.mjs\" check .zcode-site/stage");
+  log("  run the zcode-site check command (ZCode Sites skill) on .zcode-site/stage");
 }
 
 main();

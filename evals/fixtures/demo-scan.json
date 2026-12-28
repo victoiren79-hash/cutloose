@@ -1,6 +1,6 @@
 {
   "repo": {
-    "path": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo",
+    "path": "examples/demo-repo",
     "fullName": "pulse-deploy",
     "commitSha": "c4f7687a8d1ca32eb4979e06812d021a2498ebc0",
     "packageManager": "npm",
@@ -107,7 +107,7 @@
         "~111 LOC to replace"
       ],
       "estimatedSurface": "1 export · ~111 LOC in package · entry index.js",
-      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\ms/index.js",
+      "mainFile": "examples/demo-repo/node_modules/ms/index.js",
       "sourceFiles": [
         "index.js"
       ],
@@ -185,7 +185,7 @@
         "~193 LOC to replace"
       ],
       "estimatedSurface": "1 export · ~193 LOC in package · entry index.js",
-      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\classnames/index.js",
+      "mainFile": "examples/demo-repo/node_modules/classnames/index.js",
       "sourceFiles": [
         "bind.js",
         "dedupe.js",
@@ -444,7 +444,7 @@
         "~27586 LOC to replace"
       ],
       "estimatedSurface": "3 exports · ~27586 LOC in package · entry dist/index.js",
-      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\vitest/dist/index.js",
+      "mainFile": "examples/demo-repo/node_modules/vitest/dist/index.js",
       "sourceFiles": [
         "browser/context.js",
         "dist/browser.js",
@@ -615,7 +615,7 @@
         "~909 LOC to replace"
       ],
       "estimatedSurface": "~909 LOC in package · entry lib/typescript.js",
-      "mainFile": "C:\\Users\\VIGO\\OneDrive\\Documents\\Projects\\Hackathon projects\\cutlose\\examples\\demo-repo\\node_modules\\typescript/lib/typescript.js",
+      "mainFile": "examples/demo-repo/node_modules/typescript/lib/typescript.js",
       "sourceFiles": [
         "lib/_tsserver.js",
         "lib/_typingsInstaller.js",

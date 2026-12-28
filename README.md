@@ -15,9 +15,18 @@ Built for the **Zyrelyx Global AI Hackathon** (December 2026).
 
 ---
 
-## The problem, in one paragraph
+## The problem
 
-Security scanners tell you a package is risky, then leave it in your `package.json`. The real fix is to remove the dependency — but nobody has time to rewrite a utility, re-test everything, and prove behavior did not change. Cutloose converts "fewer third-party dependencies" into a reviewable, proof-carrying pull request. The key insight: **don't just flag risky code — remove it, and test the removal adversarially.**
+On 4 August 2026, attackers poisoned **444 npm packages with 2,212 malicious versions in under four hours** — and every release carried valid SLSA provenance. Scanners can flag a package like that; bots can bump its version; **nothing removes it from your app and proves the app still works.** That is the gap Cutloose fills. Security scanners tell you a package is risky, then leave it in your `package.json`. The real fix is to remove the dependency — but nobody has time to rewrite a utility, re-test everything, and prove behavior did not change. Cutloose converts "fewer third-party dependencies" into a reviewable, proof-carrying pull request. The key insight: **don't just flag risky code — remove it, and test the removal adversarially.**
+
+The stakes, from primary sources (accessed 28 December 2026):
+
+- **454,600+** new malicious packages in 2025; **over 99%** of open-source malware on npm; **1.233M+** cumulative since 2019 — [Sonatype, *2026 State of the Software Supply Chain*](https://www.sonatype.com/state-of-the-software-supply-chain/2026/open-source-malware).
+- ChainDrop: **444 packages / 2,212 versions in under 4 hours**, with valid SLSA provenance; first target `keyv` had **153.7M weekly downloads** — [StepSecurity, 4 Aug 2026](https://www.stepsecurity.io/blog/chaindrop-npm-worm).
+- Supply-chain compromise is IBM's **#2 initial attack vector**: **$4.96M** average breach cost and **258 days** to identify and contain — [IBM, *Cost of a Data Breach Report 2026*](https://www.ibm.com/reports/data-breach).
+- Updating is not free: unmanaged "latest" upgrades cost **$29,516 and 314 developer hours per application**, and LLM-only upgrade recommendations referenced non-existent versions **27.76%** of the time — [Sonatype, *2026 State of the Software Supply Chain*](https://www.sonatype.com/state-of-the-software-supply-chain/2026/ai-agents). Unused-dependency updates caused **55.88%** of dependency-update CI build time, and a median **85.50%** of billable CI time for teams past free minutes — [FSE 2024](https://doi.org/10.1145/3660823); removing bloated dependencies cut installed dependencies by a median **44.8%** — [arXiv:2405.17939](https://arxiv.org/abs/2405.17939).
+
+Cutloose is deliberately narrow: npm + JavaScript/TypeScript, one small pure direct utility per trial. Packages with side effects, dynamic access, large surfaces or no baseline test witness are refused with explicit codes; anything it cannot prove ends `UNPROVEN`, with no PR.
 
 ## What you can do in the dashboard
 
